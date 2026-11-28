@@ -55,6 +55,17 @@
   "restricted": true
  },
  {
+  "external_id": "AUTO-09BF7E54525E6699",
+  "title": "France Excellence Scholarships 2027 for Afghan Students",
+  "provider": "Campus France",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true
+ },
+ {
   "external_id": "AUTO-0B458F86C39CC59E",
   "title": "The Bartlett Promise Master&#039;s Scholarship",
   "provider": "University College London",
@@ -319,6 +330,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-8331FEE2D0DA7DC1",
+  "title": "Scholarships Coordinator, NCP MASS",
+  "provider": "ausconnect.dfat.gov.au",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Australia",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-8EBF1495760F3DD5",
   "title": "INTERNSHIP: Education Sector",
   "provider": "UNESCO",
@@ -440,6 +462,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-B5FA33FA47668126",
+  "title": "NATIONAL INTERNSHIP PROGRAM 2027 APPLICATIONS HAVE STARTED!",
+  "provider": "tefennimyo.mehmetakif.edu.tr",
+  "opportunity_type": "Internship",
+  "destination_country": "Turkey",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-B84E8E6FE611ADCC",
   "title": "4-year fully funded PhD Studentship: Nonequilibrium spintronics for future AI hardware",
   "provider": "University College London",
@@ -467,6 +500,17 @@
   "provider": "Maastricht University",
   "opportunity_type": "Scholarship",
   "destination_country": "Netherlands",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true
+ },
+ {
+  "external_id": "AUTO-C6C028587C60F147",
+  "title": "Manaaki New Zealand Scholarships",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
