@@ -66,6 +66,17 @@
   "restricted": true
  },
  {
+  "external_id": "AUTO-09CCBF8E7E13BB9B",
+  "title": "Joan Berry Fellowships in Veterinary Science - Undergraduate",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Fellowship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-0B458F86C39CC59E",
   "title": "The Bartlett Promise Master&#039;s Scholarship",
   "provider": "University College London",
@@ -121,6 +132,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-1567180612B0A3E5",
+  "title": "Massey University Alumni Doctoral Scholarship",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-27BE677F7F8B92C3",
   "title": "The Leverhulme Trust Early Career Fellowship",
   "provider": "University College London",
@@ -154,6 +176,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-3452B77978DF0715",
+  "title": "Postdoctoral Research Fellowships - University of California Alianza MX",
+  "provider": "University of California Alianza MX",
+  "opportunity_type": "Fellowship",
+  "destination_country": null,
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-35B9B587B6CDD34D",
   "title": "INTERNSHIP: Communications and Public Engagement",
   "provider": "UNESCO",
@@ -171,6 +204,17 @@
   "opportunity_type": "Scholarship",
   "destination_country": "Netherlands",
   "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-42C54B1009DF93B6",
+  "title": "Catherine Baxter Dairy Scholarship",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false
@@ -225,6 +269,17 @@
   "provider": "UNESCO",
   "opportunity_type": "Internship",
   "destination_country": null,
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-55F78602563603C2",
+  "title": "Helen E. Akers Postgraduate Scholarship",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
@@ -319,6 +374,17 @@
   "restricted": true
  },
  {
+  "external_id": "AUTO-7A645D44487CE17C",
+  "title": "The Ryoichi Sasakawa Young Leaders Fellowship Fund (Sylff) Postgraduate Scholarship",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Fellowship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-8281F5ACD8353968",
   "title": "INTERNSHIP: All Sectors/Bureaus",
   "provider": "UNESCO",
@@ -374,6 +440,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-96497EA46729BCC8",
+  "title": "Postdoctoral Prize Research Fellowships in Politics",
+  "provider": "Nuffield College Oxford University",
+  "opportunity_type": "Fellowship",
+  "destination_country": "United Kingdom",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-97F1D415B510A4D4",
   "title": "CHINA: Chinese Government Scholarship 2027/2028",
   "provider": "internationalscholarships.dhet.gov.za",
@@ -407,6 +484,28 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-A3AAA201C2A24628",
+  "title": "Joan Berry Fellowships in Veterinary Science - Postgraduate",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Fellowship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-A6F44ED3C5FA156C",
+  "title": "MOPGA 2027: Visiting fellowship program for early career researchers",
+  "provider": "Campus France",
+  "opportunity_type": "Fellowship",
+  "destination_country": null,
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-A911CC75839875C3",
   "title": "INTERNSHIP: Intergovernmental Oceanographic Commission",
   "provider": "UNESCO",
@@ -424,6 +523,28 @@
   "opportunity_type": "Internship",
   "destination_country": null,
   "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-AD7F61BD818AB968",
+  "title": "Residency and Fellowship programs Admission",
+  "provider": "sgub.edu.lb",
+  "opportunity_type": "Fellowship",
+  "destination_country": null,
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-AF4D5F3742BFE5EB",
+  "title": "ESRC Postdoctoral Fellowship 2027",
+  "provider": "Oxford School of Global and Area Studies",
+  "opportunity_type": "Fellowship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false
@@ -517,11 +638,33 @@
   "restricted": true
  },
  {
+  "external_id": "AUTO-D5E723D8996D22FD",
+  "title": "Shirtcliffe Fellowships",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Fellowship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-DCC9D66B0ACB4F27",
   "title": "EPSRC Postdoctoral Pathway Fellowships",
   "provider": "University College London",
   "opportunity_type": "Fellowship",
   "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-E67640255CAEC343",
+  "title": "Summer Study Abroad Programs - Harvard Summer School",
+  "provider": "Harvard Summer School",
+  "opportunity_type": "Exchange / International Programme",
+  "destination_country": null,
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
