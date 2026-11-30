@@ -205,3 +205,87 @@ Sitemap `lastmod` was updated to **2026-11-23** for these five substantive page 
 
 ### QA status
 Automated/public release checks and production deployment must be verified after the final GitHub commit chain. No ranking guarantee is made. No new vacancy was marked open by this editorial work.
+
+## Weekly SEO review: 30 November 2026
+
+### Search Console final 28 days
+Connected property: `sc-domain:oppmatcher.tech`. Final available period: **31 Oct–27 Nov 2026**.
+
+- **1,905 impressions**
+- **13 clicks**
+- **0.68% CTR**
+- 89 page rows and 169 visible query/page rows
+
+The immediately preceding requested 28-day window, **3–30 Oct**, returned only **17 dated rows** from 14–30 Oct, with **728 impressions and 9 clicks**. GSC did not return data for 3–13 Oct in that query, so this is not treated as a full 28-day comparison. The valid returned data shows impressions rising sharply, but it is not a clean like-for-like period.
+
+The dated baseline already recorded in this repo was **17 Oct–13 Nov: 1,303 impressions and 13 clicks**. It overlaps the current period, so it is not a control period. Against that overlapping baseline, the current window has **+46.2% impressions and the same 13 clicks**, with CTR falling from roughly 1.0% to 0.68%.
+
+### Query/page pairs to improve
+Current query/page rows with zero clicks and average position 5–20 include:
+- `what eligibility requirements should i check before applying?` → `/blog/scholarship-eligibility-checklist/`: **16 impressions, position 5.1**
+- `scholarship eligibility requirements` → same page: **6 impressions, position 19.2**
+- `scholarship documents` → `/blog/scholarship-application-documents/`: **2 impressions, position 5.5**
+- `scholarship documents required` → same page: **1 impression, position 8**
+- `cv for scholarship` → `/blog/scholarship-cv-format-for-students/`: **1 impression, position 10**
+- `cv scholarship` → same page: **1 impression, position 5**
+- `daad scholarship germany undergraduate` → `/blog/daad-vs-university-scholarship-germany/`: **1 impression, position 11**
+- `daad scholarship in germany` → same page: **1 impression, position 8**
+- `erasmus mundus course catalogue` → `/blog/erasmus-mundus-course-catalogue-guide/`: **1 impression, position 14**
+- `erasmus mundus joint masters catalogue` → same page: **1 impression, position 16**
+- `graduate assistantship or fellowship` → `/blog/us-graduate-assistantship-vs-fellowship/`: **2 impressions, position 16.5**
+- `assistantship or fellowship` → same page: **1 impression, position 19**
+- `do international students get paid internships` → `/blog/international-internship-work-visa-requirements/`: **1 impression, position 15**
+- `paid vs unpaid internships abroad` → `/blog/paid-vs-unpaid-internships-abroad/`: **4 impressions, position 7.3**
+- `msca mobility rule` → `/blog/msca-postdoctoral-mobility-rules/`: **1 impression, position 10**
+- `oecd application status` → `/blog/oecd-internship-programme-guide/`: **4 impressions, position 8.3**
+- `oecd internship programme` → same page: **2 impressions, position 9**
+- `oecd stages` → same page: **1 impression, position 11**
+- `internship application via the undp vacancy` → `/blog/undp-internships-application-guide/`: **2 impressions, position 10**
+- `internship cern` → `/programmes/cern-summer-student-programme/`: **1 impression, position 6**
+
+No separate article was created for these variants. The existing pages are the correct intent containers.
+
+### Official-source and competitor review
+- European Commission confirms **37 new Erasmus Mundus Joint Masters** were selected on **16 July 2026**, with student applications expected to open in autumn 2026 for programmes starting in September 2027. It also distinguishes these from **50 Erasmus Mundus Design Measures**. Use this distinction when describing catalogue growth.
+- EACEA/Erasmus guidance states that students apply to the consortium running the chosen master’s and that a catalogue listing does not by itself prove a current funded scholarship. The updated Erasmus guide now states this directly.
+- OECD's internship FAQ says applications are made through published vacancies and that the OECD does not accept spontaneous applications. The OECD Istanbul Centre separately currently accepts applications through its online platform. Do not reduce the whole OECD to one vacancy status.
+- Chevening's current official pages show the **2027–2028 cycle is closed**. The guide should use cycle-specific status rather than implying applications are currently open.
+- Search-result comparisons were used to check intent and source quality. No DR/DA or paid Ahrefs/SEMrush competitor score was assumed.
+
+### Content changes published
+1. `/blog/scholarship-eligibility-checklist/`
+   - Reworked title/meta for the actual query intent.
+   - Added a direct H2 answering “What eligibility requirements should I check before applying?”
+   - Replaced the generic stock image with an original inline SVG screening map and descriptive SVG title/desc.
+   - Updated editorial date to **30 Nov 2026**.
+   - Preserved indexability, canonical, AdSense and official-source links.
+   - Commit: `5d8e12a5f3d55076726af057f4842b75028bb084`
+
+2. `/blog/erasmus-mundus-course-catalogue-guide/`
+   - Reworked title/meta around “Erasmus Mundus Course Catalogue 2027”.
+   - Added a direct FAQ answering whether every catalogue course has a scholarship.
+   - Added an original inline SVG showing the correct catalogue → consortium → verification → application workflow.
+   - Updated editorial date to **30 Nov 2026**.
+   - Preserved the warning that programme-specific funding and deadlines must be checked on the consortium site.
+   - Commit: `fe5a61bc1806a1b12cb45a6211e56de1911bd314`
+
+3. `/sitemap.xml`
+   - Updated the two substantive page `lastmod` values to **2026-11-30**.
+   - Commit: `aa72641c08732f2f08793fb0214a4dc6aa56763c`
+
+### Verification
+- Vercel production deployment for final sitemap commit: `dpl_MR753rNg9EKmjzC7wRHhkF8RTaZ5`, **READY**, production alias `oppmatcher.tech`, alias error null.
+- Google URL Inspection: both edited URLs are **Submitted and indexed**, robots allowed, indexing allowed, successful fetch and canonical match. Scholarship eligibility was crawled **27 Nov 2026**. Erasmus catalogue's latest recorded crawl is **24 Oct 2026**, before this edit, so its revised content still needs a post-change Google crawl.
+- A fresh 20-page OpenSEO audit was started at **09:54 UTC**. At the latest check it was still running at **5/20 pages**. No completed audit result is claimed.
+- `package.json` contains no test script, and the previously documented GitHub workflow files were not found at their old paths. Therefore no full repository test suite is claimed as passed for this run.
+- Vercel deployment is independently confirmed. Visual browser QA was not performed in this run.
+
+### Keyword metrics
+OpenSEO supplied metrics for some related terms. Where a metric was not returned, this log keeps it **unknown**. For example, `research fellowship` returned US volume **2,400** and KD **43**, while `scholarship resume template` returned US volume **480** and KD **3**. These are discovery metrics, not GSC traffic and not guarantees of ranking.
+
+### Next priorities
+1. Re-measure the scholarship eligibility and Erasmus pages after Google recrawls them.
+2. Improve the existing assistantship/fellowship page if its query cluster grows beyond the current low-volume signal.
+3. Review the UNDP, OECD and CERN programme pages for exact vacancy-status freshness before changing copy.
+4. Do not create duplicate articles for reversed-word variants such as “erasmus mundus catalogue” vs “erasmus mundus course catalogue”.
+5. Keep year-specific claims tied to provider evidence. Chevening 2027–28 is currently closed, while Erasmus 2027 programmes are entering their programme-specific application windows.
