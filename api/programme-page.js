@@ -2,6 +2,7 @@
 import { db } from '../lib/db.js';
 import { renderProgramme, renderHub, externalIdFromSlug, slugFor, pathFor } from '../lib/programme-pages.js';
 import { withChrome } from '../lib/site-chrome.js';
+import { countryBySlug, classify, loadNationalityData, qualifyingCountries, renderNationality, MIN_NAMED } from '../lib/nationality-pages.js';
 
 async function rows(sql) {
   return sql`
@@ -18,8 +19,19 @@ async function rows(sql) {
 export default async function handler(req, res) {
   if (req.method !== 'GET' && req.method !== 'HEAD') { res.setHeader('Allow', 'GET, HEAD'); return res.status(405).end('Method not allowed'); }
   const slug = String(req.query?.slug || '').toLowerCase();
+  const nationality = String(req.query?.nationality || '').toLowerCase().replace(/\/+$/, '');
   try {
     const sql = db();
+    if (nationality) {
+      const country = countryBySlug(nationality);
+      const data = country && await loadNationalityData(sql);
+      const result = data && classify(country, data.programmes, data.rules, data.routes);
+      if (!result || result.named.length < MIN_NAMED) { res.setHeader('X-Robots-Tag', 'noindex'); return res.status(404).send('No nationality page for this country yet'); }
+      const others = qualifyingCountries(data).map(x => x.c).filter(c => c !== country);
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
+      return res.status(200).send(withChrome(renderNationality(country, result, others), 'scholarships/'));
+    }
     const all = await rows(sql);
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     // CDN keeps serving the last good copy for a day if the database is briefly unavailable.

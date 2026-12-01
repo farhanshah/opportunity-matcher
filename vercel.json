@@ -212,6 +212,14 @@
       "destination": "/api/public-opportunities?format=sitemap"
     },
     {
+      "source": "/scholarships/for/:nationality",
+      "destination": "/api/programme-page?nationality=:nationality"
+    },
+    {
+      "source": "/scholarships/for/:nationality/",
+      "destination": "/api/programme-page?nationality=:nationality"
+    },
+    {
       "source": "/opportunity",
       "destination": "/api/programme-page"
     },
