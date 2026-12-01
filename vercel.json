@@ -137,6 +137,10 @@
         {
           "key": "Cache-Control",
           "value": "no-cache, must-revalidate"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
         }
       ]
     },
