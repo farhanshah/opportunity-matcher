@@ -289,3 +289,10 @@ OpenSEO supplied metrics for some related terms. Where a metric was not returned
 3. Review the UNDP, OECD and CERN programme pages for exact vacancy-status freshness before changing copy.
 4. Do not create duplicate articles for reversed-word variants such as “erasmus mundus catalogue” vs “erasmus mundus course catalogue”.
 5. Keep year-specific claims tied to provider evidence. Chevening 2027–28 is currently closed, while Erasmus 2027 programmes are entering their programme-specific application windows.
+
+## 1 Dec 2026 — CTR pass on page-1 guides (Claude session, from GSC export 22–28 Nov)
+Pages already at average position ≤ 10 with impressions but 0 clicks got query-matched titles/meta descriptions (content unchanged):
+chevening-work-experience-calculation (33 impr, pos 6.6; "2800 hours of work experience"), msca-postdoctoral-mobility-rules (31, 9.6), phd-fellowship-vs-research-grant (22, 7.6), scholarship-essay-common-mistakes (19, 7.2), mext-japan-scholarships-embassy-route (15, 8.8), un-internship-application-checklist (14, 8.2); plus international-internship-work-visa-requirements (81, 18.8) and unesco-internship-programme-guide (37, 21.7).
+Re-measure CTR on these after ~2 weeks. Do not rewrite them again before then.
+
+**Process note for this routine:** the repo does have a test suite — run `node --test tests/*.test.mjs` before pushing. The baseline is exactly 13 known failures; anything above 13 is a regression. Titles must be ≤ 65 characters and meta descriptions 50–165 (tests/seo-sitemap-integrity.test.mjs). On 30 Nov two titles and one description exceeded these and were shortened on 1 Dec (commit cd5e6ec).
