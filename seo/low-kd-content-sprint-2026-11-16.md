@@ -296,3 +296,23 @@ chevening-work-experience-calculation (33 impr, pos 6.6; "2800 hours of work exp
 Re-measure CTR on these after ~2 weeks. Do not rewrite them again before then.
 
 **Process note for this routine:** the repo does have a test suite — run `node --test tests/*.test.mjs` before pushing. The baseline is exactly 13 known failures; anything above 13 is a regression. Titles must be ≤ 65 characters and meta descriptions 50–165 (tests/seo-sitemap-integrity.test.mjs). On 30 Nov two titles and one description exceeded these and were shortened on 1 Dec (commit cd5e6ec).
+
+## 2 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data:** no Search Console-capable connector (Windsor.ai/Supermetrics/GSC) was available in this run, so no search-data pull and no SEO page edits this week. Pages changed on 30 Nov and 1 Dec remain frozen until ~15 Dec.
+
+**Data health (Neon, read-only first):** 12 Open/Opening Soon records with last_verified_at > 30 days; 6 records with expected_reopen_date in the past; 15 monitored sources blocked (403/429, no success in 30 days: IMF, OneBeat, Rotary, State Dept exchanges, UNHCR, Oxford). 15 checked against official pages; 8 updated (recorded as `manual_verified_2026-12-02: …`):
+- Knight-Wallace 2027–28: Opening Soon → Open, close 1 Feb 2027 (US; international closed 1 Dec 2026)
+- Radcliffe Fellowship 2027/28: Open → Closed (deadline passed)
+- UNFPA Global Internship Roster 2026: Open confirmed, close date → 31 Dec 2026
+- Commonwealth Startup Fellowship Cohort 3: Open → Closed
+- Mastercard Foundation Scholars at UBC Winter 2027: Opening Soon → Closed (faculty round ended 20 Nov 2026)
+- Acumen UK Fellowship: close date 3 Nov 2026, stale expected_reopen_date cleared
+- Community Solutions Program: Expected to Reopen → Closed (2027 deadline 24 Nov 2026)
+- University of Melbourne GRS: Open confirmed ("Open for automatic consideration")
+Not changed (official page silent or ambiguous): Cambridge Trust, Gates Cambridge (source URL is the 2026/27 page), EPFL (15 Dec, no year), ILO (roster opens Apr/Oct), CERN Summer 2027 (listing exists, no deadline), IMF (no dates), Nieman (official URL serves 2014-era content).
+
+**Nationality pages:** /scholarships/for/pakistan/, /nigeria/, /india/ all 200 with programme tables. Pakistan page still shows Swiss Government Excellence Scholarships 2027/28 as "Open / Varies by Country" with a 31 Oct 2026 deadline — needs re-verification next run.
+
+**Review queue:** 27 detected_changes pending_review (11 from the last 7 days).
+
+**Outreach:** no new replies needing a response. Suggested new targets: Southampton external funding page, Aston external scholarships page, USC Academic Honors & Fellowships external databases page.
