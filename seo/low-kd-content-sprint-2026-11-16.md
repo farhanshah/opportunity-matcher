@@ -316,3 +316,8 @@ Not changed (official page silent or ambiguous): Cambridge Trust, Gates Cambridg
 **Review queue:** 27 detected_changes pending_review (11 from the last 7 days).
 
 **Outreach:** no new replies needing a response. Suggested new targets: Southampton external funding page, Aston external scholarships page, USC Academic Honors & Fellowships external databases page.
+
+## 2026-12-02 — OpenSEO Search Console link
+- OpenSEO project e039e2ea-ca44-4667-8eff-e37d0b1f1510 is bound to sc-domain:oppmatcher.tech; GSC reads cost no credits.
+- 28 days (2–29 Nov): ~2,300 impressions, 19 clicks. Daily impressions rose from ~50 to ~199.
+- blog/scholarship-cv-template: about 95 impressions from "scholarship resume template" queries at position 24–30, but the page never said "resume". Retitled to "Scholarship Resume & CV Template 2027", rewrote the description and added a "resume or CV" section.
