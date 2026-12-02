@@ -1,5 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node --test tests/hub-programme-links.test.mjs tests/programme-pages.test.mjs tests/seo-sitemap-integrity.test.mjs tests/adsense-public-quality.test.mjs tests/site-chrome.test.mjs tests/nationality-pages.test.mjs tests/ad-policy.test.mjs",
+  "outputDirectory": ".",
   "functions": {
     "api/monitor.js": {
       "maxDuration": 60
