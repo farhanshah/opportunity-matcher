@@ -77,6 +77,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-0AB082E981DD7AB6",
+  "title": "Massey University Postgraduate Overseas Research Grant",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-0B458F86C39CC59E",
   "title": "The Bartlett Promise Master&#039;s Scholarship",
   "provider": "University College London",
@@ -204,6 +215,17 @@
   "opportunity_type": "Scholarship",
   "destination_country": "Netherlands",
   "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-4278AAA68269DA04",
+  "title": "UW International Research Fellowships 2027–28",
+  "provider": "Current Students",
+  "opportunity_type": "Fellowship",
+  "destination_country": null,
+  "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false
@@ -418,6 +440,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-9120EBFC487B0A69",
+  "title": "PhD studentships in child health",
+  "provider": "University College London",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-92290D75D79AF7E3",
   "title": "Summer internship programme",
   "provider": "Wellcome",
@@ -605,6 +638,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-BA721ED780882FC5",
+  "title": "China Scholarship Council - UCL Visiting Research Student Award",
+  "provider": "University College London",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true
+ },
+ {
   "external_id": "AUTO-C1CC8D680C10FFB3",
   "title": "Bowman Scholarship",
   "provider": "University College London",
@@ -702,6 +746,17 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false
+ },
+ {
+  "external_id": "AUTO-F3857783EE721EC9",
+  "title": "Excellence Scholarship Program",
+  "provider": "The American University in Cairo",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true
  },
  {
   "external_id": "AUTO-FA64689F7B111F28",
