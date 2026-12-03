@@ -321,3 +321,29 @@ Not changed (official page silent or ambiguous): Cambridge Trust, Gates Cambridg
 - OpenSEO project e039e2ea-ca44-4667-8eff-e37d0b1f1510 is bound to sc-domain:oppmatcher.tech; GSC reads cost no credits.
 - 28 days (2–29 Nov): 2,206 impressions, 16 clicks. Daily impressions rose from ~50 to ~199.
 - blog/scholarship-cv-template: about 95 impressions from "scholarship resume template" queries at position 24–30, but the page never said "resume". Retitled to "Scholarship Resume & CV Template 2027", rewrote the description and added a "resume or CV" section.
+
+## 3 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC, 3–30 Nov):** 2,437 impressions, 16 clicks (0.66% CTR) vs 2,206 / 16 last run (+10.5% impressions, clicks flat). Daily impressions reached 281 on 30 Nov. No query/page row met the 5–20 position, ≥20-impression striking-distance filter.
+
+**SEO changes (3 pages, none touched in the last 14 days):**
+1. `/blog/us-graduate-assistantship-vs-fellowship/` — title → "What Is a Graduate Assistantship? vs Fellowship"; new meta; new H2 "What is a graduate assistantship?" with a direct definition and "Do graduate assistantships cover tuition?" answer (sources: EducationUSA, ICE SEVIS, already cited on page). Query cluster "what is a graduate assistantship" (13 query variants, pos 6–76). dateModified + sitemap lastmod 2026-12-03.
+2. `/blog/knight-hennessy-scholars-application/` — title/meta only (69 impr, pos 11.4, 0 clicks). No dates added.
+3. `/blog/fully-funded-vs-partially-funded-scholarships/` — title/meta only (20 impr, pos 8.3, 0 clicks).
+`tests/reviewed-guides.test.mjs` hard-coded `dateModified 2026-11-2x` and "Updated 2"; widened to accept later re-review dates. Suite back to the 13-failure baseline (needs `npm install` first, otherwise 16 fail on the missing `@neondatabase/serverless`).
+Do not re-edit these three before ~17 Dec.
+
+**Data health (Neon):** previous flag resolved — Swiss Government Excellence 2027/28 is now Closed (SBFI country list PDF dated 26 Oct 2026: every country deadline was 3–30 Nov 2026; Pakistan 31 Oct). 9 country routes still marked Open with elapsed deadlines (Chevening ×7, Swiss–Pakistan, UN–Nippon) set to Closed. Records updated (`manual_verified_2026-12-03: …`):
+- CERN Summer Student Programme: Expected to Reopen → Open, close 21 Jan 2027 (member and non-member states; careers.cern posting)
+- Gates Cambridge 2027/28: Opening Soon → Open / Varies by Country, close 8 Dec 2026 (non-US; some courses 6 Jan 2027; US round closed 14 Oct)
+- Nieman 2027–28: Opening Soon → Closed, close 1 Dec 2026 (international); US deadline 31 Jan 2027 in eligibility_notes; source URL fixed (old URL 404)
+- Swiss SGES China embassy listing: Opening Soon → Closed (30 Nov 2026)
+- Commonwealth Shared, Eiffel: stale expected_reopen_date cleared (both verified Open)
+Not changed (official page silent): EPFL (15 Dec, no year), Cambridge Trust (course-specific), Oxford Pershing (page shows 2025 cycle only), IMF ("typically open in early December", no 2027 dates), ILO.
+
+**Needs re-verification next run:** IMF Fund Internship 2027 window (expected early Dec); EPFL Excellence Fellowship year; Gates Cambridge after 8 Dec (auto-close will mark it Closed though some courses run to 6 Jan); Pakistan page route notes for Humphrey ("20 May 2026") and Fulbright ("1 April 2026") under "Varies by Country".
+
+**Nationality pages:** /pakistan/, /kenya/, /bangladesh/ all 200 with programme tables; no 5xx.
+
+**Review queue:** 6 pending_review (all last 7 days; was 27).
+
+**Outreach:** no new replies (Sheffield answered by Farhan 27 Nov; Aberdeen auto-reply only). Suggested targets: Nottingham "External sources of funding", Cambridge "External funding searches", SOAS "External scholarships".
