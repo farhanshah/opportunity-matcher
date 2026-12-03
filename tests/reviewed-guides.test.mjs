@@ -41,8 +41,9 @@ test('re-indexed guides carry real, cited content and are discoverable', () => {
     assert.ok(external.length >= 2, slug + ' needs at least two official citations');
     assert.ok(!html.includes('<b>Editorial review</b>'), slug + ' still shows the draft notice');
     assert.match(html, /<meta name="robots" content="index,follow">/);
-    assert.match(html, /"dateModified":"2026-11-2\d"/);
-    assert.ok(html.includes('Updated 2'), slug + ' must show when it was updated');
+    // Reviewed on or after the 20 Nov 2026 re-index; later re-reviews keep passing.
+    assert.match(html, /"dateModified":"(2026-11-[23]\d|2026-12-\d\d|202[7-9]-\d\d-\d\d)"/);
+    assert.ok(/Updated \d/.test(html), slug + ' must show when it was updated');
     assert.ok(sitemap.includes('<loc>https://oppmatcher.tech/blog/' + slug + '/</loc>'), slug + ' not in sitemap');
     assert.ok(hub.includes('href="/blog/' + slug + '/"'), slug + ' not linked from the guide directory');
     for (const id of article.matchAll(/<h2 id="([^"]+)"/g)) {
