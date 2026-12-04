@@ -85,8 +85,36 @@ function detailMetaDescription(row,state){
  return trimSearchText(intro+': '+job+' at '+provider+'.'+limit+' Check official eligibility and deadline.',155);
 }
 
-function shell(title,description,url,body,index=true){
-  const structured=JSON.stringify({'@context':'https://schema.org','@type':'WebPage',name:title,url:BASE+url,description,
+export function jobPostingSchema(row,now=Date.now()){
+  // Only for an open, exact-verified vacancy with a real place and deadline.
+  // Remote roles are skipped: Google needs applicant-location rules we do not record.
+  if(publishedState(row,now)!=='open')return null;
+  const location=String(row.location||'').replace(/\s+/g,' ').trim();
+  const remote=/remote|home[- ]based|telecommut/i.test(String(row.work_mode||'')+' '+location);
+  const posted=row.first_seen_at?day(row.first_seen_at):'',until=row.deadline_at?new Date(row.deadline_at):null;
+  if(!location||remote||!posted||!until||!Number.isFinite(until.getTime()))return null;
+  const parts=location.split(',').map(x=>x.trim()).filter(Boolean);
+  const facts=narrowFacts(row);
+  const lines=[row.title+'. '+(row.opportunity_type||'Opportunity')+' with '+row.provider+' in '+location+'.',
+    'Application deadline: '+(deadlineLabel(row)||day(row.deadline_at))+'.',
+    facts.titleRestriction?'Restriction stated in the posting: '+facts.titleRestriction+'.':'',
+    facts.education?'Education: '+facts.education:'',
+    facts.language?'Language: '+facts.language:'',
+    'Read the full official vacancy and apply on the provider website.'].filter(Boolean);
+  const job={'@context':'https://schema.org','@type':'JobPosting',title:String(row.title).trim(),
+    description:lines.map(l=>'<p>'+esc(l)+'</p>').join(''),
+    identifier:{'@type':'PropertyValue',name:row.provider,value:String(row.provider_job_id)},
+    datePosted:posted,validThrough:until.toISOString(),
+    hiringOrganization:{'@type':'Organization',name:row.provider},
+    jobLocation:{'@type':'Place',address:Object.assign({'@type':'PostalAddress'},
+      parts.length>1?{addressLocality:parts[0]}:{},{addressCountry:parts.at(-1)})},
+    directApply:false,url:BASE+path(row)};
+  if(categoryType(row)==='internships')job.employmentType='INTERN';
+  return job;
+}
+function shell(title,description,url,body,index=true,extra=null){
+  const structured=JSON.stringify(extra?[{'@context':'https://schema.org','@type':'WebPage',name:title,url:BASE+url,description,
+      isPartOf:{'@type':'WebSite',name:'OppMatcher',url:BASE}},extra]:{'@context':'https://schema.org','@type':'WebPage',name:title,url:BASE+url,description,
       isPartOf:{'@type':'WebSite',name:'OppMatcher',url:BASE}}).replace(/</g,'\\u003c');
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
   '<meta name="robots" content="'+(index?'index,follow':'noindex,follow')+'">'+
@@ -168,7 +196,7 @@ function detail(row){
     '<div class="related"><h2>Continue researching</h2><p><a href="/opportunities/'+esc(category)+'">More '+esc(category)+'</a><a href="/blog/scholarship-eligibility-checklist/">Eligibility checklist</a><a href="/blog/scholarship-application-documents/">Application documents</a><a href="/blog/international-internships-graduate-placements/">Internship guide</a></p></div>';
   return shell(detailMetaTitle(row,state),
     detailMetaDescription(row,state),
-    path(row),body,open);
+    path(row),body,open,jobPostingSchema(row));
 }
 function locationDirectory(rows,selected=''){
  const countries=liveCountries(rows);

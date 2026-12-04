@@ -79,7 +79,9 @@ export function hubSection(matches) {
   return START + `<section class="programmeIndex"><h2>${matches.length} ${noun} tracked in this category</h2>` +
     `<p>Each one links to its own page with the current status, deadline, eligibility and the official source, re-checked against the provider.</p>` +
     `<div class="grid">${matches.map(r => `<article class="card"><h3><a href="${esc(pathFor(r))}">${esc(r.title)}</a></h3><p>${esc(facts(r))}</p></article>`).join('')}</div>` +
-    `<p><a href="/opportunity">See all ${rows.length} programmes with their current status →</a></p></section>` + END;
+    `<p><a href="/opportunity">See all ${rows.length} programmes with their current status →</a></p></section>` +
+    '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', numberOfItems: matches.length,
+      itemListElement: matches.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: 'https://oppmatcher.tech' + pathFor(r), name: r.title })) }).replace(/</g, '\\u003c') + '</script>' + END;
 }
 
 function inject(html, block) {
