@@ -75,3 +75,8 @@ test('new list pages are routed and in the dynamic sitemap', () => {
     assert.ok(v.rewrites.some(r => r.source === src), src);
   assert.match(readFileSync(new URL('../api/public-opportunities.js', import.meta.url), 'utf8'), /listSitemapEntries\(d,/);
 });
+
+test('vercel.json stays within Vercel schema limits', () => {
+  const v = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'));
+  assert.ok(v.buildCommand.length <= 256, 'buildCommand must be 256 characters or fewer');
+});
