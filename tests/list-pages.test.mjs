@@ -88,3 +88,21 @@ test('unreviewed auto-collected records stay off the list pages', async () => {
   assert.ok(curated({ ...auto, last_recheck_outcome: 'manual_verified_2026-12-05: official page' }));
   assert.ok(!closingSoon([auto]).length && !fullyFunded([auto]).length);
 });
+
+test('nationality x study level pages use verified levels and the same thresholds', async () => {
+  const { levelBySlug, levelSplit, renderLevel, atLevel } = await import('../lib/list-pages.js');
+  const masters = levelBySlug('masters');
+  const withLv = programmes.map((p, i) => ({ ...p, study_levels: i % 2 ? ['masters', 'phd'] : ['masters'] }));
+  assert.ok(!atLevel({ study_levels: [] }, masters), 'no verified level means no listing');
+  const s = levelSplit(pk, masters, { programmes: withLv, rules, routes: [] });
+  assert.ok(destinationQualifies(s));
+  const html = renderLevel(pk, masters, s);
+  assert.match(html, /<link rel="canonical" href="https:\/\/oppmatcher\.tech\/scholarships\/for\/pakistan\/masters\/">/);
+  faqMatches(html);
+  for (const c of COUNTRIES) for (const l of ['masters', 'phd', 'undergraduate']) {
+    const t = renderLevel(c, levelBySlug(l), { named: [], open: [] }).match(/<title>([^<]*)<\/title>/)[1];
+    assert.ok(t.length <= 65, t);
+  }
+  const none = levelSplit(pk, masters, { programmes, rules, routes: [] });
+  assert.equal(none.named.length + none.open.length, 0, 'records without study_levels never appear');
+});

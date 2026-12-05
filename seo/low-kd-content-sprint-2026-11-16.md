@@ -363,3 +363,8 @@ Competitor teardown: Claude Docs "OppMatcher competitor SEO teardown". JobPostin
 - Data issue spotted: "Scholarships Coordinator, NCP MASS" (a job) appears in the scholarships index; review auto-ingested items.
 - List pages (fully-funded, closing-soon, nationality×destination) exclude AUTO-* records unless last_recheck_outcome is manual_verified_… (73 auto records include duplicates, 13 UNESCO sector entries and generic "Scholarships and funding" pages). Nationality pages already only use curated country rules.
 - Build fix: Vercel caps buildCommand at 256 chars; deploy-guard test list now lives in tools/deploy-guard.sh.
+
+## 2026-12-05 — Week 3 (manual session)
+- New table opportunity_study_levels (opportunity_id, levels ⊂ {bachelor,masters,phd}, source_url, note, verified_at). Filled for all 42 curated SCH-* records from each programme's official site (5 Dec 2026). Not used by the matcher.
+- New pages /scholarships/for/<nationality>/<masters|phd|undergraduate>/ — same thresholds as destination pages (≥5 naming the country, ≥8 total); records without a verified level never appear. Expected live: master's for PK, IN, NG, BD, KE, GH, ET, UG, ID, NP; PhD for PK.
+- Next: add verified study levels to fellowships, and add new verified university awards (only from official pages).

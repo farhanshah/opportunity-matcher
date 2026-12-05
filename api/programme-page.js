@@ -3,7 +3,7 @@ import { db } from '../lib/db.js';
 import { renderProgramme, renderHub, externalIdFromSlug, slugFor, pathFor } from '../lib/programme-pages.js';
 import { withChrome } from '../lib/site-chrome.js';
 import { countryBySlug, classify, loadNationalityData, qualifyingCountries, renderNationality, MIN_NAMED } from '../lib/nationality-pages.js';
-import { destBySlug, destinationSplit, destinationQualifies, qualifyingDestinations, renderDestination, fullyFunded, renderFullyFunded, closingSoon, renderClosingSoon, MIN_CLOSING } from '../lib/list-pages.js';
+import { levelBySlug, levelSplit, qualifyingLevels, renderLevel, destBySlug, destinationSplit, destinationQualifies, qualifyingDestinations, renderDestination, fullyFunded, renderFullyFunded, closingSoon, renderClosingSoon, MIN_CLOSING } from '../lib/list-pages.js';
 
 async function rows(sql) {
   return sql`
@@ -37,6 +37,14 @@ export default async function handler(req, res) {
       const xs = closingSoon(data.programmes);
       return send(renderClosingSoon(xs), xs.length < MIN_CLOSING);
     }
+    if (nationality && levelBySlug(destSlug)) {
+      const country = countryBySlug(nationality), level = levelBySlug(destSlug);
+      const data = country && await loadNationalityData(sql);
+      const split = data && levelSplit(country, level, data);
+      if (!split || !destinationQualifies(split)) { res.setHeader('X-Robots-Tag', 'noindex'); return res.status(404).send('No page for this nationality and study level yet'); }
+      const sib = qualifyingLevels(data).filter(q => q.c === country && q.l !== level).concat(qualifyingDestinations(data).filter(q => q.c === country));
+      return send(renderLevel(country, level, split, sib));
+    }
     if (nationality && destSlug) {
       const country = countryBySlug(nationality), dest = destBySlug(destSlug);
       const data = country && dest && await loadNationalityData(sql);
@@ -53,7 +61,7 @@ export default async function handler(req, res) {
       const others = qualifyingCountries(data).map(x => x.c).filter(c => c !== country);
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
-      const dests = qualifyingDestinations(data).filter(q => q.c === country);
+      const dests = qualifyingLevels(data).filter(q => q.c === country).map(q => ({ d: { slug: q.l.slug, label: q.l.name }, n: q.n })).concat(qualifyingDestinations(data).filter(q => q.c === country));
       return res.status(200).send(withChrome(renderNationality(country, result, others, dests), 'scholarships/'));
     }
     const all = await rows(sql);
