@@ -80,3 +80,11 @@ test('vercel.json stays within Vercel schema limits', () => {
   const v = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'));
   assert.ok(v.buildCommand.length <= 256, 'buildCommand must be 256 characters or fewer');
 });
+
+test('unreviewed auto-collected records stay off the list pages', async () => {
+  const { curated } = await import('../lib/list-pages.js');
+  const auto = { ...P(30, { application_close_date: day(5) }), external_id: 'AUTO-abc' };
+  assert.ok(!curated(auto));
+  assert.ok(curated({ ...auto, last_recheck_outcome: 'manual_verified_2026-12-05: official page' }));
+  assert.ok(!closingSoon([auto]).length && !fullyFunded([auto]).length);
+});

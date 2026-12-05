@@ -361,3 +361,5 @@ Competitor teardown: Claude Docs "OppMatcher competitor SEO teardown". JobPostin
 - NOT built: nationality × level pages — education_levels is empty on 118 records and stores prior-degree requirements, not study level. Needs a verified study-level field first.
 - NOT built: per-agency UN hubs — vacancy feed only has live roles for UNICEF, FAO, UNDP.
 - Data issue spotted: "Scholarships Coordinator, NCP MASS" (a job) appears in the scholarships index; review auto-ingested items.
+- List pages (fully-funded, closing-soon, nationality×destination) exclude AUTO-* records unless last_recheck_outcome is manual_verified_… (73 auto records include duplicates, 13 UNESCO sector entries and generic "Scholarships and funding" pages). Nationality pages already only use curated country rules.
+- Build fix: Vercel caps buildCommand at 256 chars; deploy-guard test list now lives in tools/deploy-guard.sh.
