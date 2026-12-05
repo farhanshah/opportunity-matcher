@@ -394,3 +394,18 @@ Next batch candidates:
 - Canada university awards.
 - Chinese Government Scholarship.
 - More GREAT 2027 universities, once their own pages confirm the countries.
+
+### Batch 1 follow-up: left-outs re-checked (SCH-063 to SCH-069)
+
+- Nottingham GREAT: the university page now confirms 2027 (BD/GH/GR/MX, open, closes 21 Apr 2027; this differs from the British Council's 5 May, and the university date is used).
+- Reading GREAT: the university and British Council pages agree (BD/GH, 3 May 2027). Neither says whether the form is open, so the status is "Deadline Announced" (shown as unconfirmed, not open).
+- Cranfield GREAT: the scholarship page confirms BD/KE/Türkiye, 17 May 2027, listed as ongoing. Old course pages still list Nigeria; noted in the record.
+- Westminster GREAT: India and Vietnam, 2 × £10k, closes 28 Jun 2027. Status "Deadline Announced". The British Council page is stale (2026-27, Mexico).
+- SINGA: the A*STAR page gives the benefits, and the SIT page gives the windows (2 Dec–1 Jun / 2 Jun–1 Dec). The January 2028 intake is open now.
+- Edinburgh Mastercard 2027/28: eligibility is African citizens, residents or refugees. Closed 19 Nov 2026. Funding is "See official page" because the coverage wasn't stated on the pages checked.
+- Invest Your Talent Italy: "Expected to Reopen". The country rule uses the 2026-27 call's 23 countries with effective_cycle 2026/27, flagged as subject to change.
+
+Still not added:
+- Westminster undergraduate full scholarship: the page won't load, so no deadline and an incomplete excluded-country list.
+- ANU Chancellor's: ANU's page says it is currently unavailable and only mentions 2026.
+- Utrecht Excellence: discontinued from 2026-27. Utrecht applicants are covered by the NL Scholarship (SCH-051).
