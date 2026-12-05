@@ -308,6 +308,17 @@
   "restricted": false
  },
  {
+  "external_id": "AUTO-5990BA41B9020E0E",
+  "title": "NEF Graduate Nursing Scholarship Application 2027",
+  "provider": "Current Students",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
   "external_id": "AUTO-5A0D908A28282133",
   "title": "Commonwealth Shared Scholarships",
   "provider": "Commonwealth Scholarship Commission",
@@ -786,6 +797,17 @@
   "provider": "University College London",
   "opportunity_type": "Fellowship",
   "destination_country": "United Kingdom",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false
+ },
+ {
+  "external_id": "AUTO-FAC0C67DCBA2455D",
+  "title": "KCNA Nursing Scholarships and Fall Summit Opportunities",
+  "provider": "Current Students",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
@@ -2389,5 +2411,448 @@
    "multiple fields"
   ],
   "restricted": false
+ },
+ {
+  "external_id": "SCH-043",
+  "title": "Imperial College President's PhD Scholarships 2027/28",
+  "provider": "Imperial College London",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": false
+ },
+ {
+  "external_id": "SCH-044",
+  "title": "Warwick Chancellor's PhD Scholarships 2027",
+  "provider": "University of Warwick",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": false
+ },
+ {
+  "external_id": "SCH-045",
+  "title": "University of Bristol Think Big Scholarships 2027",
+  "provider": "University of Bristol",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "secondary school",
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-046",
+  "title": "GREAT Scholarships 2027 — University of Bristol",
+  "provider": "University of Bristol / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-047",
+  "title": "University of Glasgow Global Leadership Scholarship 2027/28",
+  "provider": "University of Glasgow",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-048",
+  "title": "GREAT Scholarships 2027 — University of Glasgow",
+  "provider": "University of Glasgow / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-049",
+  "title": "GREAT Scholarships 2027 — Brunel University of London",
+  "provider": "Brunel University of London / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-050",
+  "title": "University of Edinburgh CAHSS Research Awards 2027/28",
+  "provider": "University of Edinburgh",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": false
+ },
+ {
+  "external_id": "SCH-051",
+  "title": "NL Scholarship 2027/28 (formerly Holland Scholarship)",
+  "provider": "Dutch Ministry of Education and participating Dutch universities",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Netherlands",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "secondary school",
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-052",
+  "title": "Leiden University Excellence Scholarship (LExS) 2027/28",
+  "provider": "Leiden University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Netherlands",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-053",
+  "title": "TU Delft Justus & Louise van Effen Excellence Scholarship 2027",
+  "provider": "Delft University of Technology",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Netherlands",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": false
+ },
+ {
+  "external_id": "SCH-054",
+  "title": "Amsterdam Merit Scholarship (AMS) 2027/28",
+  "provider": "University of Amsterdam",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Netherlands",
+  "funding_type": "Funding Available",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-055",
+  "title": "Uppsala University Global Scholarship 2027",
+  "provider": "Uppsala University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Sweden",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-056",
+  "title": "Anders Wall Scholarship at Uppsala University 2027",
+  "provider": "Uppsala University / Anders Wall Foundation",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Sweden",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "secondary school",
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-057",
+  "title": "Lund University Global Scholarship 2027",
+  "provider": "Lund University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Sweden",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-058",
+  "title": "KTH Scholarship 2027",
+  "provider": "KTH Royal Institute of Technology",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Sweden",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-059",
+  "title": "Chalmers Master's Scholarships 2027",
+  "provider": "Chalmers University of Technology",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Sweden",
+  "funding_type": "See official page",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-060",
+  "title": "Hong Kong PhD Fellowship Scheme 2027/28",
+  "provider": "Research Grants Council of Hong Kong",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Hong Kong",
+  "funding_type": "Funding Available",
+  "education_levels": [
+   "Bachelor's degree",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": false
+ },
+ {
+  "external_id": "SCH-061",
+  "title": "Monash Graduate Research Scholarships 2027 (Round 1)",
+  "provider": "Monash University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Australia",
+  "funding_type": "Funding Available",
+  "education_levels": [
+   "Bachelor's degree",
+   "master",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": false
+ },
+ {
+  "external_id": "SCH-062",
+  "title": "Monash International Leadership Scholarship",
+  "provider": "Monash University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Australia",
+  "funding_type": "Funding Available",
+  "education_levels": [
+   "secondary school"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": false
+ },
+ {
+  "external_id": "SCH-063",
+  "title": "GREAT Scholarships 2027 — University of Nottingham",
+  "provider": "University of Nottingham / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-064",
+  "title": "GREAT Scholarships 2027 — University of Reading",
+  "provider": "University of Reading / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-065",
+  "title": "GREAT Scholarships 2027 — Cranfield University",
+  "provider": "Cranfield University / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-066",
+  "title": "GREAT Scholarships 2027 — University of Westminster",
+  "provider": "University of Westminster / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-067",
+  "title": "Singapore International Graduate Award (SINGA) — January 2028 intake",
+  "provider": "A*STAR / NUS / NTU / SMU / SUTD / SIT",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Singapore",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "science and engineering"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-068",
+  "title": "Mastercard Foundation Scholars Program at Edinburgh 2027/28",
+  "provider": "University of Edinburgh / Mastercard Foundation",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "See official page",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true
+ },
+ {
+  "external_id": "SCH-069",
+  "title": "Invest Your Talent in Italy Scholarships",
+  "provider": "Italian Ministry of Foreign Affairs / ICE / Uni-Italia",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Italy",
+  "funding_type": "Funding Available",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "engineering",
+   "architecture and design",
+   "economics and management"
+  ],
+  "restricted": true
  }
 ]
