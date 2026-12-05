@@ -369,3 +369,28 @@ Competitor teardown: Claude Docs "OppMatcher competitor SEO teardown". JobPostin
 - New pages /scholarships/for/<nationality>/<masters|phd|undergraduate>/ — same thresholds as destination pages (≥5 naming the country, ≥8 total); records without a verified level never appear. Expected live: master's for PK, IN, NG, BD, KE, GH, ET, UG, ID, NP; PhD for PK.
 - Next: add verified study levels to fellowships, and add new verified university awards (only from official pages).
 - /internships/paid/ rebuilt as the linkable asset: "Paid UN Internships 2027: Who Pays Interns and How Much" — 21 organisations, each row linked to the official page with its check date; UNESCO and ITU noted as unpaid. Rows dated 19 Aug 2026 need re-checking (lead run: re-verify 5 per run). Benefits stored for INT-001/004/005/006/007/009.
+
+## 2026-12-05 — University awards batch 1 (SCH-043 to SCH-062, manual session)
+
+20 awards added. Each was checked on its official page (or the British Council GREAT page plus the university page). Every award has a country_scope rule, an opportunity_study_levels row and `manual_verified_2026-12-05` evidence.
+
+- UK: Imperial President's PhD, Warwick Chancellor's PhD, Bristol Think Big, Glasgow Global Leadership, Edinburgh CAHSS Research Awards.
+- UK, GREAT 2027: Bristol (India, Malaysia, USA), Glasgow (Pakistan, Bangladesh, Vietnam), Brunel (India, Indonesia; marked Opening Soon because Brunel says applications are not open yet).
+- Netherlands: NL Scholarship, Leiden LExS (closed 1 Dec), TU Delft van Effen (closed 1 Dec), UvA Amsterdam Merit.
+- Sweden: Uppsala Global, Anders Wall (African citizens), Lund Global (expected to reopen; no date guessed), KTH, Chalmers.
+- Other: Hong Kong PhD Fellowship (closed 1 Dec), Monash Graduate Research Round 1, Monash International Leadership.
+
+Left out because the sources were missing or conflicting:
+- Nottingham, Reading and Cranfield GREAT (university and British Council country lists don't match).
+- Utrecht Excellence (discontinued).
+- Westminster full scholarships (page unreachable).
+- Invest Your Talent Italy (2027 call not open, country list unknown).
+- SINGA (no dates on the official page).
+- Edinburgh Mastercard (eligibility not on the page).
+- ANU Chancellor's (2027 availability unconfirmed).
+
+Next batch candidates:
+- Germany foundations: Heinrich Böll, KAS, FES.
+- Canada university awards.
+- Chinese Government Scholarship.
+- More GREAT 2027 universities, once their own pages confirm the countries.
