@@ -4,6 +4,7 @@ import { publishedState, categoryType, narrowFacts, publicSlug, safePublicSource
 import {liveCountries,countrySlug,COUNTRY_NAMES} from '../lib/country-opportunities.js';
 import {sitemapEntries} from '../lib/programme-pages.js';
 import {loadNationalityData,qualifyingCountries,nationalitySitemapEntries} from '../lib/nationality-pages.js';
+import {listSitemapEntries} from '../lib/list-pages.js';
 import {withChrome} from '../lib/site-chrome.js';
 
 const BASE='https://oppmatcher.tech';
@@ -274,7 +275,7 @@ export default async function handler(req,res){
       const programmes=await db()`SELECT external_id,title,last_verified_at,updated_at FROM opportunities
         WHERE coalesce(title,'')<>'' AND official_source_url ~ '^https://' ORDER BY external_id`;
       // Nationality pages exist only for countries with enough named programmes.
-      let nat='';try{const d=await loadNationalityData(db());nat=nationalitySitemapEntries(qualifyingCountries(d).map(x=>x.c),new Date().toISOString().slice(0,10))}catch(e){console.error('nationality sitemap',e?.message)}
+      let nat='';try{const d=await loadNationalityData(db());nat=nationalitySitemapEntries(qualifyingCountries(d).map(x=>x.c),new Date().toISOString().slice(0,10))+listSitemapEntries(d,new Date().toISOString().slice(0,10))}catch(e){console.error('nationality sitemap',e?.message)}
       return res.status(200).send(sitemap(rows,programmes).replace('</urlset>',nat+'</urlset>'));
     }
     res.setHeader('Content-Type','text/html; charset=utf-8');

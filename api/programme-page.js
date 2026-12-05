@@ -3,6 +3,7 @@ import { db } from '../lib/db.js';
 import { renderProgramme, renderHub, externalIdFromSlug, slugFor, pathFor } from '../lib/programme-pages.js';
 import { withChrome } from '../lib/site-chrome.js';
 import { countryBySlug, classify, loadNationalityData, qualifyingCountries, renderNationality, MIN_NAMED } from '../lib/nationality-pages.js';
+import { destBySlug, destinationSplit, destinationQualifies, qualifyingDestinations, renderDestination, fullyFunded, renderFullyFunded, closingSoon, renderClosingSoon, MIN_CLOSING } from '../lib/list-pages.js';
 
 async function rows(sql) {
   return sql`
@@ -22,6 +23,28 @@ export default async function handler(req, res) {
   const nationality = String(req.query?.nationality || '').toLowerCase().replace(/\/+$/, '');
   try {
     const sql = db();
+    const list = String(req.query?.list || '').toLowerCase();
+    const destSlug = String(req.query?.dest || '').toLowerCase().replace(/\/+$/, '');
+    const send = (html, noindex) => {
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
+      if (noindex) res.setHeader('X-Robots-Tag', 'noindex');
+      return res.status(200).send(withChrome(html, 'scholarships/'));
+    };
+    if (list === 'fully-funded' || list === 'closing-soon') {
+      const data = await loadNationalityData(sql);
+      if (list === 'fully-funded') return send(renderFullyFunded(fullyFunded(data.programmes)));
+      const xs = closingSoon(data.programmes);
+      return send(renderClosingSoon(xs), xs.length < MIN_CLOSING);
+    }
+    if (nationality && destSlug) {
+      const country = countryBySlug(nationality), dest = destBySlug(destSlug);
+      const data = country && dest && await loadNationalityData(sql);
+      const split = data && destinationSplit(country, dest, data);
+      if (!split || !destinationQualifies(split)) { res.setHeader('X-Robots-Tag', 'noindex'); return res.status(404).send('No page for this nationality and destination yet'); }
+      const sib = qualifyingDestinations(data).filter(q => (q.c === country) !== (q.d === dest) && (q.c === country || q.d === dest));
+      return send(renderDestination(country, dest, split, sib));
+    }
     if (nationality) {
       const country = countryBySlug(nationality);
       const data = country && await loadNationalityData(sql);
@@ -30,7 +53,8 @@ export default async function handler(req, res) {
       const others = qualifyingCountries(data).map(x => x.c).filter(c => c !== country);
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
-      return res.status(200).send(withChrome(renderNationality(country, result, others), 'scholarships/'));
+      const dests = qualifyingDestinations(data).filter(q => q.c === country);
+      return res.status(200).send(withChrome(renderNationality(country, result, others, dests), 'scholarships/'));
     }
     const all = await rows(sql);
     res.setHeader('Content-Type', 'text/html; charset=utf-8');

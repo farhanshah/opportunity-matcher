@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node --test tests/hub-programme-links.test.mjs tests/programme-pages.test.mjs tests/seo-sitemap-integrity.test.mjs tests/adsense-public-quality.test.mjs tests/site-chrome.test.mjs tests/nationality-pages.test.mjs tests/ad-policy.test.mjs",
+  "buildCommand": "node --test tests/hub-programme-links.test.mjs tests/programme-pages.test.mjs tests/seo-sitemap-integrity.test.mjs tests/adsense-public-quality.test.mjs tests/site-chrome.test.mjs tests/nationality-pages.test.mjs tests/list-pages.test.mjs tests/ad-policy.test.mjs",
   "outputDirectory": ".",
   "functions": {
     "api/monitor.js": {
@@ -212,6 +212,30 @@
     {
       "source": "/opportunities-sitemap.xml",
       "destination": "/api/public-opportunities?format=sitemap"
+    },
+    {
+      "source": "/scholarships/fully-funded",
+      "destination": "/api/programme-page?list=fully-funded"
+    },
+    {
+      "source": "/scholarships/fully-funded/",
+      "destination": "/api/programme-page?list=fully-funded"
+    },
+    {
+      "source": "/scholarships/closing-soon",
+      "destination": "/api/programme-page?list=closing-soon"
+    },
+    {
+      "source": "/scholarships/closing-soon/",
+      "destination": "/api/programme-page?list=closing-soon"
+    },
+    {
+      "source": "/scholarships/for/:nationality/:dest",
+      "destination": "/api/programme-page?nationality=:nationality&dest=:dest"
+    },
+    {
+      "source": "/scholarships/for/:nationality/:dest/",
+      "destination": "/api/programme-page?nationality=:nationality&dest=:dest"
     },
     {
       "source": "/scholarships/for/:nationality",

@@ -354,3 +354,10 @@ Competitor teardown: Claude Docs "OppMatcher competitor SEO teardown". JobPostin
 - Retitled 8 guides (none edited in the last 14 days): chevening-scholarship-application-guide, daad-scholarships-germany-guide, erasmus-mundus-joint-masters-application, who-internships-guide, unhcr-internships-guide, australia-awards-scholarships-guide, gates-cambridge-scholarship-application, marie-curie-postdoctoral-fellowships-guide.
 - Added official-source fact boxes/comparison tables (checked 5 Dec 2026): Chevening (what it pays, 2,800 h, 2-yr return, 6 Oct 2026 close, 8 Jul 2027 offer), DAAD (master's €992; EPOS doctoral €1,400 from Feb 2026; overview example €1,300), Erasmus Mundus (€1,400/month, max 24 months/€33,600, no fees for holders), WHO (living allowance for eligible interns since 2020), UNHCR (allowance for non-sponsored interns, return travel), Australia Awards (2027 intake benefits).
 - Do not re-edit these 8 guides before 19 Dec. Measure CTR/position for them on 19 Dec vs 22 Nov–1 Dec.
+
+## 2026-12-05 — Week 2 (manual session)
+- New data-built pages (api/programme-page.js + lib/list-pages.js, in dynamic sitemap): /scholarships/fully-funded/ (all Fully Funded programmes, open → opening soon → closed), /scholarships/closing-soon/ (open/opening with official deadline in next 60 days; noindex below 3), /scholarships/for/<nationality>/<uk|usa|germany|…>/ (indexed only with ≥5 programmes naming the country and ≥8 in total).
+- Nationality pages link to their qualifying destination pages; /scholarships/ and the fully-funded guide link to the new lists.
+- NOT built: nationality × level pages — education_levels is empty on 118 records and stores prior-degree requirements, not study level. Needs a verified study-level field first.
+- NOT built: per-agency UN hubs — vacancy feed only has live roles for UNICEF, FAO, UNDP.
+- Data issue spotted: "Scholarships Coordinator, NCP MASS" (a job) appears in the scholarships index; review auto-ingested items.
