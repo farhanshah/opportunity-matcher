@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { COUNTRIES, classify, MIN_NAMED, WIDE_LIST, renderNationality, countryBySlug } from '../lib/nationality-pages.js';
+import { COUNTRIES, classify, MIN_NAMED, WIDE_LIST, renderNationality, countryBySlug, nationalityTitle } from '../lib/nationality-pages.js';
 
 const P = (id, ext, extra = {}) => ({ id, external_id: ext, title: 'Programme ' + ext, provider: 'P', opportunity_type: 'Scholarship', status: 'Open', ...extra });
 const programmes = [P('a', 'SCH-1'), P('b', 'SCH-2'), P('c', 'SCH-3'), P('d', 'SCH-4'), P('e', 'SCH-5')];
@@ -32,9 +32,11 @@ test('thin nationality pages are refused and the page is honest about how it is 
   assert.match(html, /<link rel="canonical" href="https:\/\/oppmatcher\.tech\/scholarships\/for\/kenya\/">/);
   assert.match(html, /confirm eligibility on the official page/);
   assert.match(html, /Never pay to apply/);
+  const faq = JSON.parse(html.match(/<script type="application\/ld\+json">(\{"@context":"https:\/\/schema.org","@type":"FAQPage".*?)<\/script>/)[1]);
+  for (const q of faq.mainEntity) assert.ok(html.includes('<h3>' + q.name.replace(/&/g, '&amp;') + '</h3>'), 'FAQ schema matches visible text: ' + q.name);
   const title = html.match(/<title>([^<]*)<\/title>/)[1];
   assert.ok(title.length <= 65, title);
-  for (const c of COUNTRIES) assert.ok(`Scholarships for ${c.adj} Students | OppMatcher`.length <= 65, c.slug);
+  for (const c of COUNTRIES) assert.ok(nationalityTitle(c).length <= 65, c.slug);
 });
 
 test('nationality pages are routed, in the dynamic sitemap and linked from the nationality hub', () => {

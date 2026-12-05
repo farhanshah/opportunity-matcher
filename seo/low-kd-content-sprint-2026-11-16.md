@@ -347,3 +347,10 @@ Not changed (official page silent): EPFL (15 Dec, no year), Cambridge Trust (cou
 **Review queue:** 6 pending_review (all last 7 days; was 27).
 
 **Outreach:** no new replies (Sheffield answered by Farhan 27 Nov; Aberdeen auto-reply only). Suggested targets: Nottingham "External sources of funding", Cambridge "External funding searches", SOAS "External scholarships".
+
+## 2026-12-05 — Week 1 of the competitor plan (manual session)
+Competitor teardown: Claude Docs "OppMatcher competitor SEO teardown". JobPosting + hub ItemList were already shipped by the 4 Dec lead run (05a31f7).
+- Nationality pages: title now "Scholarships for <Adj> Students 2027" (brand kept when ≤65), fully-funded count in description, "statuses last checked" line, data-built FAQ section + FAQPage schema (answers built only from the rows on the page).
+- Retitled 8 guides (none edited in the last 14 days): chevening-scholarship-application-guide, daad-scholarships-germany-guide, erasmus-mundus-joint-masters-application, who-internships-guide, unhcr-internships-guide, australia-awards-scholarships-guide, gates-cambridge-scholarship-application, marie-curie-postdoctoral-fellowships-guide.
+- Added official-source fact boxes/comparison tables (checked 5 Dec 2026): Chevening (what it pays, 2,800 h, 2-yr return, 6 Oct 2026 close, 8 Jul 2027 offer), DAAD (master's €992; EPOS doctoral €1,400 from Feb 2026; overview example €1,300), Erasmus Mundus (€1,400/month, max 24 months/€33,600, no fees for holders), WHO (living allowance for eligible interns since 2020), UNHCR (allowance for non-sponsored interns, return travel), Australia Awards (2027 intake benefits).
+- Do not re-edit these 8 guides before 19 Dec. Measure CTR/position for them on 19 Dec vs 22 Nov–1 Dec.
