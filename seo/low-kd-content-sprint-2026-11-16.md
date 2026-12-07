@@ -409,3 +409,45 @@ Still not added:
 - Westminster undergraduate full scholarship: the page won't load, so no deadline and an incomplete excluded-country list.
 - ANU Chancellor's: ANU's page says it is currently unavailable and only mentions 2026.
 - Utrecht Excellence: discontinued from 2026-27. Utrecht applicants are covered by the NL Scholarship (SCH-051).
+
+## 2026-12-07 — Weekly Search Console review
+
+**Final GSC window:** 4 Nov–1 Dec 2026 (final), query/page and page dimensions from the connected `sc-domain:oppmatcher.tech` property.
+
+- Current: **2,666 impressions, 15 clicks, 0.56% CTR**, 103 pages with impressions.
+- Prior final 28 days: **7 Oct–3 Nov 2026: 991 impressions, 11 clicks, 1.11% CTR**, 60 pages.
+- Change: impressions **+169.1%**, clicks **+36.4%**, CTR down from **1.11% to 0.56%**. The larger impression base is positive, but click efficiency fell.
+- The dated 3 Dec repo baseline (3–30 Nov) recorded **2,437 impressions and 16 clicks**; it overlaps the current final window, so it is not treated as an independent control period.
+
+**Striking-distance query/page pairs (5–20 average position, zero/weak CTR):**
+- scholarship level → `/blog/scholarship-eligibility-checklist/`: 30 impressions, pos 10.1, 0 clicks.
+- paid vs unpaid internships abroad → `/blog/paid-vs-unpaid-internships-abroad/`: 5 impressions, pos 7.4, 0 clicks.
+- GovAI fellowship → `/programmes/govai-fellowship/`: 5 impressions, pos 9.6, 0 clicks.
+- Gov AI fellowship → same: 4 impressions, pos 9.3, 0 clicks.
+- scholarship eligibility requirements → `/blog/scholarship-eligibility-checklist/`: 5 impressions, pos 18.2, 0 clicks.
+- OECD application status → `/blog/oecd-internship-programme-guide/`: 3 impressions, pos 7.7, 0 clicks.
+- OECD internship programme → same: 3 impressions, pos 6.7, 0 clicks.
+- Erasmus Mundus course catalogue → `/blog/erasmus-mundus-course-catalogue-guide/`: 1 impression, pos 14, 0 clicks.
+- Erasmus Mundus Joint Masters catalogue → same: 1 impression, pos 16, 0 clicks.
+- Knight Hennessy application → `/blog/knight-hennessy-scholars-application/`: 2 impressions, pos 6, 0 clicks.
+- MSCA mobility rule → `/blog/msca-postdoctoral-mobility-rules/`: 1 impression, pos 10, 0 clicks.
+- internship application via the UNDP vacancy → `/blog/undp-internships-application-guide/`: 1 impression, pos 10, 0 clicks.
+- internship with visa sponsorship in Europe → `/internships/europe/`: 1 impression, pos 20, 0 clicks.
+- UNESCO internship application → `/blog/unesco-internship-programme-guide/`: 2 impressions, pos 10, 0 clicks.
+- what is a master's fellowship → `/blog/us-graduate-assistantship-vs-fellowship/`: 1 impression, pos 11, 0 clicks.
+
+**Content action:** improved the existing UNESCO internship guide rather than creating a duplicate. Added a direct H2 for “Are UNESCO internships paid?”, a current-status section checked 7 Dec 2026, an original SVG funding/status visual with descriptive accessible text, and updated Article `dateModified`. Official UNESCO sources confirm internships are unpaid and the current All Sectors/Bureaus notice has a 31 Dec 2026 deadline; the notice is a candidate pool, not a guaranteed placement.
+
+- Content commit: `896ca13869df428e3e20d57ac08704c558debb7e`
+- Sitemap commit: `466191e32dfa640ff0142b2a5a06077455bedad8`
+- Sitemap lastmod for the UNESCO guide: `2026-12-07`
+- Production deployment for the sitemap commit: `dpl_DTUpDycc2UzHBFTs8fdT5Kgeycdm`, currently **BUILDING**. Publication/deployment is therefore **not yet verified READY**.
+- GitHub combined status for that commit currently reports Vercel **pending**.
+- No package.json test script exists. The repo contains test files, but a runnable npm test command is not declared. Full test execution was not claimed.
+- OpenSEO keyword-metrics request failed because the organisation has insufficient credits; KD/volume for new keyword ideas are therefore **unknown** this run.
+
+**Official-source checks:** OECD confirms its internship programme accepts students enrolled for the full internship and primarily allocates internships to OECD-member nationals, with specific non-member exceptions. OECD's current application vacancy says applications are accepted until 31 Dec 2026 before a new vacancy is published. UNESCO's current programme page says interns are unpaid, while current sector notices show 31 Dec 2026 deadlines. Erasmus+ says EMJM students apply directly to the programme institution and full scholarships are available for the best students. Do not treat catalogue presence as proof of scholarship availability.
+
+**Competitor/SERP note:** current SERPs include OECD's own careers pages, SmartRecruiters' OECD vacancy, Eurodesk, IES Abroad, Go Overseas and other third-party internship guides. No paid Ahrefs/SEMrush authority metrics were used.
+
+**Next action:** wait for the UNESCO deployment to become READY, then re-check the final URL and sitemap; do not make another edit to pages changed in the previous 14 days unless a factual error is found. Monitor the 5–20 position query clusters for 1–2 weeks before further title/meta rewrites.
