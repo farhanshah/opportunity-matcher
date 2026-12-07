@@ -451,3 +451,29 @@ Still not added:
 **Competitor/SERP note:** current SERPs include OECD's own careers pages, SmartRecruiters' OECD vacancy, Eurodesk, IES Abroad, Go Overseas and other third-party internship guides. No paid Ahrefs/SEMrush authority metrics were used.
 
 **Next action:** wait for the UNESCO deployment to become READY, then re-check the final URL and sitemap; do not make another edit to pages changed in the previous 14 days unless a factual error is found. Monitor the 5–20 position query clusters for 1–2 weeks before further title/meta rewrites.
+## 7 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC, 7 Nov–4 Dec):** 3,167 impressions, 16 clicks (0.51% CTR) vs 2,437 / 16 last run (+30% impressions, clicks flat). Daily impressions peaked at 327 on 2 Dec. Only striking-distance row (pos 5–20, ≥20 impr): "scholarship level" → /blog/scholarship-eligibility-checklist/ (62 impr, pos 9.4, 0 clicks) — page frozen (edited 30 Nov); handle after 14 Dec.
+
+**SEO changes (title/meta only, 3 pages last modified before 23 Nov; content unchanged, no dateModified change):**
+1. `/blog/commonwealth-masters-scholarship-guide/` — "Commonwealth Master's Scholarship: Requirements and Nomination"; meta names citizenship/residence, no earlier UK master's, CSC + nominator (45 impr, pos 26.6; queries "commonwealth scholarship requirements for masters").
+2. `/blog/internships-after-graduation-eligibility/` — "Internships After Graduation: How Long Can You Apply?"; meta states UNICEF 2 yrs / UNDP 1 yr by start / OECD enrolment, from the page's own sourced table (22 impr, pos 7.1, 0 clicks).
+3. `/blog/remote-internships-international-students/` — "Remote Internships for International Students: Who Can Apply" (14 impr, pos 7.5, 0 clicks).
+Do not re-edit these before 21 Dec. Tests: 13 failures (baseline).
+
+**Deferred (frozen until ~14 Dec):** /blog/scholarship-application-documents/ (264 impr, pos 11.9, 0.76% CTR) — best CTR candidate next run; /programmes/govai-fellowship/ (120 impr, pos 26.5; "govai fellowship" pos 11–19).
+
+**Data health (Neon):** re-checked last run's flags. Updated (`manual_verified_2026-12-07: …`):
+- EPFL Master Excellence Fellowship (SCH-026): Opening Soon → Deadline Announced, close 15 Dec 2026 (epfl.ch: "New deadline for the 2027 EPFL Master Excellence Fellowship"; external candidates by 15 December; page does not say "open").
+- ILO Internship Programme (INT-014): Opening Soon → Expected to Reopen (roster normally opens April and October; no current call).
+- IMF FIP (INT-003): stale expected_reopen_date (1 Dec) cleared; imf.org gives no 2027 dates (aggregators list a "2027 FIP – Economists" vacancy — owner to confirm on IMF careers site before marking Open).
+Confirmed unchanged: Gates Cambridge (8 Dec 2026 or 6 Jan 2027 by course — auto-close on 8 Dec will mark it Closed although some courses run to 6 Jan); USEFP Fulbright (1 Apr 2026) and Humphrey (20 May 2026) Pakistan routes are correctly Closed for the 2027 cycle (USEFP pages "Closed", no 2028 dates). Rotary 2027-28 closed, 2028-29 opens Feb 2027 (matches DB).
+Not changed (official page silent or stale): Cambridge Trust (course funding deadlines; no explicit open statement), Oxford Pershing (page still shows 6 Jan 2025), OneBeat (page cache shows 2024 cycle).
+Paid-internships table re-checks (5 rows dated 19 Aug) not done this run.
+
+**Needs re-verification next run:** Gates Cambridge status after 8 Dec (6 Jan courses); IMF 2027 FIP on IMF careers site; EPFL after 15 Dec; Cambridge Trust status wording.
+
+**Nationality pages:** /nigeria/, /ghana/, /india/ all 200 with 20-row tables; no 5xx, no Open rows with past deadlines. India tag line counts EBRD (Rolling) in "4 open now" while only 3 rows say Open — minor.
+
+**Review queue:** 23 pending_review (all from the last 7 days; was 6). Biggest groups: Study in Lithuania ×5, Rachel and Alan Wyatt STS ×2; 9 high-risk items incl. Maastricht NL-High Potential (SCH-027).
+
+**Outreach:** no new replies. Suggested targets: Imperial "External scholarships", Oxford graduate "External scholarships", Birmingham "Scholarships for international students".
