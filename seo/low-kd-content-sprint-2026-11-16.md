@@ -477,3 +477,10 @@ Paid-internships table re-checks (5 rows dated 19 Aug) not done this run.
 **Review queue:** 23 pending_review (all from the last 7 days; was 6). Biggest groups: Study in Lithuania ×5, Rachel and Alan Wyatt STS ×2; 9 high-risk items incl. Maastricht NL-High Potential (SCH-027).
 
 **Outreach:** no new replies. Suggested targets: Imperial "External scholarships", Oxford graduate "External scholarships", Birmingham "Scholarships for international students".
+
+## 2026-12-09: AdSense prep: unreviewed auto pages set to noindex
+
+- The 78 AUTO-* programme pages that nobody has checked by hand now return `noindex,follow` (meta tag and X-Robots-Tag header). They are left out of the sitemap, the /opportunity hub, the "related" links and the static hub programme indexes. They still work for users inside the matcher.
+- Rule: `indexable(row)` in lib/programme-pages.js. A page becomes indexable again when last_recheck_outcome starts with `manual_verified`.
+- Why: in GSC these pages had 0 impressions over 28 days, and some had generic titles or machine-written notes, which put the AdSense "low-value content" review at risk.
+- Plan: wait 3–5 days for a recrawl, then submit for AdSense review (target around 15 Dec).

@@ -10,7 +10,8 @@ export default async function handler(req, res) {
       SELECT external_id,title,provider,opportunity_type,destination_country,funding_type,
         education_levels,fields_of_study,
         (jsonb_array_length(coalesce(eligible_nationalities,'[]'))>0
-          AND NOT eligible_nationalities ? 'All Nationalities') AS restricted
+          AND NOT eligible_nationalities ? 'All Nationalities') AS restricted,
+        coalesce(last_recheck_outcome,'') ILIKE 'manual_verified%' AS manual
       FROM opportunities
       WHERE coalesce(title,'')<>'' AND official_source_url ~ '^https://'
       ORDER BY external_id`;

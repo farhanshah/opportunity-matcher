@@ -1,6 +1,6 @@
 // Public, indexable programme pages: /opportunity and /opportunity/<slug>.
 import { db } from '../lib/db.js';
-import { renderProgramme, renderHub, externalIdFromSlug, slugFor, pathFor } from '../lib/programme-pages.js';
+import { renderProgramme, renderHub, externalIdFromSlug, slugFor, pathFor, indexable } from '../lib/programme-pages.js';
 import { withChrome } from '../lib/site-chrome.js';
 import { countryBySlug, classify, loadNationalityData, qualifyingCountries, renderNationality, MIN_NAMED } from '../lib/nationality-pages.js';
 import { levelBySlug, levelSplit, qualifyingLevels, renderLevel, destBySlug, destinationSplit, destinationQualifies, qualifyingDestinations, renderDestination, fullyFunded, renderFullyFunded, closingSoon, renderClosingSoon, MIN_CLOSING } from '../lib/list-pages.js';
@@ -11,7 +11,7 @@ async function rows(sql) {
       application_open_date,application_close_date,expected_reopen_date,application_route,
       application_url,official_source_url,eligible_nationalities,education_levels,fields_of_study,
       minimum_gpa,minimum_age,maximum_age,work_experience_months,english_requirement,application_fee,
-      benefits,eligibility_notes,last_verified_at,updated_at
+      benefits,eligibility_notes,last_verified_at,updated_at,last_recheck_outcome
     FROM opportunities
     WHERE coalesce(title,'')<>'' AND official_source_url ~ '^https://'
     ORDER BY external_id`;
@@ -68,14 +68,15 @@ export default async function handler(req, res) {
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     // CDN keeps serving the last good copy for a day if the database is briefly unavailable.
     res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
-    if (!slug) return res.status(200).send(withChrome(renderHub(all), 'opportunity/'));
+    if (!slug) return res.status(200).send(withChrome(renderHub(all.filter(indexable)), 'opportunity/'));
     const id = externalIdFromSlug(slug);
     const row = id && all.find(r => r.external_id === id);
     if (!row) { res.setHeader('X-Robots-Tag', 'noindex'); return res.status(404).send('Programme not found'); }
     if (slugFor(row) !== slug) { res.setHeader('Location', pathFor(row)); return res.status(301).end(); }
-    const related = all.filter(r => r !== row && r.opportunity_type === row.opportunity_type)
+    const related = all.filter(r => r !== row && indexable(r) && r.opportunity_type === row.opportunity_type)
       .sort((a, b) => (a.destination_country === row.destination_country ? 0 : 1) - (b.destination_country === row.destination_country ? 0 : 1))
       .slice(0, 6);
+    if (!indexable(row)) res.setHeader('X-Robots-Tag', 'noindex');
     return res.status(200).send(withChrome(renderProgramme(row, related), 'opportunity/'));
   } catch (e) {
     console.error('Programme page unavailable', e?.message);

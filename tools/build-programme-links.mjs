@@ -126,6 +126,8 @@ export function hubRows(list) {
   const kept = new Map();
   const rank = r => (String(r.external_id).startsWith('AUTO-') ? 1 : 0);
   for (const r of [...list].sort((a, b) => rank(a) - rank(b) || a.external_id.localeCompare(b.external_id))) {
+    // Unreviewed auto-discovered records are noindex, so hubs don't link them.
+    if (rank(r) && !r.manual) continue;
     if (HIDE_PROVIDER.test(r.provider || '') || HIDE_TITLE.test((r.title || '').trim())) continue;
     const key = titleKey(r.title);
     if (!kept.has(key)) kept.set(key, r);

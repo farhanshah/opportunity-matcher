@@ -272,7 +272,7 @@ export default async function handler(req,res){
     if(format==='sitemap'){
       res.setHeader('Content-Type','application/xml; charset=utf-8');
       res.setHeader('Cache-Control','public, s-maxage=300, stale-while-revalidate=300');
-      const programmes=await db()`SELECT external_id,title,last_verified_at,updated_at FROM opportunities
+      const programmes=await db()`SELECT external_id,title,last_verified_at,updated_at,last_recheck_outcome FROM opportunities
         WHERE coalesce(title,'')<>'' AND official_source_url ~ '^https://' ORDER BY external_id`;
       // Nationality pages exist only for countries with enough named programmes.
       let nat='';try{const d=await loadNationalityData(db());nat=nationalitySitemapEntries(qualifyingCountries(d).map(x=>x.c),new Date().toISOString().slice(0,10))+listSitemapEntries(d,new Date().toISOString().slice(0,10))}catch(e){console.error('nationality sitemap',e?.message)}
