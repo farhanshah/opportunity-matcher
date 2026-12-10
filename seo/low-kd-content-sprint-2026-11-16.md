@@ -484,3 +484,24 @@ Paid-internships table re-checks (5 rows dated 19 Aug) not done this run.
 - Rule: `indexable(row)` in lib/programme-pages.js. A page becomes indexable again when last_recheck_outcome starts with `manual_verified`.
 - Why: in GSC these pages had 0 impressions over 28 days, and some had generic titles or machine-written notes, which put the AdSense "low-value content" review at risk.
 - Plan: wait 3–5 days for a recrawl, then submit for AdSense review (target around 15 Dec).
+
+## 10 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC, 10 Nov–7 Dec):** 3,943 impressions, 17 clicks (0.43% CTR) vs 3,167 / 16 last run (+24.5% impressions, +1 click). Daily impressions peaked at 343 on 7 Dec, but average position slid from ~10–20 to ~30–37 since 28 Nov (more long-tail impressions at low positions). Only striking-distance row (pos 5–20, ≥20 impr): "scholarship level" → /blog/scholarship-eligibility-checklist/ (87 impr, pos 9.2, 0 clicks) — frozen until 14 Dec (edited 30 Nov/1 Dec); first candidate next run.
+
+**SEO changes (3 pages, all last edited 25 Nov):**
+1. `/blog/scholarship-application-documents/` (299 impr, pos 12.9, 0.67% CTR) — title "Documents Required for Scholarship Applications: Checklist", new meta/OG; new H2 "How to upload scholarship documents to an online portal" (original guidance, no programme facts). dateModified/"Updated" + sitemap lastmod 2026-12-10. Queries: "which documents are required for scholarship form", "scholarship upload documents".
+2. `/blog/oecd-internship-programme-guide/` (94 impr, pos 16.8) — title/meta only: "OECD Internship Programme: Eligibility and Application Status" (queries "oecd internship programme" pos 6.7, "oecd application status" pos 7.5; page already has the status section).
+3. `/blog/daad-vs-university-scholarship-germany/` (96 impr, pos 14.7) — title/meta only: "What Is a DAAD Scholarship? DAAD vs University Funding" ("what is daad scholarship", "daad scholarship in germany").
+Do not re-edit these before 24 Dec. Tests: 13 failures (baseline).
+
+**Data health (Neon):** stale list: Cambridge Trust (SCH-032), Oxford Pershing (SCH-035) >30 days; Humboldt ICF (AUTO-4462447B20B31B2A) expected_reopen 7 Dec passed. 15 blocked monitored sources (IMF, OneBeat, Rotary ×2, State Dept ×4, UNHCR ×3, Oxford ×4) — unchanged; the related records were manually verified 27 Nov. Updated (`manual_verified_2026-12-10: …`):
+- Oxford-Pershing Square (SCH-035): Opening Soon → Deadline Announced, close 6 Jan 2027 (sbs.ox.ac.uk: "You must apply by 6 January 2027 for the 1+1 MBA"; no open statement).
+- Humboldt International Climate Protection Fellowship (AUTO-4462447B20B31B2A): Expected to Reopen → Open, expected_reopen cleared (Humboldt info-event page: current call "starts on 7 December 2026"; closes when the application quota — 35 per programme PDF — is reached, no fixed deadline). Now indexable as a manually verified record.
+- Stamped, unchanged: Gates Cambridge SCH-021 (Open, 6 Jan 2027 for some courses; 8 Dec for others; US closed 14 Oct — notes already say so), Reuters Institute FEL-016 (reopens January 2027), Cambridge Trust SCH-032 (no open statement; course funding deadlines), IMF INT-003.
+**Needs re-verification next run:** IMF — Workday posting 26-R9863 "2027 FIP – Economists" (7 Jun–27 Aug 2027) exists but shows no closing date or open statement; imf.org says FIP "typically open in early December". EPFL SCH-026 after 15 Dec. Humboldt ICF — check the call has not closed on quota. AUTO Gates duplicate (AUTO-9856C24B25F7D4B1) notes say "earliest used" but close is 6 Jan — candidate for merge/unpublish via Admin.
+
+**Nationality pages:** /pakistan/, /ethiopia/, /egypt/ all 200 with tables; no 5xx; no Open rows with past deadlines. Egypt tag line says "2 open now" but no first-table row is Open (likely counts Rolling rows, like India's EBRD last week) — minor display bug. Pakistan still shows Humphrey "20 May 2026" and Fulbright "1 April 2026" under "Varies by Country/Programme".
+
+**Review queue:** 39 pending_review (33 from the last 7 days; was 23). Biggest groups: application+eligibility ×6 (high), Commonwealth Shared ×2 (high), Rachel and Alan Wyatt ×2 (high), Chinese Government Scholarship ×2, Maastricht NL-High Potential, NL MPP.
+
+**Outreach:** no new replies (Sheffield answered 27 Nov; Aberdeen auto-reply; IBA, TechJuice, Southampton silent). Search Console "Some fixes failed — Excluded by noindex" email (3 Dec) is expected: AUTO pages are now intentionally noindex; don't re-request validation for that issue. Suggested targets: Leeds "Scholarships from external organisations", Manchester "External funding for international students", LSE "External funding" page.
