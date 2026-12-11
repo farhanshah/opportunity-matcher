@@ -8,7 +8,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-013D2802ECCF032C",
@@ -19,7 +20,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-01683C485548AE43",
@@ -30,7 +32,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-01AB5C94D5E4E6DE",
@@ -41,7 +44,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-03E7698247854047",
@@ -52,7 +56,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-09BF7E54525E6699",
@@ -63,7 +68,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-09CCBF8E7E13BB9B",
@@ -74,7 +80,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-0AB082E981DD7AB6",
@@ -85,7 +92,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-0B458F86C39CC59E",
@@ -96,7 +104,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-0BB0BC5B12512365",
@@ -107,7 +116,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-0E29DA62FAA56AF2",
@@ -118,7 +128,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-0FCF6F8DF7178A82",
@@ -129,7 +140,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-13F6009D784DB936",
@@ -140,7 +152,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-1567180612B0A3E5",
@@ -151,7 +164,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-27BE677F7F8B92C3",
@@ -162,7 +176,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-293E0FDF1862BA4E",
@@ -173,7 +188,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-2C8EF573A574C03B",
@@ -184,7 +200,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-3452B77978DF0715",
@@ -195,7 +212,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-35B9B587B6CDD34D",
@@ -206,7 +224,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-372D015C1ABB0A5B",
@@ -217,7 +236,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-4278AAA68269DA04",
@@ -228,7 +248,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-42C54B1009DF93B6",
@@ -239,7 +260,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-4462447B20B31B2A",
@@ -250,7 +272,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": true
  },
  {
   "external_id": "AUTO-47D56B3C26830BFA",
@@ -261,7 +284,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-4FB57529F707F3A0",
@@ -272,7 +296,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-534B6168013446DB",
@@ -283,7 +308,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-540A0331FA3DD70E",
@@ -294,7 +320,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-55F78602563603C2",
@@ -305,7 +332,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-5990BA41B9020E0E",
@@ -316,7 +344,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-5A0D908A28282133",
@@ -327,7 +356,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-5A21487A196420F3",
@@ -338,7 +368,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-5AE63104A03CBA54",
@@ -349,7 +380,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-5EA1BADCF272B8AC",
@@ -360,7 +392,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-5F32B39630157E53",
@@ -371,7 +404,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-5FDCFDBCCC349184",
@@ -382,7 +416,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-62F177A714C24CB7",
@@ -393,7 +428,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-75E4DED369240237",
@@ -404,7 +440,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-79C7DD8D7A6D67F6",
@@ -415,7 +452,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-7A645D44487CE17C",
@@ -426,7 +464,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-8281F5ACD8353968",
@@ -437,7 +476,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-8331FEE2D0DA7DC1",
@@ -448,7 +488,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-8EBF1495760F3DD5",
@@ -459,7 +500,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-9120EBFC487B0A69",
@@ -470,7 +512,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-92290D75D79AF7E3",
@@ -481,7 +524,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-953D56368AA93F77",
@@ -492,7 +536,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-95A7519D2047AF04",
@@ -503,7 +548,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-96497EA46729BCC8",
@@ -514,7 +560,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-97F1D415B510A4D4",
@@ -525,7 +572,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-981DFC38BACABEA9",
@@ -536,7 +584,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-9856C24B25F7D4B1",
@@ -547,7 +596,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-A3AAA201C2A24628",
@@ -558,7 +608,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-A6F44ED3C5FA156C",
@@ -569,7 +620,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-A911CC75839875C3",
@@ -580,7 +632,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-AC4BAAA4ED3ED11D",
@@ -591,7 +644,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-AD7F61BD818AB968",
@@ -602,7 +656,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-AF4D5F3742BFE5EB",
@@ -613,7 +668,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-B148F68FFC904FD2",
@@ -624,7 +680,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-B20CD77B5D11551F",
@@ -635,7 +692,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-B2B9B7767D001D89",
@@ -646,7 +704,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-B5FA33FA47668126",
@@ -657,7 +716,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-B84E8E6FE611ADCC",
@@ -668,7 +728,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-BA721ED780882FC5",
@@ -679,7 +740,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-C1CC8D680C10FFB3",
@@ -690,7 +752,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-C45DE969CAAD2FD9",
@@ -701,7 +764,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-C6C028587C60F147",
@@ -712,7 +776,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-CEA3470266BB893B",
@@ -723,7 +788,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-D50DD502E7274687",
@@ -734,7 +800,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-D5E723D8996D22FD",
@@ -745,7 +812,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-DCC9D66B0ACB4F27",
@@ -756,7 +824,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-E67640255CAEC343",
@@ -767,7 +836,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-E685F9050F869FA2",
@@ -778,7 +848,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-E80C285B11B1B4D5",
@@ -789,7 +860,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-F149BFF18D7E6AC4",
@@ -800,7 +872,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-F3857783EE721EC9",
@@ -811,7 +884,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "AUTO-F85BA850DCFAD8DC",
@@ -822,7 +896,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-FA64689F7B111F28",
@@ -833,7 +908,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-FAC0C67DCBA2455D",
@@ -844,7 +920,8 @@
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "AUTO-FF3DB777B338F852",
@@ -855,7 +932,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "FEL-001",
@@ -866,7 +944,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-002",
@@ -877,7 +956,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "FEL-003",
@@ -888,7 +968,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-004",
@@ -899,7 +980,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-005",
@@ -910,7 +992,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-006",
@@ -921,7 +1004,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-007",
@@ -932,7 +1016,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-008",
@@ -943,7 +1028,8 @@
   "funding_type": "Free",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-009",
@@ -954,7 +1040,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-010",
@@ -965,7 +1052,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-011",
@@ -984,7 +1072,8 @@
    "public policy",
    "leadership"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "FEL-012",
@@ -1004,7 +1093,8 @@
    "mathematics",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "FEL-013",
@@ -1019,7 +1109,8 @@
    "science communication",
    "media"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "FEL-014",
@@ -1041,7 +1132,8 @@
    "technology",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-015",
@@ -1063,7 +1155,8 @@
    "administration",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-016",
@@ -1077,7 +1170,8 @@
    "journalism",
    "media"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "FEL-017",
@@ -1091,7 +1185,8 @@
    "journalism",
    "media"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-018",
@@ -1105,7 +1200,8 @@
    "journalism",
    "media"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-019",
@@ -1124,7 +1220,8 @@
    "marine policy",
    "international law"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "FEL-020",
@@ -1138,7 +1235,8 @@
    "law",
    "international law"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-001",
@@ -1149,7 +1247,8 @@
   "funding_type": "Paid",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-002",
@@ -1160,7 +1259,8 @@
   "funding_type": "Paid",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-003",
@@ -1171,7 +1271,8 @@
   "funding_type": "Paid",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "INT-004",
@@ -1186,7 +1287,8 @@
   "fields_of_study": [
    "Field related to OECD work"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-005",
@@ -1197,7 +1299,8 @@
   "funding_type": "Paid",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-006",
@@ -1208,7 +1311,8 @@
   "funding_type": "Paid",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-007",
@@ -1219,7 +1323,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-008",
@@ -1234,7 +1339,8 @@
   "fields_of_study": [
    "Research fields offered by OIST"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-009",
@@ -1245,7 +1351,8 @@
   "funding_type": "Paid",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-010",
@@ -1260,7 +1367,8 @@
   "fields_of_study": [
    "Vacancy-specific"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-011",
@@ -1285,7 +1393,8 @@
    "IT",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-012",
@@ -1310,7 +1419,8 @@
    "IT",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-013",
@@ -1334,7 +1444,8 @@
    "data",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-014",
@@ -1357,7 +1468,8 @@
    "communications",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-015",
@@ -1381,7 +1493,8 @@
    "data",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": true
  },
  {
   "external_id": "INT-016",
@@ -1403,7 +1516,8 @@
    "public policy",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-017",
@@ -1427,7 +1541,8 @@
    "technology",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-018",
@@ -1451,7 +1566,8 @@
    "science",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-019",
@@ -1469,7 +1585,8 @@
    "data",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-020",
@@ -1494,7 +1611,8 @@
    "data",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "INT-021",
@@ -1517,7 +1635,8 @@
    "development",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-022",
@@ -1541,7 +1660,8 @@
    "communications",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-023",
@@ -1566,7 +1686,8 @@
    "social sciences",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-024",
@@ -1591,7 +1712,8 @@
    "data",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-025",
@@ -1614,7 +1736,8 @@
    "business",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-026",
@@ -1638,7 +1761,8 @@
    "technology",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-027",
@@ -1662,7 +1786,8 @@
    "communications",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "INT-028",
@@ -1687,7 +1812,8 @@
    "administration",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "PRG-001",
@@ -1702,7 +1828,8 @@
   "fields_of_study": [
    "Community development"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "PRG-002",
@@ -1713,7 +1840,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "PRG-003",
@@ -1724,7 +1852,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "PRG-004",
@@ -1735,7 +1864,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "PRG-005",
@@ -1746,7 +1876,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "PRG-006",
@@ -1757,7 +1888,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "PRG-007",
@@ -1768,7 +1900,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "PRG-008",
@@ -1779,7 +1912,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "PRG-009",
@@ -1790,7 +1924,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "PRG-010",
@@ -1807,7 +1942,8 @@
    "Civic Engagement",
    "Public Management"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": true
  },
  {
   "external_id": "SCH-001",
@@ -1822,7 +1958,8 @@
   "fields_of_study": [
    "All fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-002",
@@ -1837,7 +1974,8 @@
   "fields_of_study": [
    "Multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-003",
@@ -1852,7 +1990,8 @@
   "fields_of_study": [
    "Programme-specific"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-004",
@@ -1867,7 +2006,8 @@
   "fields_of_study": [
    "Multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-005",
@@ -1882,7 +2022,8 @@
   "fields_of_study": [
    "All fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-006",
@@ -1897,7 +2038,8 @@
   "fields_of_study": [
    "All fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-007",
@@ -1912,7 +2054,8 @@
   "fields_of_study": [
    "All fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": true
  },
  {
   "external_id": "SCH-008",
@@ -1927,7 +2070,8 @@
   "fields_of_study": [
    "Eligible Oxford courses only"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": true
  },
  {
   "external_id": "SCH-009",
@@ -1938,7 +2082,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-010",
@@ -1949,7 +2094,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-011",
@@ -1960,7 +2106,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-012",
@@ -1971,7 +2118,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-013",
@@ -1982,7 +2130,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-014",
@@ -1993,7 +2142,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-015",
@@ -2004,7 +2154,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-016",
@@ -2015,7 +2166,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-017",
@@ -2026,7 +2178,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-018",
@@ -2037,7 +2190,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-019",
@@ -2048,7 +2202,8 @@
   "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-020",
@@ -2059,7 +2214,8 @@
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-021",
@@ -2076,7 +2232,8 @@
   "fields_of_study": [
    "all fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": true
  },
  {
   "external_id": "SCH-022",
@@ -2095,7 +2252,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-023",
@@ -2114,7 +2272,8 @@
    "humanities",
    "interdisciplinary"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-024",
@@ -2137,7 +2296,8 @@
    "environmental science",
    "stem"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-025",
@@ -2153,7 +2313,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-026",
@@ -2169,7 +2330,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-027",
@@ -2185,7 +2347,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-028",
@@ -2203,7 +2366,8 @@
    "development-related professional programmes",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-029",
@@ -2217,7 +2381,8 @@
    "development-related programmes",
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-030",
@@ -2235,7 +2400,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-031",
@@ -2253,7 +2419,8 @@
    "all fields",
    "research"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-032",
@@ -2270,7 +2437,8 @@
   "fields_of_study": [
    "all fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": true
  },
  {
   "external_id": "SCH-033",
@@ -2287,7 +2455,8 @@
    "development-related programmes",
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-034",
@@ -2308,7 +2477,8 @@
    "technology",
    "development-related programmes"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-035",
@@ -2327,7 +2497,8 @@
    "management",
    "social impact"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "SCH-036",
@@ -2343,7 +2514,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-037",
@@ -2359,7 +2531,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-038",
@@ -2375,7 +2548,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-039",
@@ -2391,7 +2565,8 @@
   "fields_of_study": [
    "all fields except medicine"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": true
  },
  {
   "external_id": "SCH-040",
@@ -2410,7 +2585,8 @@
    "multiple fields",
    "research"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-041",
@@ -2426,7 +2602,8 @@
   "fields_of_study": [
    "eligible UBC Master programmes"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-042",
@@ -2443,7 +2620,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-043",
@@ -2460,7 +2638,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-044",
@@ -2477,7 +2656,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-045",
@@ -2494,7 +2674,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-046",
@@ -2510,7 +2691,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-047",
@@ -2526,7 +2708,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-048",
@@ -2542,7 +2725,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-049",
@@ -2558,7 +2742,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-050",
@@ -2575,7 +2760,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-051",
@@ -2592,7 +2778,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-052",
@@ -2608,7 +2795,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-053",
@@ -2624,7 +2812,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-054",
@@ -2640,7 +2829,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-055",
@@ -2656,7 +2846,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-056",
@@ -2673,7 +2864,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-057",
@@ -2689,7 +2881,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-058",
@@ -2705,7 +2898,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-059",
@@ -2721,7 +2915,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-060",
@@ -2738,7 +2933,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-061",
@@ -2756,7 +2952,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-062",
@@ -2771,7 +2968,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": false
+  "restricted": false,
+  "manual": false
  },
  {
   "external_id": "SCH-063",
@@ -2787,7 +2985,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-064",
@@ -2803,7 +3002,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-065",
@@ -2819,7 +3019,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-066",
@@ -2835,7 +3036,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-067",
@@ -2852,7 +3054,8 @@
   "fields_of_study": [
    "science and engineering"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-068",
@@ -2868,7 +3071,8 @@
   "fields_of_study": [
    "multiple fields"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  },
  {
   "external_id": "SCH-069",
@@ -2886,6 +3090,7 @@
    "architecture and design",
    "economics and management"
   ],
-  "restricted": true
+  "restricted": true,
+  "manual": false
  }
 ]
