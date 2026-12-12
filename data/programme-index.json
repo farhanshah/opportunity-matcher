@@ -192,6 +192,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-2941AFC4076E2866",
+  "title": "Donor-Funded Scholarships for Current Students &ndash; Spring 2027",
+  "provider": "The American University in Cairo",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-2C8EF573A574C03B",
   "title": "Undergraduate Scholarships",
   "provider": "United Arab Emirates University (UAEU)",
@@ -273,7 +285,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "AUTO-47D56B3C26830BFA",
@@ -876,6 +888,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-F2A8A6B08F9C9E95",
+  "title": "UKFI Future Leaders Fellowship",
+  "provider": "University of Oxford Department of Physics",
+  "opportunity_type": "Fellowship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-F3857783EE721EC9",
   "title": "Excellence Scholarship Program",
   "provider": "The American University in Cairo",
@@ -1171,7 +1195,7 @@
    "media"
   ],
   "restricted": false,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "FEL-017",
@@ -2233,7 +2257,7 @@
    "all fields"
   ],
   "restricted": true,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "SCH-022",
@@ -2438,7 +2462,7 @@
    "all fields"
   ],
   "restricted": true,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "SCH-033",
@@ -2498,7 +2522,7 @@
    "social impact"
   ],
   "restricted": false,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "SCH-036",
