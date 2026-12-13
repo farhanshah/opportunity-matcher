@@ -612,6 +612,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-9CE634C0820290F0",
+  "title": "China Link Short-term Scientific Exchange Scholarship Program （2026）_Scholarships_留学中国",
+  "provider": "China Scholarship Council / Campus China",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-A3AAA201C2A24628",
   "title": "Joan Berry Fellowships in Veterinary Science - Postgraduate",
   "provider": "massey.ac.nz",
@@ -833,6 +845,18 @@
   "provider": "University College London",
   "opportunity_type": "Fellowship",
   "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-E1A1BABE1B0A0C76",
+  "title": "JAPAN: The DHET Japan Scholarship programme Tokyo Metropolitan University 2027",
+  "provider": "internationalscholarships.dhet.gov.za",
+  "opportunity_type": "Scholarship",
+  "destination_country": "South Africa",
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
