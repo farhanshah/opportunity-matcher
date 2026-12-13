@@ -505,3 +505,11 @@ Do not re-edit these before 24 Dec. Tests: 13 failures (baseline).
 **Review queue:** 39 pending_review (33 from the last 7 days; was 23). Biggest groups: application+eligibility ×6 (high), Commonwealth Shared ×2 (high), Rachel and Alan Wyatt ×2 (high), Chinese Government Scholarship ×2, Maastricht NL-High Potential, NL MPP.
 
 **Outreach:** no new replies (Sheffield answered 27 Nov; Aberdeen auto-reply; IBA, TechJuice, Southampton silent). Search Console "Some fixes failed — Excluded by noindex" email (3 Dec) is expected: AUTO pages are now intentionally noindex; don't re-request validation for that issue. Suggested targets: Leeds "Scholarships from external organisations", Manchester "External funding for international students", LSE "External funding" page.
+## 2026-12-13: backlink outreach drafts (22, in Gmail Drafts, not sent)
+
+Targets are resource pages that already link to scholarship search tools. Every contact address comes from the organisation's own website.
+- UK: Sheffield, Aberdeen Careers, Imperial, Oxford, Nottingham, Bath, Cambridge.
+- US: Utah ISSS, Indiana OIS, WSU, Augsburg, Idaho, Coastal Carolina, K-State, Purdue, BU Medical, USC, UNC GFIC, UW-Madison library.
+- Other: AUB library guide (invites suggestions), LUMS Career Services, MRC Pakistan.
+- Pitch: a free site that links each listing to the official source, shows the date it was last checked, and lets students browse by nationality. Each email asks the reader to forward it if they are the wrong team.
+- Not used: WES (comments only), Bowdoin (conflicting director names), Weill Cornell (no suitable address).
