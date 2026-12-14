@@ -513,3 +513,28 @@ Targets are resource pages that already link to scholarship search tools. Every 
 - Other: AUB library guide (invites suggestions), LUMS Career Services, MRC Pakistan.
 - Pitch: a free site that links each listing to the official source, shows the date it was last checked, and lets students browse by nationality. Each email asks the reader to forward it if they are the wrong team.
 - Not used: WES (comments only), Bowdoin (conflicting director names), Weill Cornell (no suitable address).
+
+## 2026-12-14 — Weekly final-GSC review and scholarship-level update
+
+**Search data (OpenSEO/GSC, final 14 Nov–11 Dec 2026):** 4,332 impressions, 19 clicks (0.44% CTR). Prior final 17 Oct–13 Nov: 1,475 impressions, 12 clicks (0.81% CTR). Current impressions are +193.7% and clicks +58.3%; CTR fell because visibility expanded faster than clicks. The previous period is a valid 28-day final window. The dated 10 Dec repo baseline was 3,943 impressions / 17 clicks for 10 Nov–7 Dec and overlaps the current window, so it is not treated as an independent control.
+
+**Striking-distance query/page signals:** “scholarship level” → /blog/scholarship-eligibility-checklist/ (118 impressions, position 8.7, 0 clicks); “govai fellowship” → /programmes/govai-fellowship/ (11 impressions, position 19, 0 clicks); “gov ai fellowship” (6, pos 20); “2800 hours of work experience” → /blog/chevening-work-experience-calculation/ (9, pos 7.7); “oecd internship programme” → /blog/oecd-internship-programme-guide/ (3, pos 6.7); “paid vs unpaid internships abroad” → /blog/paid-vs-unpaid-internships-abroad/ (6, pos 7.8); “what is a graduate assistantship” → /blog/us-graduate-assistantship-vs-fellowship/ (6, pos 17.5). No new article was created for these clusters.
+
+**Content action:** expanded the existing scholarship eligibility page with a direct H2, “What scholarship level can I apply for?”, a table covering undergraduate, master’s, PhD/doctoral and postdoctoral/professional fellowship levels, and official-provider examples. The page already had an original eligibility screening SVG with descriptive title/description text, so no duplicate visual was added. The new section links directly to Chevening, Erasmus Mundus and Commonwealth provider guidance. Updated page/editorial dates to 14 Dec 2026.
+
+- Content commit: `b2549dbf611779677f8607c4d05989608c1301fd`
+- Follow-up cleanup commit: `f00652dccb50b2f92586aef9ac41a89177ce4cb4`
+- Sitemap commit: `4e34658c43f3c2b85cdb5da95a5db3eddd1ae966`
+- Production deployment: `dpl_3NN5PW2RiLuHb3qXFnaRL4cipRey`, READY, alias `oppmatcher.tech`, no alias error.
+- Google inspection for the edited page: PASS / Submitted and indexed / indexing allowed / successful fetch / matching canonical. Last crawl reported 14 Dec 2026 08:13 UTC, which predates the final sitemap commit, so Google has not yet been proven to have recrawled the newest HTML.
+- GitHub SEO sitemap/publisher workflow: success (run 49252325249).
+- GitHub public content quality workflow: success (run 49252325272).
+- A consolidated public-release QA run on an earlier content-fix commit had contracts tests passing, while its real-browser job was still installing Chromium at the time of review. Do not describe browser QA as passed from that run.
+- package.json has no npm test script. Repository QA is therefore reported from the actual GitHub Actions jobs above rather than claiming an npm test command.
+- OpenSEO keyword-metric/KD data was not available this run; new KD/volume values are unknown. No paid Ahrefs/SEMrush authority metrics were used.
+
+**Official-source checks:** Chevening says its Scholarship is for a one-year UK master’s degree and requires an undergraduate degree that qualifies for UK postgraduate study; Erasmus Mundus Joint Masters require a bachelor’s degree/equivalent or final-year status with graduation before the master’s starts; Commonwealth has separate Master’s and PhD routes and nominating-agency conditions. These sources support the new level-specific explanation.
+
+**SERP/competitor check:** live results include official university scholarship pages (Brunel, Kingston, Aberystwyth, Dundee, LJMU) and third-party scholarship directories. Competitor authority was not estimated without paid tools.
+
+**Next:** allow the scholarship eligibility page to collect new data before another title/content rewrite; monitor the GovAI, OECD, Chevening work-experience and assistantship/fellowship clusters. Do not create duplicate articles for reversed keyword variants.
