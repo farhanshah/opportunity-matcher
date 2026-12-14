@@ -538,3 +538,22 @@ Targets are resource pages that already link to scholarship search tools. Every 
 **SERP/competitor check:** live results include official university scholarship pages (Brunel, Kingston, Aberystwyth, Dundee, LJMU) and third-party scholarship directories. Competitor authority was not estimated without paid tools.
 
 **Next:** allow the scholarship eligibility page to collect new data before another title/content rewrite; monitor the GovAI, OECD, Chevening work-experience and assistantship/fellowship clusters. Do not create duplicate articles for reversed keyword variants.
+
+## 14 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC, 14 Nov–11 Dec):** ~4,330 impressions, ~19–20 clicks (0.45% CTR) vs 3,943 / 17 last lead run (+10% impressions, +2–3 clicks). Same window as this morning's final-GSC review, so no new data beyond it. Only striking-distance row (pos 5–20, ≥20 impr) is still "scholarship level" → /blog/scholarship-eligibility-checklist/ (118 impr, pos 8.7) — edited today by the SEO process; frozen to 28 Dec.
+
+**SEO changes (2 pages, both last edited 27 Nov):**
+1. `/programmes/govai-fellowship/` (183 impr, pos 25.6; "govai fellowship" pos 19, "govai summer fellowship 2027" pos 26) — title "GovAI Summer Fellowship 2027: Dates, Pay and Status"; new meta; status row now says Closed for Summer and Winter 2027 (governance.ai pages: "Applications for the Summer Fellowship 2027 are now closed" / "Winter Fellowship are now closed"); new H3 on the DC Summer Fellowship (7 Jun–27 Aug 2027, $24,500, US work authorisation only, no visa sponsorship, closed) and a short "if you missed the 2027 deadlines" section. Sitemap lastmod 2026-12-14.
+2. `/blog/commonwealth-scholarship-nominating-agency/` (133 impr, pos 7.9; 0 clicks in the last 7 days at pos 9.2; queries "what is a nominator in commonwealth scholarship") — title "Commonwealth Scholarship Nominator: What It Means"; meta/OG/JSON-LD description now defines a nominator. Body unchanged.
+Do not re-edit these before 28 Dec. Tests: same 13 failing tests as baseline (17 "fail" lines incl. 4 file-level rollups; identical before/after).
+
+**Data health (Neon):** stale/past lists: Cambridge Trust SCH-032 (Opening Soon, last verified Aug), Humboldt ICF (expected_reopen 7 Dec passed). Blocked hosts (403/429, no success in 30 days): ADB ×2 (new), IMF, OneBeat, Rotary ×2, State Dept ×4, UNHCR ×3, Oxford ×4. Updated (`manual_verified_2026-12-14`):
+- Humboldt ICF (AUTO-4462447B20B31B2A): the nightly auto-recheck had flipped it back to Expected to Reopen (from generic quota wording) → Open, expected_reopen cleared (info-event page: current call "starts on 7 December 2026", closes when the application cap is reached; no closure notice). The programme PDF says the cap is 105, not 35 — the eligibility_notes "35" figure needs owner correction.
+- Stamped, unchanged: EPFL SCH-026 (15 Dec), IMF INT-003 (no 2027 dates on imf.org), ADB INT-016 (2026 deadline 16 Mar passed, "no open opportunities"), Cambridge Trust SCH-032 (page silent on dates/open).
+**Needs re-verification next run:** Humboldt ICF — whether the auto-checker flips it again and whether the call has closed on quota; EPFL after 15 Dec (should auto-close); IMF FIP Workday posting; Cambridge Trust "Opening Soon" label (owner decision).
+
+**Nationality pages:** /kenya/, /bangladesh/, /indonesia/ all 200 with tables (26/25/16 rows); no 5xx; no Open rows with past deadlines. Kenya tag line "2 open now" counts EBRD Rolling (same quirk as India/Egypt).
+
+**Review queue:** 57 pending_review (34 in last 7 days, 32 high-risk). Biggest groups: Study in Lithuania ×6, Commonwealth Shared ×4, Research Fellowships ×3, UWRA Aging ×3, University of Cambridge ×3.
+
+**Outreach:** no replies in Gmail to the 13 Dec drafts or earlier targets.
