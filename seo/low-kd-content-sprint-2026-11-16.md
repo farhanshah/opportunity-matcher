@@ -557,3 +557,11 @@ Do not re-edit these before 28 Dec. Tests: same 13 failing tests as baseline (17
 **Review queue:** 57 pending_review (34 in last 7 days, 32 high-risk). Biggest groups: Study in Lithuania ×6, Commonwealth Shared ×4, Research Fellowships ×3, UWRA Aging ×3, University of Cambridge ×3.
 
 **Outreach:** no replies in Gmail to the 13 Dec drafts or earlier targets.
+
+## 2026-12-15 — Subscribable deadline calendar
+- New: /deadlines/calendar/ (all verified deadlines, grouped by month) and /deadlines/calendar/<nationality>/ (filtered by country_scope rules and country routes).
+- iCalendar feeds: /deadlines/calendar/feed.ics and /deadlines/calendar/<nationality>/feed.ics, with all-day events, a reminder 14 days before each deadline and a 12h refresh hint. Subscribe buttons for Google, Apple and Outlook.
+- Only curated (reviewed) records with a future official date; closed and past items are excluded. Nationality pages with fewer than 3 deadlines are noindexed and left out of the sitemap.
+- Launch data: 30 future deadlines and 6 future opening dates.
+- Linked from /deadlines/ and every nationality page; added to the dynamic sitemap. Tests: tests/deadline-calendar.test.mjs (6).
+- Backlink angle: a free calendar feed is something university and NGO pages can link to or embed, unlike a plain list.

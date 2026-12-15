@@ -162,6 +162,30 @@
   ],
   "rewrites": [
     {
+      "source": "/deadlines/calendar/feed.ics",
+      "destination": "/api/deadline-calendar?format=ics"
+    },
+    {
+      "source": "/deadlines/calendar/:nationality/feed.ics",
+      "destination": "/api/deadline-calendar?format=ics&nationality=:nationality"
+    },
+    {
+      "source": "/deadlines/calendar",
+      "destination": "/api/deadline-calendar"
+    },
+    {
+      "source": "/deadlines/calendar/",
+      "destination": "/api/deadline-calendar"
+    },
+    {
+      "source": "/deadlines/calendar/:nationality",
+      "destination": "/api/deadline-calendar?nationality=:nationality"
+    },
+    {
+      "source": "/deadlines/calendar/:nationality/",
+      "destination": "/api/deadline-calendar?nationality=:nationality"
+    },
+    {
       "source": "/latest/grants",
       "destination": "/api/latest?category=grants"
     },
