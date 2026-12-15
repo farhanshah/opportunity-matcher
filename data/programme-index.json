@@ -252,6 +252,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-38F7C61B980B0A4F",
+  "title": "Ngā Pae Māhutonga Wellington School of Design Scholarship",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-4278AAA68269DA04",
   "title": "UW International Research Fellowships 2027–28",
   "provider": "Current Students",
@@ -285,7 +297,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "AUTO-47D56B3C26830BFA",
@@ -342,6 +354,18 @@
   "opportunity_type": "Scholarship",
   "destination_country": "New Zealand",
   "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-57185CF766D2125F",
+  "title": "China Scholarship Council (CSC) - Massey University PhD Scholars Programme",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
@@ -777,6 +801,18 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-C2B6D3D71C3926DE",
+  "title": "Massey University Undergraduate First Year Scholarship – School Leavers",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
   "manual": false
  },
  {
@@ -1565,7 +1601,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-017",
@@ -2379,7 +2415,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "SCH-027",
@@ -2486,7 +2522,7 @@
    "all fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "SCH-033",
