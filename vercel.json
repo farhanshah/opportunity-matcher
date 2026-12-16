@@ -162,6 +162,14 @@
   ],
   "rewrites": [
     {
+      "source": "/scholarships/checker",
+      "destination": "/api/checker"
+    },
+    {
+      "source": "/scholarships/checker/",
+      "destination": "/api/checker"
+    },
+    {
       "source": "/deadlines/calendar/feed.ics",
       "destination": "/api/deadline-calendar?format=ics"
     },

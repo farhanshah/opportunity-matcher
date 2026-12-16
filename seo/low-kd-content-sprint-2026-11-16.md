@@ -571,3 +571,9 @@ Do not re-edit these before 28 Dec. Tests: same 13 failing tests as baseline (17
 - GOI-IES and Aga Khan rules are marked next_cycle_pending; no dates were guessed.
 - Skipped, not verifiable yet: Eric Bleumink (nomination closed 1 Dec, full country list not on page), Master Mind Flanders (2027-28 under review), Padova (2027/28 call not published), Trinity Global Excellence (2027 dates not posted), Taiwan MOE (dates set per office).
 - Live check: the Indian calendar went from 22 to 29 deadlines.
+
+## 2026-12-16: Scholarship eligibility checker
+- New page /scholarships/checker/, rendered on the server so it works without JavaScript. Filters: nationality (required), level, destination, type, funding, open-only. Uses the same country_scope rules as the nationality pages and covers only reviewed programmes.
+- The empty form is indexable (WebApplication, FAQPage and BreadcrumbList structured data). Result URLs with ?nationality= are noindex and canonicalise to the landing page, so filter combinations don't create thin pages.
+- Linked from /scholarships/, /scholarships/for/ and /deadlines/, and added to the dynamic sitemap. Tests: tests/checker.test.mjs (3).
+- Target queries: "scholarship eligibility checker", "which scholarships can I apply for", "scholarships I am eligible for".
