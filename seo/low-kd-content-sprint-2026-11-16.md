@@ -565,3 +565,9 @@ Do not re-edit these before 28 Dec. Tests: same 13 failing tests as baseline (17
 - Launch data: 30 future deadlines and 6 future opening dates.
 - Linked from /deadlines/ and every nationality page; added to the dynamic sitemap. Tests: tests/deadline-calendar.test.mjs (6).
 - Backlink angle: a free calendar feed is something university and NGO pages can link to or embed, unlike a plain list.
+
+## 2026-12-16: Awards batch (SCH-070 to SCH-082)
+- 13 awards checked against official pages, each with a country_scope rule and study levels: Radboud Scholarship Programme, Twente UTS, Helsinki scholarship programme (window 5–19 Jan 2027), Aalto Excellence (master's, closes 5 Jan 2027), Felix at SOAS (India, 26 Feb 2027), Sciences Po Émile Boutmy (bachelor's, 13 Jan 2027), UCD Global Excellence (regional deadlines in notes, no single date), Sussex Chancellor's International (master's, 11 Jun 2027), Manchester GREAT (Germany/Greece/Nigeria, 4 May 2027), Sydney VC International (S2 rounds to 3 May 2027), Mandela Rhodes 2028 (African citizens, 9 Mar–14 Apr 2027), GOI-IES 2027 (Expected to Reopen) and Aga Khan ISP 2027 (Expected to Reopen).
+- GOI-IES and Aga Khan rules are marked next_cycle_pending; no dates were guessed.
+- Skipped, not verifiable yet: Eric Bleumink (nomination closed 1 Dec, full country list not on page), Master Mind Flanders (2027-28 under review), Padova (2027/28 call not published), Trinity Global Excellence (2027 dates not posted), Taiwan MOE (dates set per office).
+- Live check: the Indian calendar went from 22 to 29 deadlines.
