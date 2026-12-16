@@ -480,6 +480,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-66C1B1B4A7D73D8E",
+  "title": "UCL Access Opportunity Scholarship",
+  "provider": "University College London",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-75E4DED369240237",
   "title": "2027 Bonderman Fellowship: $32,000 for Global Travel",
   "provider": "Current Students",
@@ -864,6 +876,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-D2DE9412B313EF3C",
+  "title": "Apply Now: Washington State Nurses Foundation Scholarships",
+  "provider": "Current Students",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-D50DD502E7274687",
   "title": "Paid Summer 2027 Health Internship | Washington Medical-Legal Partnership",
   "provider": "Current Students",
@@ -1014,6 +1038,18 @@
   "opportunity_type": "Scholarship",
   "destination_country": null,
   "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-FC1B48FB6BEEAB51",
+  "title": "OMSFA Scholarship and Fellowship Opportunities",
+  "provider": "Current Students",
+  "opportunity_type": "Fellowship",
+  "destination_country": null,
+  "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
