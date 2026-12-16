@@ -180,6 +180,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-2936B466183D510F",
+  "title": "UCL East London Undergraduate Internship Programme 2026 internships with 2027’s to follow",
+  "provider": "University College London",
+  "opportunity_type": "Internship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-293E0FDF1862BA4E",
   "title": "The Bartlett Promise Undergraduate Scholarship",
   "provider": "University College London",
@@ -297,7 +309,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "AUTO-47D56B3C26830BFA",
@@ -2415,7 +2427,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "SCH-027",
@@ -2522,7 +2534,7 @@
    "all fields"
   ],
   "restricted": true,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "SCH-033",
@@ -3176,5 +3188,233 @@
   ],
   "restricted": true,
   "manual": false
+ },
+ {
+  "external_id": "SCH-070",
+  "title": "Radboud Scholarship Programme 2027/28",
+  "provider": "Radboud University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Netherlands",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-071",
+  "title": "University of Twente Scholarship (UTS) 2027",
+  "provider": "University of Twente",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Netherlands",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-072",
+  "title": "University of Helsinki Scholarship Programme 2027",
+  "provider": "University of Helsinki",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Finland",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-073",
+  "title": "Aalto University Excellence Scholarship 2027 (Master's)",
+  "provider": "Aalto University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Finland",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-074",
+  "title": "Felix Scholarship at SOAS 2027/28",
+  "provider": "SOAS University of London / Felix Trust",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-075",
+  "title": "Sciences Po Émile Boutmy Scholarship 2027 (Bachelor's)",
+  "provider": "Sciences Po",
+  "opportunity_type": "Scholarship",
+  "destination_country": "France",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "secondary school"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-076",
+  "title": "UCD Global Excellence Scholarships 2027/28",
+  "provider": "University College Dublin",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Ireland",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "secondary school",
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-077",
+  "title": "University of Sussex Chancellor's International Scholarship 2027 (Master's)",
+  "provider": "University of Sussex",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-078",
+  "title": "GREAT Scholarships 2027 — University of Manchester",
+  "provider": "University of Manchester / British Council",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-079",
+  "title": "University of Sydney Vice-Chancellor's International Scholarships 2027",
+  "provider": "The University of Sydney",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Australia",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "secondary school",
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-080",
+  "title": "Mandela Rhodes Scholarship 2028",
+  "provider": "Mandela Rhodes Foundation",
+  "opportunity_type": "Scholarship",
+  "destination_country": "South Africa",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-081",
+  "title": "Government of Ireland International Education Scholarships 2027",
+  "provider": "Higher Education Authority (Ireland)",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Ireland",
+  "funding_type": "Fully Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
+ },
+ {
+  "external_id": "SCH-082",
+  "title": "Aga Khan Foundation International Scholarship Programme 2027",
+  "provider": "Aga Khan Foundation",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Multiple countries",
+  "funding_type": "Partially Funded",
+  "education_levels": [
+   "Bachelor's degree",
+   "master",
+   "Master's degree",
+   "phd"
+  ],
+  "fields_of_study": [
+   "multiple fields"
+  ],
+  "restricted": true,
+  "manual": true
  }
 ]
