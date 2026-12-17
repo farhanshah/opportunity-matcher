@@ -577,3 +577,22 @@ Do not re-edit these before 28 Dec. Tests: same 13 failing tests as baseline (17
 - The empty form is indexable (WebApplication, FAQPage and BreadcrumbList structured data). Result URLs with ?nationality= are noindex and canonicalise to the landing page, so filter combinations don't create thin pages.
 - Linked from /scholarships/, /scholarships/for/ and /deadlines/, and added to the dynamic sitemap. Tests: tests/checker.test.mjs (3).
 - Target queries: "scholarship eligibility checker", "which scholarships can I apply for", "scholarships I am eligible for".
+
+## 17 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC, 17 Nov–14 Dec):** 4,770 impressions, 20 clicks (0.42% CTR) vs ~4,330 / ~19–20 last lead run (+10% impressions, clicks flat). Weekly impressions fell: 1,260 (8–14 Dec) vs 1,868 (1–7 Dec), −33%. Only striking-distance row (pos 5–20, ≥20 impr) is still "scholarship level" → /blog/scholarship-eligibility-checklist/ (120 impr, pos 8.8) — frozen to 28 Dec.
+
+**Re-measure of the 1 Dec title/meta pass (28 days):** chevening-work-experience 157 impr / 1 click (pos 7.5); msca-mobility-rules 116 / 0 (11.1); phd-fellowship-vs-research-grant 100 / 1 (6.7; 7-day pos 4.7); essay-common-mistakes 79 / 0 (12.2); un-internship-checklist 59 / 1 (7.8); mext 55 / 0 (9.8). No second title rewrite this week; GSC shows almost no query rows for these pages.
+
+**SEO change (1 page):** `/blog/chevening-work-experience-calculation/` — factual fix plus new H2 "How many years is 2,800 hours of work experience?" (hours-per-week → weeks table, two-year-minimum explanation). The page said the hours "can be built up over a different period"; chevening.org/scholarships/who-can-apply/work-experience/ says "you must have acquired this experience over a minimum of two years". Queries: "2800 hours of work experience" (pos 7.7), "2800 hours work experience in years" (9.5), "chevening work experience requirement" (11). Title/meta unchanged. dateModified + sitemap lastmod 2026-12-17. Commit 066afc9; deployment dpl_62v8avneiPVR2gafDFWNxrF5dwfV READY, live page checked. Do not re-edit before 31 Dec. Tests: same 17 "not ok" lines as before the change (13 tests + 4 file rollups).
+
+**Data health (Neon):** stale/past list: EPFL SCH-026 (close 15 Dec passed), Humboldt ICF (expected_reopen 7 Dec). 17 blocked monitored sources (same set as 14 Dec). Updated (`manual_verified_2026-12-17`):
+- EPFL Master Excellence Fellowship (SCH-026): Deadline Announced → Closed (epfl.ch: "Deadline: December 15"; only 31 Jan for EPFL consecutive-Master students). eligibility_notes corrected: removed an unconfirmed "31 March" external round.
+- Stamped, unchanged: IMF INT-003 (imf.org: FIP "typically open in early December", no 2027 dates); Clarendon SCH-007 and Weidenfeld-Hoffmann SCH-008 (ox.ac.uk: apply by the course's December or January deadline; W-H interviews April 2027).
+- **Blocked by the safety check, not done:** Humboldt ICF (AUTO-4462447B20B31B2A) Expected to Reopen → Open. The nightly checker flipped it back again on 16 Dec; the info-event page still says the call "starts on 7 December 2026" with no closure notice. Owner to set it in Admin and fix the auto-checker rule (third flip in 10 days).
+**Needs re-verification next run:** Humboldt ICF status; IMF FIP Workday posting; Gates Cambridge after 6 Jan; Cambridge Trust "Opening Soon" label (owner decision); AUTO Gates duplicate AUTO-9856C24B25F7D4B1.
+
+**Nationality pages:** /philippines/, /vietnam/, /nepal/ all 200 with tables (13/15/8 named rows); no 5xx; no Open rows with past deadlines.
+
+**Review queue:** 66 pending_review (27 in last 7 days, 36 high-risk overall). Biggest groups: Study in Lithuania ×6, Research Fellowships ×3, UWRA Aging ×2, Orlando Health APP ×2, University of Cambridge ×2, Commonwealth Shared ×2.
+
+**Outreach:** the 22 drafts were sent on 13 Dec. Only reply: Sheffield (14 Dec, declined; Farhan replied 15 Dec). No bounces or other replies. Not-yet-contacted suggestions: Leeds, Manchester, LSE external-funding pages.
