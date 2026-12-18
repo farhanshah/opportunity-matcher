@@ -48,6 +48,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-03C2F0EEBED0189E",
+  "title": "Massey University Doctoral Scholarship",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-03E7698247854047",
   "title": "Candriam Scholarship",
   "provider": "Maastricht University",
@@ -204,6 +216,30 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-1D25374714EF2E05",
+  "title": "UCL East London Scholarship",
+  "provider": "University College London",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-2123DBB77AC3251D",
+  "title": "Social Science Research Council (SSRC) Graduate Research Fellowship (GRF)",
+  "provider": "Research",
+  "opportunity_type": "Fellowship",
+  "destination_country": "Singapore",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-24974C2EA0E2D607",
   "title": "The Roche Scholarship",
   "provider": "University College London",
@@ -269,6 +305,18 @@
   "provider": "United Arab Emirates University (UAEU)",
   "opportunity_type": "Scholarship",
   "destination_country": null,
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-31AD2B718115FEF9",
+  "title": "The Eric and Wendy Schmidt AI in Science Postdoctoral Fellowship",
+  "provider": "Research",
+  "opportunity_type": "Fellowship",
+  "destination_country": "Singapore",
   "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
@@ -537,6 +585,18 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-67F924D7E0E47D9F",
+  "title": "Apply for a Fellowship at STIAS",
+  "provider": "STIAS",
+  "opportunity_type": "Fellowship",
+  "destination_country": "South Africa",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true,
   "manual": false
  },
  {
@@ -977,6 +1037,18 @@
   "provider": "massey.ac.nz",
   "opportunity_type": "Fellowship",
   "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-D8F69905919F3417",
+  "title": "Duke Nurse-LEADS Postdoctoral Research Fellowship",
+  "provider": "Current Students",
+  "opportunity_type": "Fellowship",
+  "destination_country": null,
   "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
@@ -2535,7 +2607,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": true
+  "manual": false
  },
  {
   "external_id": "SCH-027",
