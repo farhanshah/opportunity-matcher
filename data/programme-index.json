@@ -612,6 +612,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-7705FC9D8DE7E288",
+  "title": "France Excellence - Eiffel Scholarship",
+  "provider": "Campus France",
+  "opportunity_type": "Scholarship",
+  "destination_country": null,
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-79C7DD8D7A6D67F6",
   "title": "The Bartlett Promise PhD Scholarship",
   "provider": "University College London",
@@ -858,6 +870,18 @@
   "opportunity_type": "Fellowship",
   "destination_country": "United Kingdom",
   "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-B01CEC5859366A89",
+  "title": "CIEE Summer Global Internships",
+  "provider": "studyabroad.ku.edu",
+  "opportunity_type": "Internship",
+  "destination_country": "US",
+  "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
