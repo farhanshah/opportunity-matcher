@@ -27,7 +27,7 @@ test('nationality classification uses only official country lists and verified r
 test('thin nationality pages are refused and the page is honest about how it is built', () => {
   assert.ok(MIN_NAMED >= 6);
   const api = readFileSync(new URL('../api/programme-page.js', import.meta.url), 'utf8');
-  assert.match(api, /named\.length < MIN_NAMED\) \{ res\.setHeader\('X-Robots-Tag', 'noindex'\); return res\.status\(404\)/);
+  assert.match(api, /!countryQualifies\(country, data\)\) \{ res\.setHeader\('X-Robots-Tag', 'noindex'\); return res\.status\(404\)/);
   const html = renderNationality(countryBySlug('kenya'), classify(countryBySlug('kenya'), programmes, rules, routes));
   assert.match(html, /<link rel="canonical" href="https:\/\/oppmatcher\.tech\/scholarships\/for\/kenya\/">/);
   assert.match(html, /confirm eligibility on the official page/);
