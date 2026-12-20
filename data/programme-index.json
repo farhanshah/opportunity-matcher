@@ -3199,7 +3199,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "SCH-059",
