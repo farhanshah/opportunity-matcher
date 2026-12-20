@@ -1,7 +1,7 @@
 // /deadlines/calendar/ (+ /<nationality>/) pages and their feed.ics subscriptions.
 import { db } from '../lib/db.js';
 import { withChrome } from '../lib/site-chrome.js';
-import { loadCalendarData, eventsFor, countriesWithCalendars, renderCalendarPage, renderIcs, countryBySlug, MIN_COUNTRY_EVENTS } from '../lib/deadline-calendar.js';
+import { loadCalendarData, eventsFor, countriesWithCalendars, countryCalendarQualifies, renderCalendarPage, renderIcs, countryBySlug } from '../lib/deadline-calendar.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET' && req.method !== 'HEAD') { res.setHeader('Allow', 'GET, HEAD'); return res.status(405).end('Method not allowed'); }
@@ -13,7 +13,7 @@ export default async function handler(req, res) {
     const data = await loadCalendarData(db());
     const now = new Date();
     const events = eventsFor(country, data, now);
-    const thin = country && events.filter(e => e.kind === 'deadline').length < MIN_COUNTRY_EVENTS;
+    const thin = country && !countryCalendarQualifies(country, data, now);
     res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
     if (wantIcs) {
       res.setHeader('Content-Type', 'text/calendar; charset=utf-8');

@@ -59,3 +59,14 @@ test('page has subscribe links and month groups', () => {
 test('sitemap lists main calendar', () => {
   assert.ok(calendarSitemapEntries({ programmes: P, rules: [], routes: [] }, '2026-12-15', now).includes('/deadlines/calendar/'));
 });
+
+test('country calendars need programmes that name the country, not just worldwide ones', async () => {
+  const { countryCalendarQualifies } = await import('../lib/deadline-calendar.js');
+  const pk = countryBySlug('pakistan');
+  const mk = (id, close) => ({ ...base, id, external_id: 'SCH-' + id, title: 'T' + id, status: 'Open', application_close_date: close });
+  const progs = Array.from({ length: 8 }, (_, i) => mk(100 + i, '2027-02-0' + (i + 1)));
+  const worldwide = progs.map(p => ({ opportunity_id: p.id, value_json: { scope: 'worldwide' } }));
+  assert.equal(countryCalendarQualifies(pk, { programmes: progs, rules: worldwide, routes: [] }, now), false);
+  const named = progs.map(p => ({ opportunity_id: p.id, value_json: { scope: 'explicit_list', countries: ['Pakistan'] } }));
+  assert.equal(countryCalendarQualifies(pk, { programmes: progs, rules: named, routes: [] }, now), true);
+});
