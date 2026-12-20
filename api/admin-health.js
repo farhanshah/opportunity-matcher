@@ -21,6 +21,12 @@ export default async function handler(req, res) {
            AND deadline_at>now() AND last_verified_at BETWEEN now()-interval '7 days' AND now()+interval '5 minutes') AS current_exact_openings,
         (SELECT count(*)::int FROM official_open_calls
          WHERE status='open' AND closing_at>now() AND last_checked_at>=now()-interval '48 hours') AS current_official_open_calls,
+        (SELECT count(*)::int FROM opportunities
+         WHERE (external_id !~* '^AUTO-' OR coalesce(last_recheck_outcome,'') ~* '^manual_verified')
+           AND status ~* '^(open|opening soon)' AND (application_close_date IS NULL OR application_close_date>=current_date)) AS current_curated_open,
+        (SELECT count(*)::int FROM opportunities
+         WHERE (external_id !~* '^AUTO-' OR coalesce(last_recheck_outcome,'') ~* '^manual_verified')
+           AND status ~* '^(open|opening soon)' AND application_close_date>=current_date) AS current_curated_open_dated,
         (SELECT count(*)::int FROM worldwide_source_listings
          WHERE source_status='source_confirmed' AND verified_page_at>=now()-interval '30 days') AS current_source_pages,
         (SELECT max(sent_at) FROM opportunity_daily_digest_delivery

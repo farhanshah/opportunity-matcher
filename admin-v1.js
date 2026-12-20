@@ -32,6 +32,7 @@
     $('coveragePct').textContent=pct+'%';$('coverageRing').style.setProperty('--p',pct);
     $('liveExactOpenings').textContent=s.current_exact_openings??'—';
     $('liveOfficialCalls').textContent=s.current_official_open_calls??'—';
+    $('liveCuratedOpen').textContent=s.current_curated_open??'—';$('liveCuratedDated').textContent=s.current_curated_open_dated??'—';
     $('liveSourcePages').textContent=s.current_source_pages??'—';
     $('lastDigestSent').textContent=ago(s.latest_daily_digest_sent_at);
     $('memberRegistered').textContent=s.registered_accounts??'—';

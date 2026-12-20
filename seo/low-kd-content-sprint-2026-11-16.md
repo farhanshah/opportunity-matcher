@@ -596,3 +596,8 @@ Do not re-edit these before 28 Dec. Tests: same 13 failing tests as baseline (17
 **Review queue:** 66 pending_review (27 in last 7 days, 36 high-risk overall). Biggest groups: Study in Lithuania ×6, Research Fellowships ×3, UWRA Aging ×2, Orlando Health APP ×2, University of Cambridge ×2, Commonwealth Shared ×2.
 
 **Outreach:** the 22 drafts were sent on 13 Dec. Only reply: Sheffield (14 Dec, declined; Farhan replied 15 Dec). No bounces or other replies. Not-yet-contacted suggestions: Leeds, Manchester, LSE external-funding pages.
+
+## 2026-12-20: Data fix and admin dashboard clarity
+- SCH-058 KTH Scholarship: the record used 1 April 2027 (results day) as the application deadline. The official page says applications open 1 Dec 2026 and close 15 Jan 2027, so the record is now Open, 2026-12-01 to 2027-01-15. A scan of all future-dated records found no other case where the results date was used as the deadline.
+- Admin "What visitors can use right now": "Official calls currently advertised open" counts only the fixed list of 11 auto-rechecked calls in lib/official-open-calls.js, all past deadline, so it showed 0. Added a "Reviewed programmes open or opening soon" metric (46 today, 35 with a future deadline) and relabelled the old one.
+- Test suite: 17 known failures (design-preview and isolation tests, plus home-openings, job-posting-schema, provider-expansion and review-queue-groups). They are identical with and without this change.

@@ -71,9 +71,9 @@
         </section>
         <section class="panel" aria-label="Current public opportunities" style="margin:18px 0">
           <div class="panelHead"><div><span class="panelEyebrow">Publication funnel · actual live inventory</span><h2>What visitors can use right now</h2></div><a href="/opportunities" class="textAction" target="_blank" rel="noopener noreferrer">View current public vacancies ↗</a></div>
-          <div class="discoveryMetrics">
+          <div class="discoveryMetrics" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
             <div><strong id="liveExactOpenings">—</strong><span>Live exact-verified vacancies · deadline current</span></div>
-            <div><strong id="liveOfficialCalls">—</strong><span>Official calls currently advertised open</span></div>
+            <div><strong id="liveCuratedOpen">—</strong><span>Reviewed programmes open or opening soon · <span id="liveCuratedDated">—</span> with a future deadline</span></div><div><strong id="liveOfficialCalls">—</strong><span>Auto-rechecked official calls open (fixed list of 11)</span></div>
             <div><strong id="liveSourcePages">—</strong><span>Official programme pages · opening status unverified</span></div>
             <div><strong id="lastDigestSent">—</strong><span>Last daily report accepted by mail provider</span></div>
           </div>
@@ -158,6 +158,6 @@
   </div>
 
   <div id="toast" class="toast"></div>
-  <script src="/admin-v1.js?v=300"></script>
+  <script src="/admin-v1.js?v=301"></script>
 </body>
 </html>
