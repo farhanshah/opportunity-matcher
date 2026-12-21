@@ -166,6 +166,14 @@ export default async function handler(req,res){
              OR count(*) FILTER (WHERE blocked.last_http_status=403 AND blocked.last_checked_at > now()-interval '7 days') >= 2
              OR count(*) FILTER (WHERE blocked.last_http_status=503 AND blocked.last_checked_at > now()-interval '24 hours') >= 3
         )
+        -- A person checked this record against the official page in the last
+        -- 30 days. The page parser has overwritten such checks before (KTH:
+        -- results day stored as the deadline; Humboldt ICF: open call flipped
+        -- to Expected to Reopen), so leave status and dates alone until the
+        -- manual check is 30 days old. The expired-deadline closer above
+        -- still applies to these records.
+        AND NOT (coalesce(last_recheck_outcome,'') LIKE 'manual_verified%'
+                 AND last_verified_at > now()-interval '30 days')
         -- Honour provider rate limits and inaccessible routes. Check eligible
         -- records first rather than retrying a known blocked page every 2h.
         AND (last_recheck_at IS NULL OR last_recheck_at <= now() -

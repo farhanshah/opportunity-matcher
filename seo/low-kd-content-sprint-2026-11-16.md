@@ -624,3 +624,24 @@ Final SEO-log commit is this documentation update.
 Keyword KD/volume: OpenSEO keyword research was not completed in this run because the attempted research call schema required seeds; no paid Ahrefs/SEMrush metrics were used. Any new KD/volume not directly measured is UNKNOWN.
 
 Deployment status at review end: Vercel production deployment for sitemap commit 5322100af89ef3434f8dc6ce15add2229143d449 was BUILDING, not READY, so publication/deployment of the final sitemap state was not yet verified. GitHub Actions: public-content-quality job for content commit was CANCELLED; consolidated QA contracts job was still IN PROGRESS after syntax checks and production tests passed; sitemap/public-page verification was IN PROGRESS. Therefore no full test-suite pass or final deployment pass is claimed.
+## 21 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC, 21 Nov–18 Dec):** 5,036 impressions, 22 clicks (0.44% CTR) vs 4,770 / 20 last lead run (+5.6% impressions, +2 clicks). Weekly impressions keep falling: 997 (12–18 Dec) vs 1,260 (8–14 Dec) and 1,868 (1–7 Dec). Only striking-distance row (pos 5–20, ≥20 impr) is still "scholarship level" → /blog/scholarship-eligibility-checklist/ (120 impr, pos 8.8) — frozen to 28 Dec.
+
+**SEO changes (title/meta only, body and dateModified unchanged; both pages last edited 2–3 Dec):**
+1. `/blog/international-internship-work-visa-requirements/` (332 impr, pos 25.9; "internship visa uk" 26 impr and "internship visas" 25 impr, both pos ~65) — title "Internship Visa Requirements: UK and US Rules"; meta/OG names UK GAE and Student visa rules and US J-1 intern/trainee (all already covered in the body).
+2. `/blog/knight-hennessy-scholars-application/` (123 impr, pos 16.4; 7-day pos 9.9, 0 clicks; no query rows) — title "Knight-Hennessy Application: Deadline and Essays"; meta states the 2027 cohort closed 6 Oct 2026 and the 2028 application opens summer 2027 (knight-hennessy.stanford.edu application-deadlines page, checked 21 Dec).
+Do not re-edit these before 4 Jan. Tests: same 13 failing tests (17 "not ok" lines incl. 4 file rollups) before and after.
+
+**Code fix:** `api/reverify.js` — the nightly re-check now skips records whose last_recheck_outcome starts `manual_verified` and whose last_verified_at is under 30 days old. Reason: it overwrote the 20 Dec KTH fix the same evening (results day again stored as the deadline) and keeps flipping Humboldt ICF. The expired-deadline auto-closer still applies to these records. Test added in tests/manual-checks.test.mjs.
+
+**Data health (Neon):** no Open/Opening Soon records past their close date and none unverified for 30+ days. 17 blocked monitored sources (same set as 14/17 Dec). Updated (`manual_verified_2026-12-21`):
+- KTH Scholarship (SCH-058): Opening Soon, open 15 Jan / close 1 Apr 2027 → Open, open 1 Dec 2026 / close 15 Jan 2027 (kth.se: "1 December 2026: Application opens", "15 January 2027: Application closes", "1 April 2027: Scholarship results announced"). The nightly checker had reverted the 20 Dec fix.
+- Stamped, unchanged: UNFPA Global Internship Roster (INT-020, closes 31 Dec 2026 23:59 New York time), IMF FIP (INT-003, imf.org still gives no 2027 dates).
+- Not changed: Humboldt ICF (AUTO-4462447B20B31B2A) is Expected to Reopen again (auto, 19 Dec). The main programme page now blocks fetching (robots); the info-event page still says the call "starts on 7 December 2026"; the checker's stored text says the cap is 140 applications, the programme PDF says 105. Could not confirm the call is still open, so not set Open (last week's attempt was blocked by the safety check). Cambridge Trust SCH-032: page still gives only course funding deadlines, awarding Feb–July, no open statement. Eiffel SCH-020: Campus France news page says both 6 Jan and 8 Jan 2027 for the institutions' deadline; the record keeps 6 Jan (the earlier).
+**Needs re-verification next run:** Humboldt ICF status and cap; KTH SCH-058 stays Open/15 Jan after tonight's re-check; Gates Cambridge after 6 Jan; Eiffel after 6 Jan; AUTO Gates duplicate AUTO-9856C24B25F7D4B1.
+
+**Nationality pages:** /uganda/, /sri-lanka/, /zimbabwe/ all 200, indexable, with named and worldwide tables; no 5xx; no Open rows with past deadlines. The pages showed KTH as Opening Soon / 1 April (fixed in the DB this run).
+
+**Review queue:** 75 pending_review (19 in the last 7 days). Biggest recent groups: Study in Lithuania ×3 (high), Current Students ×3, UCL ×3, UNESCO ×2.
+
+**Outreach:** no new replies or bounces since Sheffield (14 Dec, answered 15 Dec). The "OppMatcher backlink targets" sheet was not found in Drive. Suggested not-yet-contacted targets: Leeds, Manchester and LSE external-funding pages.

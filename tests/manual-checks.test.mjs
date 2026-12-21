@@ -25,3 +25,12 @@ test('admin exposes the manual-check list and a two-click confirm', () => {
   assert.match(js, /async function confirmRules[\s\S]{0,400}Confirm: checked today/);
   assert.match(read('admin.html'), /id="view-manual"/);
 });
+
+test('nightly re-check leaves records manually verified in the last 30 days alone', () => {
+  const s = read('api/reverify.js');
+  const select = s.slice(s.indexOf('const records=await sql`'), s.indexOf('ORDER BY last_recheck_at'));
+  assert.match(select, /NOT \(coalesce\(last_recheck_outcome,''\) LIKE 'manual_verified%'\s+AND last_verified_at > now\(\)-interval '30 days'\)/);
+  // the expired-deadline closer is a separate statement and must not be exempted
+  const closer = s.slice(s.indexOf('const closed=await sql`'), s.indexOf('const records=await sql`'));
+  assert.doesNotMatch(closer, /manual_verified/);
+});
