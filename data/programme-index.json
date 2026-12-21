@@ -456,6 +456,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-55A4C1D7813D1B7E",
+  "title": "Royal Society Newton International Fellowships (NIFs)",
+  "provider": "University of Oxford Department of Physics",
+  "opportunity_type": "Fellowship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-55F78602563603C2",
   "title": "Helen E. Akers Postgraduate Scholarship",
   "provider": "massey.ac.nz",
@@ -1134,6 +1146,18 @@
   "opportunity_type": "Scholarship",
   "destination_country": null,
   "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-EC575D1D7C6E9A59",
+  "title": "UCL Global Undergraduate Scholarship",
+  "provider": "University College London",
+  "opportunity_type": "Scholarship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Fully Funded",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
@@ -1912,7 +1936,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-021",
