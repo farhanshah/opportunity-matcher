@@ -645,3 +645,9 @@ Do not re-edit these before 4 Jan. Tests: same 13 failing tests (17 "not ok" lin
 **Review queue:** 75 pending_review (19 in the last 7 days). Biggest recent groups: Study in Lithuania ×3 (high), Current Students ×3, UCL ×3, UNESCO ×2.
 
 **Outreach:** no new replies or bounces since Sheffield (14 Dec, answered 15 Dec). The "OppMatcher backlink targets" sheet was not found in Drive. Suggested not-yet-contacted targets: Leeds, Manchester and LSE external-funding pages.
+
+## 2026-12-22: AdSense rejection ("Low value content"): response
+- Diagnosis: about 24 GSC clicks in 28 days (not enough "user interest"); about 150 templated combination pages added in December against near-zero traffic; About page did not say who runs the site.
+- Country x level and country x destination pages are now noindex,follow (TEMPLATE_ROBOTS in lib/list-pages.js) and out of the sitemap. Per-country calendars are noindex,follow plus an X-Robots-Tag header, and only /deadlines/calendar/ stays in the sitemap. All pages still work for visitors and in the checker. Indexed: programme pages, nationality pages, fully funded, closing soon, main calendar, checker, blog. Test: tests/template-noindex.test.mjs.
+- About page: new "Who runs OppMatcher" section (Farhan Shah, UK-based IT project manager) with how programmes are checked, the no-guessing rule and a real correction example (the KTH deadline).
+- Plan: do not request review until GSC shows sustained daily clicks; grow traffic through January outreach, deadline-channel distribution and deeper guides on queries already getting impressions.

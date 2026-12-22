@@ -1,7 +1,7 @@
 // /deadlines/calendar/ (+ /<nationality>/) pages and their feed.ics subscriptions.
 import { db } from '../lib/db.js';
 import { withChrome } from '../lib/site-chrome.js';
-import { loadCalendarData, eventsFor, countriesWithCalendars, countryCalendarQualifies, renderCalendarPage, renderIcs, countryBySlug } from '../lib/deadline-calendar.js';
+import { loadCalendarData, eventsFor, countriesWithCalendars, renderCalendarPage, renderIcs, countryBySlug } from '../lib/deadline-calendar.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET' && req.method !== 'HEAD') { res.setHeader('Allow', 'GET, HEAD'); return res.status(405).end('Method not allowed'); }
@@ -13,7 +13,6 @@ export default async function handler(req, res) {
     const data = await loadCalendarData(db());
     const now = new Date();
     const events = eventsFor(country, data, now);
-    const thin = country && !countryCalendarQualifies(country, data, now);
     res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
     if (wantIcs) {
       res.setHeader('Content-Type', 'text/calendar; charset=utf-8');
@@ -21,7 +20,7 @@ export default async function handler(req, res) {
       res.setHeader('X-Robots-Tag', 'noindex');
       return res.status(200).send(renderIcs(events, country, now));
     }
-    if (thin) res.setHeader('X-Robots-Tag', 'noindex');
+    if (country) res.setHeader('X-Robots-Tag', 'noindex');
     const others = countriesWithCalendars(data, now).filter(x => x.c !== country);
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     return res.status(200).send(withChrome(renderCalendarPage(country, events, others, now), 'deadlines/'));
