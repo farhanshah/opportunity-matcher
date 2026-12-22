@@ -162,6 +162,14 @@
   ],
   "rewrites": [
     {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/terms/",
+      "destination": "/terms.html"
+    },
+    {
       "source": "/scholarships/checker",
       "destination": "/api/checker"
     },
@@ -430,6 +438,18 @@
     {
       "path": "/api/triage-nonmaterial",
       "schedule": "25 4 * * *"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:page(about-preview|blog-visual-v4|design-preview|discover-preview|guide-preview|guides-preview|integration-preview|integration-preview-v2|launch-ready|mobile-preview|mobile-visual-v4|nav-contrast-preview-v5|passport-preview|workspace-preview).html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/:page(about-preview|blog-visual-v4|design-preview|discover-preview|guide-preview|guides-preview|integration-preview|integration-preview-v2|launch-ready|mobile-preview|mobile-visual-v4|nav-contrast-preview-v5|passport-preview|workspace-preview)",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

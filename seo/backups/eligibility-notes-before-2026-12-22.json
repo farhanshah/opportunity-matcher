@@ -1,0 +1,214 @@
+[
+ {
+  "external_id": "FEL-001",
+  "eligibility_notes": "Not centrally specified | Not a universal GPA-based programme | Professional/academic experience required by strand | English and host requirements | Individual host fellowships have specific criteria | Current candidate window closes 25 Aug 2026 at 16:00 BST."
+ },
+ {
+  "external_id": "FEL-002",
+  "eligibility_notes": "No universal age rule | No universal GPA cutoff | Relevant professional experience required; certificate route typically more experienced | English; partner programme requirements | 2027/28 cycle closed; next cycle opens Feb 2027 | Keep master's and certificate experience thresholds as route-specific child rules."
+ },
+ {
+  "external_id": "FEL-003",
+  "eligibility_notes": "No stated age cap | Not GPA-based | Typically mid-career; many successful applicants have 5+ years leadership/social-change experience | Programme delivered in English | Official page deadline section says 27 Jul 2026 | Official page retains some 'open' copy after stated deadline; explicit deadline used for status."
+ },
+ {
+  "external_id": "FEL-004",
+  "eligibility_notes": "No universal age rule | Not GPA-based | Startup active at least 6 months; MVP/prototype required | Fluent written and spoken English | Closing date to capture from current official call | Open date verified; exact cohort-3 closing date still needs capture."
+ },
+ {
+  "external_id": "FEL-005",
+  "eligibility_notes": "Under 40 in recent cycles | Not GPA-based | Demonstrated leadership and development experience | Strong English | Recent cycle ran roughly late Sep to early Nov | Verify 2027 call dates when published."
+ },
+ {
+  "external_id": "FEL-006",
+  "eligibility_notes": "No age limit; typical career stage 5-25 years into profession | Not GPA-based | 5-25 years into professional career with significant accomplishments | Strong English needed for programme | 2027 nominations open; application not yet open | 2026 application closed; 2027 applicants can sign up for notification."
+ },
+ {
+  "external_id": "FEL-007",
+  "eligibility_notes": "Country-specific | Not GPA-based | At least 5 years full-time professional experience | English proficiency required | Country deadlines vary | Country application page is required for exact deadline."
+ },
+ {
+  "external_id": "FEL-008",
+  "eligibility_notes": "Call-specific | Not GPA-based | UK social-impact leadership requirements apply | Official application window: 22 September to 3 November 2026 | Review specific selection criteria on the official Acumen page."
+ },
+ {
+  "external_id": "FEL-009",
+  "eligibility_notes": "Priority age range 32-45 | Not GPA-based | Strong leadership track record | Strong English | Review/interviews Jun-Aug 2026; selection Sep 2026 | Citizenship/current residence for at least five years in represented country is a key rule."
+ },
+ {
+  "external_id": "FEL-010",
+  "eligibility_notes": "No universal age rule | Route-specific academic requirements | Proven leadership/service; UChicago requires at least 3 years leadership experience | English proficiency; Columbia publishes test thresholds/waivers | 2026/27 UChicago application is closed; future cycle dates not captured | Two institutional routes should become child records in production."
+ },
+ {
+  "external_id": "INT-001",
+  "eligibility_notes": "No universal age rule | No universal GPA rule | Track-specific | English and vacancy requirements | Role/location rules vary | Fall/Winter 2026 application window closed 12 Aug 2026."
+ },
+ {
+  "external_id": "INT-002",
+  "eligibility_notes": "No universal age rule | No universal GPA published in summary | Student status required | Strong English; role requirements | Official page should be checked for exact closing date | Official page indicates 2027 cycle open; exact closing date should be captured before production launch."
+ },
+ {
+  "external_id": "INT-003",
+  "eligibility_notes": "Under 32 at internship start for common tracks | Strong academic standing expected | Research/academic fit | Strong English | Vacancy dates vary; programme generally opens around early December | Economics and legal tracks have different academic criteria."
+ },
+ {
+  "external_id": "INT-004",
+  "eligibility_notes": "No universal age rule | No universal GPA rule | Not universally required | Excellent English or French; other language advantage | Applications accepted throughout the year | Nationality can be preference or eligibility depending project."
+ },
+ {
+  "external_id": "INT-005",
+  "eligibility_notes": "At least 18 generally | Strong academic performance expected | No universal fixed years | At least one UNICEF working language; vacancy-specific | Each internship has its own closing date | Create child records for live vacancies."
+ },
+ {
+  "external_id": "INT-006",
+  "eligibility_notes": "No universal age rule | No universal GPA rule | Vacancy-specific | Vacancy-specific | Each vacancy has separate deadline | Recent graduates are generally eligible within one year of graduation."
+ },
+ {
+  "external_id": "INT-007",
+  "eligibility_notes": "At least 20 | No universal GPA rule | Not universally required | One working language of office; vacancy rules | Internship duration generally 6-24 weeks | Insurance is an application checklist item rather than core match criterion."
+ },
+ {
+  "external_id": "INT-008",
+  "eligibility_notes": "No universal age rule | Strong academic/research profile | Research fit expected | English is working language | Deadline 15 Oct 2026, 23:59 JST | Internship period Apr-Sep 2027; typical placement 4-6 months."
+ },
+ {
+  "external_id": "INT-009",
+  "eligibility_notes": "No universal age rule | Academic standing considered | No universal experience requirement | Good English; French an advantage | 2027 call covers Member and Non-Member State nationals; deadline 21 Jan 2027 23:59 Geneva time."
+ },
+ {
+  "external_id": "INT-010",
+  "eligibility_notes": "No universal age rule | No universal GPA rule | No universal experience requirement | Good English or French; role-specific | Opportunities usually published in November for about one month | Citizenship eligibility is a hard matcher rule."
+ },
+ {
+  "external_id": "PRG-001",
+  "eligibility_notes": "Typically 25-38 | Not GPA-based | At least 2 years community-development experience | English proficiency required | Applications typically open in autumn; exact next cycle to verify | Eligibility-country and J-1 requirements should be hard matcher fields."
+ },
+ {
+  "external_id": "PRG-002",
+  "eligibility_notes": "18-30; up to 35 for humanitarian-aid volunteering | Not applicable | No universal experience rule | Activity-specific | Each volunteering opportunity has its own dates | Eligibility is tied to country of legal residence and specific activity."
+ },
+ {
+  "external_id": "PRG-003",
+  "eligibility_notes": "18-25 | Not GPA-based | Leadership/community involvement expected | Proficient English | Nomination/application timetable differs by country and institute | Includes Pakistan comparative-public-policy variant among current institute themes."
+ },
+ {
+  "external_id": "PRG-004",
+  "eligibility_notes": "Generally 18+ | Strong academic standing | Community involvement valued | English proficiency required | Country programme availability and deadlines vary | Country partner page is deadline source of truth."
+ },
+ {
+  "external_id": "PRG-006",
+  "eligibility_notes": "Country-specific | Country-specific | Professional/community profile varies by country | English proficiency required | Country-specific application dates | Strong test case for field-of-study and country eligibility filters."
+ },
+ {
+  "external_id": "PRG-007",
+  "eligibility_notes": "19-35 | Not applicable | Active musician with community/social engagement | Basic conversational English | Next application dates must be verified on OneBeat portal | Eligibility includes innovation, cross-cultural collaboration and community engagement."
+ },
+ {
+  "external_id": "PRG-008",
+  "eligibility_notes": "25-35 at programme start | Not GPA-based | At least 2 years relevant professional experience and currently employed | Demonstrated written/oral English proficiency | Country/theme cycle varies | Nationality, residence, age, employment and experience are all hard criteria."
+ },
+ {
+  "external_id": "PRG-010",
+  "eligibility_notes": "25-35 by deadline; exceptional applicants 21-24 considered | Not GPA-based | Leadership accomplishment and relevant sector experience | Proficient English | Applications generally open mid-Sep to mid-Oct each year | Up to 700 young leaders; eligible country, residence, age and English are hard rules."
+ },
+ {
+  "external_id": "SCH-001",
+  "eligibility_notes": "No upper age limit stated | Course/university dependent | At least 2,800 hours after undergraduate degree | University/course requirements; application/interview in English | Country page determines award availability | Timeline says applications open 4 Aug 2026 and close 6 Oct 2026 at 11:00 UTC."
+ },
+ {
+  "external_id": "SCH-002",
+  "eligibility_notes": "Not centrally specified | Degree classification rule applies | No universal experience threshold | Course/provider requirements | Nominating agencies may set earlier deadlines | CSC closes 20 Oct 2026 at 16:00 BST; nomination route is required."
+ },
+ {
+  "external_id": "SCH-003",
+  "eligibility_notes": "Programme-specific | Programme-specific | Programme-specific | Programme-specific | Most programmes accept applications roughly Oct-Jan | Exact programme eligibility and deadline must be stored at programme level."
+ },
+ {
+  "external_id": "SCH-004",
+  "eligibility_notes": "Constituency-specific age rule | Strong academic standing; constituency-specific | No universal threshold | Oxford/route-specific English requirements | Deadline and age rules vary by constituency | Store constituency-specific rules separately before auto-matching."
+ },
+ {
+  "external_id": "SCH-005",
+  "eligibility_notes": "18-28 at programme eligibility cutoff | No stated universal GPA cutoff | Leadership evidence important; no fixed universal years | English proficiency required | Chinese citizenship route has different calendar | Global application closes 9 Sep 2026 at 3pm EDT."
+ },
+ {
+  "external_id": "SCH-006",
+  "eligibility_notes": "No fixed age rule; bachelor's-date eligibility applies | Programme-specific | No universal threshold | Stanford programme requirements | Stanford programme deadline may be earlier; KHS-related programme deadline no later than 1 Dec 2026 | Bachelor's generally 2020 or later; military-service exception extends eligibility."
+ },
+ {
+  "external_id": "SCH-007",
+  "eligibility_notes": "No universal age rule | Academic merit and potential | No universal threshold | Course requirements | Relevant Oxford course deadline in December or January | No separate Clarendon application for eligible new graduate applicants."
+ },
+ {
+  "external_id": "SCH-008",
+  "eligibility_notes": "No universal age rule | Academic/course dependent | Leadership and public-service trajectory expected | Course requirements | Relevant Oxford December/January course deadline | Applicant should intend to return to country/region of ordinary residence after study."
+ },
+ {
+  "external_id": "SCH-011",
+  "eligibility_notes": "No universal age limit highlighted | No universal GPA threshold stated | Work experience and leadership required; some countries require 3,000 hours | Programme/university English requirements | Future cycle dates to verify | Eligibility country list and work-experience evidence are important matcher fields."
+ },
+ {
+  "external_id": "SCH-012",
+  "eligibility_notes": "Programme criteria | Programme criteria | Leadership/professional profile relevant | University requirements | Annual cycle; next dates to verify | Re-verify next cycle details before publishing as open."
+ },
+ {
+  "external_id": "SCH-014",
+  "eligibility_notes": "Programme-level age limits apply | Minimum academic-achievement thresholds apply by level | Programme dependent | Programme requirements | Annual application cycle; next dates to verify | Verify 2027 dates before changing status."
+ },
+ {
+  "external_id": "SCH-015",
+  "eligibility_notes": "Generally under 40, subject to call exceptions | Generally at least 80% or equivalent academic standing | No universal years requirement | Programme/Korean or English requirements | Annual graduate cycle; exact future dates to verify | 2026 graduate final results were announced July 2026."
+ },
+ {
+  "external_id": "SCH-016",
+  "eligibility_notes": "Typically under 35 for research-student call | Academic criteria per call/embassy | Programme dependent | Japanese/English and screening rules vary | Embassy recruitment usually Apr-May of prior year; exact country schedule | Country embassy page is needed for exact deadline and first-screening dates."
+ },
+ {
+  "external_id": "SCH-017",
+  "eligibility_notes": "Call-specific age/date-of-birth rule | Academic/screening criteria | Not generally required | Japanese/English screening applies | Country-specific embassy deadlines | Separate rule set from MEXT research students."
+ },
+ {
+  "external_id": "SCH-018",
+  "eligibility_notes": "Not centrally specified | Academic eligibility per call | Research readiness expected | Host/university requirements | Nominator may have earlier deadline | CSC closes 20 Oct 2026 at 16:00 BST."
+ },
+ {
+  "external_id": "SCH-019",
+  "eligibility_notes": "Not centrally specified | Call/course specific | No universal experience threshold | Course requirements | Participating-course list and candidate window published later in year | Do not show prior-cycle deadline as current."
+ },
+ {
+  "external_id": "SCH-020",
+  "eligibility_notes": "Call-specific age limits | Institution selection | Academic excellence; programme dependent | Institution/course requirements | Institution internal deadlines may precede central deadline | Previous campaign ran Oct-Jan; verify new campaign dates when announced."
+ },
+ {
+  "external_id": "SCH-031",
+  "eligibility_notes": "The 2027/28 Swiss Government Excellence call is open from 20 August 2026. Scholarship types and deadlines are country-specific. Pakistan currently offers Research Fellowship and PhD routes with a 31 October 2026 deadline; art is not available on the Pakistan route. | 2027-28 call: every country deadline in the SBFI country list (26 Oct 2026) fell between 3 Nov and 30 Nov 2026."
+ },
+ {
+  "external_id": "INT-011",
+  "eligibility_notes": "Ongoing intake. Applicants must be at least 21, have completed relevant undergraduate study, fit one of the published postgraduate routes, and be nationals of a WTO member or an economy/customs territory engaged in accession negotiations. Current country membership/accession scope is machine-normalized."
+ },
+ {
+  "external_id": "INT-019",
+  "eligibility_notes": "UNOPS internship education, language, location and stipend conditions are defined by each vacancy. The parent record therefore remains vacancy-specific rather than creating a false universal eligibility rule."
+ },
+ {
+  "external_id": "INT-026",
+  "eligibility_notes": "Route-aware eligibility is normalized: Washington HQ uses the 48-member citizenship list; IDB Invest has no citizenship restriction; country offices require local citizenship or legal residence/work authorization. Active-student, 40-hour availability, family and first-IDB-job rules are structured."
+ },
+ {
+  "external_id": "PRG-009",
+  "eligibility_notes": "Fulbright Foreign Student has universal programme rules plus country-administered grant terms. The Pakistan 2027 route is closed (1 April 2026) and is now represented with its 16/18-year education routes, GRE minimum, MBA/Public Policy experience rule and Pakistan-specific exclusions."
+ },
+ {
+  "external_id": "SCH-009",
+  "eligibility_notes": "2027 umbrella rules and country routes are normalized. General June 2026 handbook rules cover age, participating-country citizenship/residence route, Australian/NZ status exclusions, military/prior-award/criminal restrictions, English, institution admission, visa eligibility, no lower-level study and no overlapping funding; country profiles remain the source for local criteria."
+ },
+ {
+  "external_id": "SCH-010",
+  "eligibility_notes": "Current Manaaki umbrella eligibility is normalized: country/level route, age, two-year home residence, postgraduate work-experience route, military status, prior scholarship history, visa eligibility, post-study contribution, shortlisted English evidence and country-priority subject alignment are represented."
+ },
+ {
+  "external_id": "SCH-013",
+  "eligibility_notes": "EPOS 2027/28 is a portfolio of selected postgraduate courses for graduates from DAAD-listed development/newly industrialised countries. Baseline rules now separately cover upper-third academic performance, related Bachelor study, at least two years relevant post-Bachelor experience, usual six-year degree recency, Germany-residence limit, course-specific language evidence, course application route and development profile. Country membership and exact course admission/deadlines remain provider-managed."
+ }
+]

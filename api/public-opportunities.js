@@ -139,7 +139,7 @@ function shell(title,description,url,body,index=true,extra=null){
   '<link rel="icon" href="/brand-icon.svg" type="image/svg+xml">'+
   '<style>'+css+'</style></head><body>'+
   '<header><a href="/"><strong>OppMatcher</strong></a><nav aria-label="Main navigation"><a href="/scholarships/">Scholarships</a><a href="/internships/">Internships</a><a href="/fellowships/">Fellowships</a><a href="/exchange-programs/">Exchange</a><a href="/">Home</a><a href="/opportunity">All programmes</a><a href="/opportunities">Verified opportunities</a><a href="/blog/">Guides</a><a href="/tools/application-readiness">Free checklist</a><a href="/about">About</a><a href="/contact">Contact</a></nav></header>'+
-  '<main>'+body+'</main><footer>© OppMatcher · Always check the latest official provider posting. <a href="/blog/methodology/">How we verify</a> · <a href="/tools/application-readiness">Free checklist</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></footer></body></html>';
+  '<main>'+body+'</main><footer>© OppMatcher · Always check the latest official provider posting. <a href="/blog/methodology/">How we verify</a> · <a href="/tools/application-readiness">Free checklist</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></footer></body></html>';
 }
 function directory(rows, category=''){
   const catLabels={internships:'Internships',fellowships:'Fellowships',scholarships:'Scholarships',other:'Other opportunities'};

@@ -24,7 +24,9 @@ test('editorial guides have consistent robots, canonical, sitemap, and AdSense c
   assert.equal(adLoaders,excluded||AD_FREE.has(path)?0:1,path+' AdSense loader count');
   assert.match(html,/<script type="application\/ld\+json">/,path+' missing structured data');
  }
- for(const slug of ['latest','worldwide','opportunities'])assert.ok(sitemap.includes('<loc>https://oppmatcher.tech/'+slug+'</loc>'),slug+' missing sitemap');
+ assert.ok(sitemap.includes('<loc>https://oppmatcher.tech/opportunities</loc>'),'opportunities missing sitemap');
+ // /latest (mostly unreviewed automatic leads) and /worldwide (JavaScript tool) are noindex since Dec 2026.
+ for(const slug of ['latest','worldwide'])assert.ok(!sitemap.includes('<loc>https://oppmatcher.tech/'+slug+'</loc>'),slug+' should stay out of the sitemap');
  assert.match(robots,/Sitemap: https:\/\/oppmatcher.tech\/sitemap.xml/);
  assert.match(robots,/Sitemap: https:\/\/oppmatcher.tech\/opportunities-sitemap.xml/);
 });
@@ -33,7 +35,7 @@ test('existing public pages keep required AdSense publisher identification',()=>
   const html=get(page),head=html.slice(0,html.indexOf('</head>'));
   assert.equal((head.match(/adsbygoogle\.js\?client=ca-pub-1916126969266611/g)||[]).length,1,page+' AdSense loader missing or duplicated');
  }
- assert.ok(AD_FREE.has('worldwide.html'),'thin worldwide hub stays ad-free until expanded');
+ assert.ok(!get('worldwide.html').includes('adsbygoogle.js')&&/noindex/.test(get('worldwide.html')),'worldwide tool page stays noindex and ad-free');
  for(const f of ['api/latest.js','api/public-opportunities.js','lib/programme-pages.js'])
   assert.ok(!get(f).includes('adsbygoogle.js'),f+' generated pages must not load AdSense');
 });

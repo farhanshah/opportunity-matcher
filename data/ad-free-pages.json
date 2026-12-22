@@ -3,20 +3,16 @@
  "min_words": 500,
  "pages": [
   {
-   "path": "about.html",
-   "words": 425
-  },
-  {
    "path": "contact.html",
    "words": 254
   },
   {
-   "path": "tools/application-readiness.html",
-   "words": 380
+   "path": "terms.html",
+   "words": 431
   },
   {
-   "path": "worldwide.html",
-   "words": 186
+   "path": "tools/application-readiness.html",
+   "words": 380
   }
  ]
 }

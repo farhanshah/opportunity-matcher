@@ -656,3 +656,17 @@ Do not re-edit these before 4 Jan. Tests: same 13 failing tests (17 "not ok" lin
 - The 4 non-critical warnings (postalCode, addressRegion, streetAddress, baseSalary) are left as they are: exact_vacancies stores none of them and providers (UNICEF, UNDP, FAO) mostly don't publish them, so filling them in would mean inventing data. Google does not block JobPosting results for these warnings.
 - Fixed real data errors found while checking: no JobPosting for blank titles or "Various Locations" (which was being sent as addressCountry). FAO "Country-City" locations ("Italy-Rome") are now split into locality and country, keeping Timor-Leste and Guinea-Bissau whole (splitLocation in api/public-opportunities.js). Tests added in tests/job-posting-schema.test.mjs.
 - Test baseline note: the 4 extra failures seen 19–20 Dec came from missing node_modules after the workspace was replaced. With `npm install` the baseline is back to 13.
+
+## 2026-12-22 (evening): full AdSense audit after the 5th "low value content" rejection
+Findings and fixes:
+1. **Developer notes shown to visitors on flagship pages.** 46 records (Chevening, Commonwealth, Rhodes, Knight-Hennessy, Clarendon, Weidenfeld, MEXT, GKS, the UN internships, Fulbright, etc.) displayed pipe-separated internal notes such as "Store constituency-specific rules separately before auto-matching" and "exact closing date should be captured before production launch", and 7 more had "normalized"/"parent record" jargon. All 53 were rewritten as labelled, student-facing sentences (Age / Academic record / Experience / Language), keeping every fact and dropping internal notes and stale timing that contradicted verified dates. Originals backed up in seo/backups/eligibility-notes-before-2026-12-22.json.
+2. **Programme page template wording.** Removed "in our record" phrasing from facts and FAQ answers; split the raw education list into "Study level" and "Education needed" (educationFacts in lib/programme-pages.js).
+3. **/latest** (main nav) listed 135 unreviewed automatic leads, each with the same sentence. Now noindex,follow, out of the sitemap, with the disclaimer shown once per section and no "0 official open calls" counter.
+4. **Thin pages hidden from search:** /worldwide and /prepare (JavaScript tool pages), /scholarships/europe/ (101 original words) and /internships/international-organisations/ (53 original words), now noindex, out of the sitemap, no ad loader.
+5. **Homepage counters** showed "…" to crawlers; now ship floor values (240+, 190+, 360+) that the live script replaces.
+6. **Missing Terms of Use page:** added /terms and linked it from every footer (shared chrome, all 74 blog guides, /latest and /opportunities). The blog footers also gained About, Contact and Privacy links.
+7. **Privacy policy lacked AdSense-required disclosures:** added the third-party vendor cookie statement, Google Ads Settings opt-out and aboutads.info.
+8. **Public design-preview pages** (about-preview, launch-ready, mobile-visual-v4 and others) now redirect to the homepage; files kept for tests.
+9. Duplicate title fixed (blog international-internships guide vs /internships/).
+Not changed: 50 blog guides share one publish date (23 Oct 2026). Dates are left as they are, because rewriting them would be misleading. 27 rolling-intake programme pages (UN internships, Fulbright, DAAD EPOS) were last checked in August and still need re-verification.
+Biggest remaining factor: traffic (~1 click/day). Do not request review until GSC shows sustained growth (check booked 20 Jan 2027).

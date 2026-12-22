@@ -89,8 +89,12 @@ test('AdSense uses one shared root ads.txt and matching publisher snippets on su
    assert.ok(get(file).includes('ca-pub-1916126969266611'),file+' missing publisher script');
  }
  // Thin utility pages and generated record/listing pages are not ad inventory.
- for(const file of ['about.html','contact.html','worldwide.html','tools/application-readiness.html'])
+ for(const file of ['contact.html','tools/application-readiness.html'])
    assert.ok(AD_FREE.has(file)&&!get(file).includes('adsbygoogle.js'),file+' should be ad-free under the thin-page policy');
+ // about.html passed 500 words in Dec 2026 (Who runs OppMatcher) and follows the normal policy;
+ // /worldwide is a JavaScript tool page and is now noindex with no ad loader.
+ assert.match(get('worldwide.html'),/name="robots" content="noindex,follow"/);
+ assert.ok(!get('worldwide.html').includes('adsbygoogle.js'),'worldwide.html must not load AdSense');
  for(const file of ['api/public-opportunities.js','api/latest.js','lib/programme-pages.js'])
    assert.ok(!get(file).includes('adsbygoogle.js'),file+' generated pages must not load AdSense');
  // Private tracker preparation and admin pages are not general ad inventory.

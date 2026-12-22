@@ -48,7 +48,7 @@ test('nationality restriction label is shown as-is, never widened', () => {
   const html = text(renderProgramme({ ...base, eligible_nationalities: ['Country-specific eligibility - see official page'] }, [], NOW));
   assert.match(html, /Country-specific eligibility - see official page/);
   assert.doesNotMatch(html, /All Nationalities|open worldwide/i);
-  assert.match(text(renderProgramme(base, [], NOW)), /Not stated in our record/);
+  assert.match(text(renderProgramme(base, [], NOW)), /Not stated – check the official page/);
 });
 
 test('output is escaped and only https official links are emitted', () => {
