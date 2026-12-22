@@ -87,6 +87,14 @@ function detailMetaDescription(row,state){
  return trimSearchText(intro+': '+job+' at '+provider+'.'+limit+' Check official eligibility and deadline.',155);
 }
 
+// "Nairobi, Kenya" -> [Nairobi, Kenya]. FAO writes "Country-City" ("Italy-Rome"), so a single
+// hyphenated part is read as country then city, except for countries whose names contain a hyphen.
+const HYPHEN_COUNTRIES=/^(timor-leste|guinea-bissau)$/i;
+export function splitLocation(location){
+  const parts=String(location).split(',').map(x=>x.trim()).filter(Boolean);
+  if(parts.length===1&&!HYPHEN_COUNTRIES.test(parts[0])){const m=parts[0].match(/^([^-]+?)\s*-\s*([^-]+)$/);if(m)return [m[2].trim(),m[1].trim()];}
+  return parts;
+}
 export function jobPostingSchema(row,now=Date.now()){
   // Only for an open, exact-verified vacancy with a real place and deadline.
   // Remote roles are skipped: Google needs applicant-location rules we do not record.
@@ -94,8 +102,11 @@ export function jobPostingSchema(row,now=Date.now()){
   const location=String(row.location||'').replace(/\s+/g,' ').trim();
   const remote=/remote|home[- ]based|telecommut/i.test(String(row.work_mode||'')+' '+location);
   const posted=row.first_seen_at?day(row.first_seen_at):'',until=row.deadline_at?new Date(row.deadline_at):null;
-  if(!location||remote||!posted||!until||!Number.isFinite(until.getTime()))return null;
-  const parts=location.split(',').map(x=>x.trim()).filter(Boolean);
+  const title=String(row.title||'').trim();
+  if(!title||!location||remote||!posted||!until||!Number.isFinite(until.getTime()))return null;
+  // "Various locations" is not a place; Google would read it as the country.
+  if(/^(various|multiple|several|tbd|to be (determined|confirmed))\b/i.test(location))return null;
+  const parts=splitLocation(location);
   const facts=narrowFacts(row);
   const lines=[row.title+'. '+(row.opportunity_type||'Opportunity')+' with '+row.provider+' in '+location+'.',
     'Application deadline: '+(deadlineLabel(row)||day(row.deadline_at))+'.',
@@ -103,7 +114,7 @@ export function jobPostingSchema(row,now=Date.now()){
     facts.education?'Education: '+facts.education:'',
     facts.language?'Language: '+facts.language:'',
     'Read the full official vacancy and apply on the provider website.'].filter(Boolean);
-  const job={'@context':'https://schema.org','@type':'JobPosting',title:String(row.title).trim(),
+  const job={'@context':'https://schema.org','@type':'JobPosting',title,
     description:lines.map(l=>'<p>'+esc(l)+'</p>').join(''),
     identifier:{'@type':'PropertyValue',name:row.provider,value:String(row.provider_job_id)},
     datePosted:posted,validThrough:until.toISOString(),

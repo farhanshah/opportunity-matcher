@@ -26,3 +26,11 @@ test('single-part location has country only', () => {
   const j = jobPostingSchema({...base(), location:'Sri Lanka'});
   assert.deepEqual(j.jobLocation.address, {'@type':'PostalAddress', addressCountry:'Sri Lanka'});
 });
+test('blank titles and "Various Locations" get no JobPosting', () => {
+  assert.equal(jobPostingSchema({...base(), title:' '}), null);
+  assert.equal(jobPostingSchema({...base(), location:'Various Locations'}), null);
+});
+test('FAO "Country-City" locations are split correctly; hyphenated countries are kept', () => {
+  assert.deepEqual(jobPostingSchema({...base(), location:'Italy-Rome'}).jobLocation.address, {'@type':'PostalAddress', addressLocality:'Rome', addressCountry:'Italy'});
+  assert.deepEqual(jobPostingSchema({...base(), location:'Timor-Leste'}).jobLocation.address, {'@type':'PostalAddress', addressCountry:'Timor-Leste'});
+});
