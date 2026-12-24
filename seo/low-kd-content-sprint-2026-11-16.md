@@ -670,3 +670,24 @@ Findings and fixes:
 9. Duplicate title fixed (blog international-internships guide vs /internships/).
 Not changed: 50 blog guides share one publish date (23 Oct 2026). Dates are left as they are, because rewriting them would be misleading. 27 rolling-intake programme pages (UN internships, Fulbright, DAAD EPOS) were last checked in August and still need re-verification.
 Biggest remaining factor: traffic (~1 click/day). Do not request review until GSC shows sustained growth (check booked 20 Jan 2027).
+
+## 24 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC, 24 Nov–21 Dec):** 5,353 impressions, 24 clicks (0.45% CTR) vs 5,036 / 22 last lead run (+6% impressions, +2 clicks). Weekly impressions: 1,093 (15–21 Dec) vs 1,260 (8–14 Dec in this window) — the decline has slowed. Only striking-distance row (pos 5–20, ≥20 impr) is still "scholarship level" → /blog/scholarship-eligibility-checklist/ (120 impr, pos 8.8) — frozen to 28 Dec.
+
+**SEO changes (2 pages; last content edits 23 Nov and 3 Dec — the 22 Dec AdSense commit only touched their footers):**
+1. `/blog/masters-scholarships-international-students-guide/` (41 impr, pos 29.4; 7-day pos 7.7; query "how to get scholarship for maters in abroad" 13 impr, pos 19.3, wording not used on the page) — title "How to Get a Master's Scholarship Abroad: 4 Routes"; new meta (old one was 95 chars and generic); og:title updated; new H2 "How to get a scholarship for a master's abroad: a 12-month plan" (5 timed steps, no new provider dates — it reuses facts already on the page). dateModified + sitemap lastmod 2026-12-24.
+2. `/blog/us-graduate-assistantship-vs-fellowship/` ("grad research asst fellowship" 19 impr, pos 9.1, 0 clicks) — title "Graduate Assistantship vs Fellowship (TA, RA, GA)"; meta names graduate research assistantship; new H2 "Graduate research assistantship vs fellowship" (comparison table, IRS Publication 970 wages vs fellowship tax treatment, nonresident/treaty note). dateModified + sitemap lastmod 2026-12-24.
+Do not re-edit these before 7 Jan. Tests: same 13 failing tests before and after.
+
+**Data health (Neon):** no Open/Opening Soon records past close date or unverified 30+ days. 17 blocked monitored sources (same set). Previous items: KTH SCH-058 held Open / 15 Jan (the reverify skip works); Gates Cambridge SCH-021 and its AUTO duplicate AUTO-9856C24B25F7D4B1 both Open / 6 Jan (duplicate still needs owner merge); Eiffel SCH-020 Open / 6 Jan. Updated (`manual_verified_2026-12-24`):
+- UBC International Scholars Program (SCH-036): Rolling (close 2 Dec) → Closed; notes corrected from "deadline 15 November / 1 December" to the official extended deadline 2 Dec 2026 12:00 PM PT (you.ubc.ca: "Applications for the September 2027 intake are closed").
+- Humboldt ICF (AUTO-4462447B20B31B2A): removed the unverified "(35)" application cap from notes (event page gives no number; checker text says 140, PDF said 105). Status not changed: main page blocks fetching, event page only says the call "starts on 7 December 2026".
+- Stamped: UNICEF INT-005 (min age 18 set), WHO INT-007 (min age 20 set), FAO INT-012 (stipend amount not on main page — owner may want to drop "approximately US$700"), Manaaki SCH-010 (official dates page still only says the 2024 round closed).
+- Could not read: OECD, UNDP, IFAD, DAAD EPOS (fetch errors/robots); 15 of the 24 rolling/varies records still last verified 19 Aug.
+**Needs re-verification next run:** Gates Cambridge and Eiffel after 6 Jan (should auto-close); KTH after 15 Jan; Humboldt ICF; UNFPA INT-020 after 31 Dec; OECD/UNDP/IFAD/DAAD EPOS rolling records.
+
+**Nationality pages:** /ghana/, /egypt/, /ethiopia/ all 200, index,follow, with tables (25/21/15 listed programmes); no 5xx.
+
+**Review queue:** 87 pending_review overall; 14 in the last 7 days (Study in Lithuania ×2 high, UNESCO ×2, UNOPS ×2, UCL ×2, Humboldt ×1).
+
+**Outreach:** no new replies or bounces since Sheffield (14 Dec). Suggested targets unchanged: Leeds, Manchester, LSE external-funding pages.
