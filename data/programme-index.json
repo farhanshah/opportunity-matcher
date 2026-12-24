@@ -252,6 +252,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-2629C641DED726FE",
+  "title": "Health Research Council (HRC) Summer Studentships - Ethics",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-27BE677F7F8B92C3",
   "title": "The Leverhulme Trust Early Career Fellowship",
   "provider": "University College London",
@@ -345,6 +357,18 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-36D02DCF648DF587",
+  "title": "Changemaker Scholarship",
+  "provider": "Maastricht University",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Netherlands",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true,
   "manual": false
  },
  {
@@ -480,6 +504,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-565377799A3F67BE",
+  "title": "National Library of Australia Scholarships | National Library of Australia (NLA)",
+  "provider": "library.gov.au",
+  "opportunity_type": "Scholarship",
+  "destination_country": "Australia",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-57185CF766D2125F",
   "title": "China Scholarship Council (CSC) - Massey University PhD Scholars Programme",
   "provider": "massey.ac.nz",
@@ -609,6 +645,18 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-725C3B10D9CC0E49",
+  "title": "UCL East London Undergraduate Internship Programme",
+  "provider": "University College London",
+  "opportunity_type": "Internship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
   "manual": false
  },
  {
@@ -972,6 +1020,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-B9DFA81A62C9BDEB",
+  "title": "MAURITIUS: Mauritius Africa Scholarship Scheme 2027 Intake",
+  "provider": "internationalscholarships.dhet.gov.za",
+  "opportunity_type": "Scholarship",
+  "destination_country": "South Africa",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": true,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-BA721ED780882FC5",
   "title": "China Scholarship Council - UCL Visiting Research Student Award",
   "provider": "University College London",
@@ -1149,6 +1209,18 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-E9727C2E4B52D13C",
+  "title": "Creative Arts Fellowship | National Library of Australia (NLA)",
+  "provider": "library.gov.au",
+  "opportunity_type": "Fellowship",
+  "destination_country": "Australia",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
   "manual": false
  },
  {
@@ -1636,7 +1708,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-006",
@@ -1660,7 +1732,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-008",
@@ -1756,7 +1828,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-013",
@@ -2431,7 +2503,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "SCH-011",
@@ -2851,7 +2923,7 @@
    "multiple fields"
   ],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "SCH-037",
