@@ -688,6 +688,6 @@ Do not re-edit these before 7 Jan. Tests: same 13 failing tests before and after
 
 **Nationality pages:** /ghana/, /egypt/, /ethiopia/ all 200, index,follow, with tables (25/21/15 listed programmes); no 5xx.
 
-**Review queue:** 87 pending_review overall; 14 in the last 7 days (Study in Lithuania ×2 high, UNESCO ×2, UNOPS ×2, UCL ×2, Humboldt ×1).
+**Review queue:** 79 pending_review overall (40 high-risk); 13 in the last 7 days (Study in Lithuania ×2 high, UNESCO ×2, UNOPS ×2, UCL ×2, Humboldt ×1).
 
 **Outreach:** no new replies or bounces since Sheffield (14 Dec). Suggested targets unchanged: Leeds, Manchester, LSE external-funding pages.
