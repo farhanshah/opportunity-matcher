@@ -444,6 +444,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-4D113E640B28B1EE",
+  "title": "Te Rewa o Puanga Commercial Music Scholarship",
+  "provider": "massey.ac.nz",
+  "opportunity_type": "Scholarship",
+  "destination_country": "New Zealand",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-4FB57529F707F3A0",
   "title": "British Academy International Fellowships",
   "provider": "humanities.ox.ac.uk",
@@ -1245,6 +1257,18 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-EDA2F137081892C8",
+  "title": "National Library of Australia Fellowships | National Library of Australia (NLA)",
+  "provider": "library.gov.au",
+  "opportunity_type": "Fellowship",
+  "destination_country": "Australia",
+  "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
   "manual": false
  },
  {
