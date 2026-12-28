@@ -691,3 +691,42 @@ Do not re-edit these before 7 Jan. Tests: same 13 failing tests before and after
 **Review queue:** 79 pending_review overall (40 high-risk); 13 in the last 7 days (Study in Lithuania ×2 high, UNESCO ×2, UNOPS ×2, UCL ×2, Humboldt ×1).
 
 **Outreach:** no new replies or bounces since Sheffield (14 Dec). Suggested targets unchanged: Leeds, Manchester, LSE external-funding pages.
+
+## 2026-12-28 — Weekly GSC and content review
+
+**Final GSC window:** 2026-11-30 to 2026-12-27. Page rows: 115. Summed page rows: **5,806 impressions, 16 clicks, 0.28% CTR**. Previous final 28-day window used for comparison: 2026-11-02 to 2026-11-29, **2,256 impressions, 16 clicks, 0.71% CTR**. This is +157.4% impressions, flat clicks, and CTR down 0.43 percentage points. These are page-row sums from connected GSC, not Search Console's aggregate property total; keep that distinction in future reports.
+
+The latest repo baseline before this run was the 24 Dec lead log: 2026-11-24 to 2026-12-21, **5,353 impressions and 24 clicks (0.45%)**. It overlaps the current period and is therefore not an independent control.
+
+**Current striking-distance query/page signals (5–20, zero clicks):**
+- `2800 hours of work experience` → `/blog/chevening-work-experience-calculation/`: 10 impressions, position 7.1.
+- `2800 hours work experience in years` → same page: 5 impressions, position 9.2.
+- `govai fellowship` → `/programmes/govai-fellowship/`: 12 impressions, position 18.0.
+- `govai fellowship 2027` → same page: 2 impressions, position 15.0.
+- `ai governance fellowship` → same page: 1 impression, position 10.
+- `graduate research asst fellowship` → `/blog/us-graduate-assistantship-vs-fellowship/`: 22 impressions, position 9.3.
+- `graduate assistantship or fellowship` → same page: 2 impressions, position 12.
+- `assistantship synonym` → same page: 2 impressions, position 17.5.
+- `documents required for scholarship` → `/blog/scholarship-application-documents/`: 4 impressions, position 9.5.
+- `documents required for scholarship form in college` → same page: 1 impression, position 10.
+- `eligibility for scholarship` → `/blog/scholarship-eligibility-checklist/`: 2 impressions, position 5.5.
+- `eligibility of scholarship` → same page: 1 impression, position 11.
+- `how to qualify for scholarship` → same page: 1 impression, position 20.
+- `does UNESCO pay interns` → `/blog/unesco-internship-programme-guide/`: 1 impression, position 8.
+- `how to apply for UNESCO internship` → same page: 1 impression, position 7.
+- `MSCA mobility rule` → `/blog/msca-postdoctoral-mobility-rules/`: 5 impressions, position 9.4.
+- `Humboldt fellowship 2026` → `/programmes/humboldt-research-fellowship/`: 3 impressions, position 17.
+
+**Page-level opportunities:** scholarship application documents = 561 impressions / 2 clicks / position 12.2; scholarship eligibility checklist = 463 / 0 / 16.2; Chevening work experience = 214 / 1 / 7.7; UNESCO internship = 173 / 2 / 13.4; MSCA mobility = 85 / 0 / 11.1; US graduate assistantship vs fellowship = 165 / 0 / 20.6; Knight-Hennessy = 97 / 0 / 17.9; OECD internship = 80 / 0 / 21.2.
+
+**Content decision:** no new indexable article and no substantive page rewrite this week. The strongest pages have been edited recently: scholarship documents on 21 Dec; master's and assistantship guides on 24 Dec; several AdSense/indexability changes on 22 Dec. Re-editing them immediately would make attribution impossible and risks churn. The Chevening work-experience page was already updated 17 Dec and directly answers the 2,800-hour query. The current official source confirms the 2,800-hour rule, that the experience must be after the undergraduate degree, and that it must be acquired over at least two years. No duplicate article is justified.
+
+**Live source/competitor checks:** current Chevening guidance confirms the 2,800-hour rule and eligible experience types. GovAI's official Winter Fellowship 2027 pages say applications are closed and the UK fellowship runs 18 January–9 April 2027; the official opportunities page lists the programme and says applications are accepted worldwide when a call is open. OECD's current internship vacancy says full-time students must remain enrolled for the internship, applications are rolling, and the current vacancy closes 31 December 2026. Current university sources distinguish graduate assistantships as service/work appointments from fellowships as awards without the same service obligation. MSCA guidance from UKRI and university sources confirms the 12-month-in-36-month mobility rule and nationality distinction for European vs Global Postdoctoral Fellowships. Search competitors include Go Overseas/IES for paid-vs-unpaid internship intent and university graduate-school pages for assistantship/fellowship intent. No paid Ahrefs/SEMrush metrics were used.
+
+**Keyword metrics:** fresh OpenSEO keyword research was blocked by the account's remaining **3 credits**; the attempted request required about 17 credits. New KD/volume values are therefore **UNKNOWN**. No paid third-party metrics were substituted.
+
+**Audit:** newest completed OpenSEO audit is `b0bc9e3c-5471-4c99-a4da-e42ce6b3f1e7`, 20/20 pages, completed 30 Nov 2026. No newer full audit was run because the account does not have enough OpenSEO credits for additional paid research. Older 50-page audit `e713e988-51f6-48d7-beae-6e297d6c0b31` completed 23 Nov. These are crawl samples, not full-site coverage.
+
+**GitHub/Vercel:** repository HEAD is `03e3f56d58fa83644b00aa483e3b8c22068bb641` (27 Dec daily programme-index refresh). The latest relevant SEO workflow results on 24 Dec: public content quality **success** and SEO sitemap/publisher coverage **success** for `4ee43aaa41862aec88acd0b57069bcead4dfd156`; consolidated v5 QA **failure**. The current production deployment for HEAD `03e3f56d...` is **READY** on Vercel. No content/sitemap change was made this week, so no sitemap lastmod was changed.
+
+**Remaining blockers:** CTR remains low; the final page-row CTR is 0.28%. The current site has only 16 clicks in the final 28-day page-row sum. The repo log records an AdSense low-value-content rejection and a planned review only after sustained traffic growth. Several rolling programme records still need source re-verification, including OECD/UNDP/IFAD/DAAD EPOS; Gates Cambridge and Eiffel need post-deadline verification; Humboldt ICF remains unresolved. These are data-freshness issues, not reasons to create duplicate SEO pages.
