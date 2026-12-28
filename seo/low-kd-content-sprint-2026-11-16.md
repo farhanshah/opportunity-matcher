@@ -730,3 +730,22 @@ The latest repo baseline before this run was the 24 Dec lead log: 2026-11-24 to 
 **GitHub/Vercel:** repository HEAD is `03e3f56d58fa83644b00aa483e3b8c22068bb641` (27 Dec daily programme-index refresh). The latest relevant SEO workflow results on 24 Dec: public content quality **success** and SEO sitemap/publisher coverage **success** for `4ee43aaa41862aec88acd0b57069bcead4dfd156`; consolidated v5 QA **failure**. The current production deployment for HEAD `03e3f56d...` is **READY** on Vercel. No content/sitemap change was made this week, so no sitemap lastmod was changed.
 
 **Remaining blockers:** CTR remains low; the final page-row CTR is 0.28%. The current site has only 16 clicks in the final 28-day page-row sum. The repo log records an AdSense low-value-content rejection and a planned review only after sustained traffic growth. Several rolling programme records still need source re-verification, including OECD/UNDP/IFAD/DAAD EPOS; Gates Cambridge and Eiffel need post-deadline verification; Humboldt ICF remains unresolved. These are data-freshness issues, not reasons to create duplicate SEO pages.
+
+## 28 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC date rows, 28 Nov–25 Dec):** 5,691 impressions, 19 clicks (0.33% CTR) vs 5,353 / 24 last lead run (+6% impressions, −5 clicks). Last 7 days (19–25 Dec): 1,280 impressions vs 1,093 the week before — first weekly rise since early December. "scholarship level" (120 impr, pos 8.8 over 28 days) had no impressions in the last 7 days after the 14 Dec edit; not touched. Striking-distance rows (pos 5–20, ≥20 impr): only "scholarship level", "grad research asst fellowship" (edited 24 Dec) and "how to get scholarship for maters in abroad" (edited 24 Dec).
+
+**SEO changes (title/meta only; neither page edited in the last 14 days except the hub-refresh/footer commits):**
+1. `/scholarships/japan/` — receives ~60 impressions for "mext scholarship 2027"-type queries at pos 45–90, but its title was "Japan Scholarships 2027". Title → "MEXT Scholarship 2027 & Japan Scholarships"; meta now names embassy vs university recommendation, who can apply, monthly support, JASSO and private awards (all already in the body).
+2. `/scholarships/middle-east/` — "middle eastern scholarships" 41 impr, pos 42; meta was generic. Title → "Middle Eastern Scholarships 2027: Türkiye and Saudi"; meta names Türkiye Scholarships, Study in Saudi Arabia, KAUST and Qatar/UAE university awards (all in the body).
+Do not re-edit these before 11 Jan. Tests: 13 failing before and after (a first draft of the Middle East title was 66 raw chars with &amp; and failed the title test; shortened).
+
+**Data health (Neon):** no Open/Opening Soon records past close date or unverified 30+ days; one record with expected_reopen_date passed (Humboldt ICF, 7 Dec). Same 17 blocked monitored sources. Previous items: KTH SCH-058 still Open / 15 Jan; Gates SCH-021 + duplicate AUTO-9856C24B25F7D4B1 Open / 6 Jan (merge still pending); Eiffel SCH-020 Open / 6 Jan; UNFPA INT-020 Open / 31 Dec. Stamped `manual_verified_2026-12-28` (no field changes, official pages agree with the records): IMF FIP INT-003 (still no 2027 dates), UN ILFP FEL-020, EIB INT-025, IDB INT-026, UNESCO INT-023, ECB INT-027, WTO INT-011, WIPO FEL-015, OECD INT-004.
+- Humboldt ICF (AUTO-4462447B20B31B2A): programme page is readable again. It says "The next call for applications will open on 7 December 2026" and caps each call at 140 applications (105 prospective leaders + 35 postdocs). Notes updated with the cap. Status not changed: the page does not say the call is open now.
+- Not verified: Yale World Fellows FEL-006 (page now redirects to jackson.yale.edu; fetch not permitted this run), UNDP, IFAD, DAAD EPOS.
+**Needs re-verification next run:** Gates Cambridge + Eiffel after 6 Jan (should auto-close); UNFPA INT-020 after 31 Dec; KTH after 15 Jan; Humboldt ICF status; Yale World Fellows new URL (update official_source_url); UNDP/IFAD/DAAD EPOS.
+
+**Nationality pages:** /nigeria/, /bangladesh/, /kenya/ all 200, index,follow, with programme tables; no 5xx.
+
+**Review queue:** 82 pending_review; 7 in the last 7 days (Study in Lithuania ×3 high, UNOPS Internships ×2 medium, Global Healthcare Leaders ×1 high, UCL Global Undergraduate ×1 high).
+
+**Outreach:** no replies or bounces since Sheffield (14 Dec). Backlink-targets sheet still not found in Drive. Suggested targets unchanged: Leeds, Manchester, LSE external-funding pages.
