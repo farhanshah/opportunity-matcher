@@ -429,7 +429,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "AUTO-47D56B3C26830BFA",
@@ -1588,7 +1588,7 @@
    "multiple fields"
   ],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "FEL-016",
@@ -1668,7 +1668,7 @@
    "international law"
   ],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-001",
@@ -1720,7 +1720,7 @@
    "Field related to OECD work"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-005",
@@ -1826,7 +1826,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-012",
@@ -2119,7 +2119,7 @@
    "multiple fields"
   ],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-024",
@@ -2169,7 +2169,7 @@
    "multiple fields"
   ],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-026",
@@ -2194,7 +2194,7 @@
    "multiple fields"
   ],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-027",
@@ -2219,7 +2219,7 @@
    "multiple fields"
   ],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "INT-028",
