@@ -576,6 +576,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-5A899982F76CA1B5",
+  "title": "Liberating the Collections Fellowship",
+  "provider": "University College London",
+  "opportunity_type": "Fellowship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-5AE63104A03CBA54",
   "title": "UM NL Brightlands Talent Scholarship",
   "provider": "Maastricht University",
@@ -660,10 +672,34 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-6CDBCACF1B58DD80",
+  "title": "Special Collections Visiting Fellowship",
+  "provider": "University College London",
+  "opportunity_type": "Fellowship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-725C3B10D9CC0E49",
   "title": "UCL East London Undergraduate Internship Programme",
   "provider": "University College London",
   "opportunity_type": "Internship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-75B51563119A37D1",
+  "title": "Paul Ayris Visiting Fellowship",
+  "provider": "University College London",
+  "opportunity_type": "Fellowship",
   "destination_country": "United Kingdom",
   "funding_type": "Funding Available",
   "education_levels": [],
@@ -1278,6 +1314,18 @@
   "opportunity_type": "Internship",
   "destination_country": null,
   "funding_type": "See official page",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-F25CDD731C4975E2",
+  "title": "Museum Collections Visiting Fellowship",
+  "provider": "University College London",
+  "opportunity_type": "Fellowship",
+  "destination_country": "United Kingdom",
+  "funding_type": "Funding Available",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
