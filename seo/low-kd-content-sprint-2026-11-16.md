@@ -749,3 +749,23 @@ Do not re-edit these before 11 Jan. Tests: 13 failing before and after (a first 
 **Review queue:** 82 pending_review; 7 in the last 7 days (Study in Lithuania ×3 high, UNOPS Internships ×2 medium, Global Healthcare Leaders ×1 high, UCL Global Undergraduate ×1 high).
 
 **Outreach:** no replies or bounces since Sheffield (14 Dec). Backlink-targets sheet still not found in Drive. Suggested targets unchanged: Leeds, Manchester, LSE external-funding pages.
+
+## 31 Dec 2026 — Weekly lead run (Claude scheduled session)
+**Search data (OpenSEO/GSC date rows, 1–28 Dec):** 5,772 impressions, 17 clicks (0.29% CTR) vs 5,691 / 19 last lead run (+1% impressions, −2 clicks). Last 7 days (22–28 Dec): 1,551 impressions vs 1,280 (19–25 Dec) — second weekly rise. Striking-distance rows (pos 5–20, ≥20 impr): "scholarship level" (no impressions since 14 Dec), "grad research asst fellowship" and "how to get scholarship for maters in abroad" (both edited 24 Dec), "scholarship resume" → /blog/scholarship-cv-template/ (24 impr, pos 13.3), "chevening scholarship" → Chevening guide (23 impr, pos 9.5, 1 click).
+
+**SEO change (title/meta only, body and sitemap lastmod unchanged; last content edit 7 Dec):**
+1. `/blog/unesco-internship-programme-guide/` (221 impr, pos 11.2, CTR 0.9%; queries "does unesco pay interns", "unesco paid internship program(me)", "how to apply for unesco internship", "unesco internship application" at pos 4.5–11) — title "Are UNESCO Internships Paid? Rules and How to Apply"; meta leads with "UNESCO does not pay interns" and names age 20+, final-year/recent graduates, English or French. Checked on careers.unesco.org Internship Programme page 31 Dec: "UNESCO does not remunerate interns", "at least 20 years old", 1–6 months, English or French. og:title updated to match.
+Do not re-edit before 14 Jan. Tests: 13 failing before and after.
+
+**Data health (Neon):** no Open/Opening Soon records past close date; no Opening Soon with a passed open date. Stale: Stipendium Hungaricum SCH-022 (last verified 1 Dec). Reopen date passed: Humboldt ICF only. Same 17 blocked monitored sources. Updated (`manual_verified_2026-12-31`):
+- Stipendium Hungaricum (SCH-022): Opening Soon, no dates → Open, close 1 Feb 2027 (apply.stipendiumhungaricum.hu: 15 Dec "application has started", 22 Dec "extended to 1 February 2027, 2 p.m. (CET)"; Call 3.4.2: Sending Partners may set different deadlines — now in notes).
+- Yale World Fellows (FEL-006): Expected to Reopen → Closed, close 2 Dec 2026; official_source_url → jackson.yale.edu/international-leadership-center/yale-world-fellows ("Applications for the 2027 World Fellows program have closed").
+- DAAD EPOS (SCH-013): stamped; 2027/28 deadline list says "see website of the course" for every course.
+- Not changed: Humboldt ICF (page still says "next call ... will open on 7 December 2026", cap 140; no open statement). UNDP INT-006 and IFAD INT-021 could not be fetched this run. Gates SCH-021 + duplicate AUTO-9856C24B25F7D4B1, Eiffel SCH-020: Open / 6 Jan (merge still pending). UNFPA INT-020 closes today 23:59 New York time.
+**Needs re-verification next run:** UNFPA INT-020 closed; Gates + Eiffel after 6 Jan; KTH after 15 Jan; Humboldt ICF; UNDP/IFAD; Stipendium Hungaricum doctoral deadline (the 1 Feb extension notice does not name levels).
+
+**Nationality pages:** /vietnam/, /indonesia/, /philippines/ all 200, index,follow, with programme tables; no 5xx.
+
+**Review queue:** 87 pending_review; 8 in the last 7 days (Study in Lithuania ×4 high, NASA ×1 high, Study in Latvia ×1 high, UCL ×1 high, UN Office of Legal Affairs ×1 medium).
+
+**Outreach:** no replies or bounces since Sheffield (14 Dec). Backlink-targets sheet still not found in Drive. Suggested targets unchanged: Leeds, Manchester, LSE external-funding pages.
