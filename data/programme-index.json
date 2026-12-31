@@ -1485,7 +1485,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "FEL-007",
@@ -2611,7 +2611,7 @@
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "SCH-014",
@@ -2733,7 +2733,7 @@
    "multiple fields"
   ],
   "restricted": true,
-  "manual": false
+  "manual": true
  },
  {
   "external_id": "SCH-023",
