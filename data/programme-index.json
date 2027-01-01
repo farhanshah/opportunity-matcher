@@ -312,6 +312,18 @@
   "manual": false
  },
  {
+  "external_id": "AUTO-2A3960582923BE3D",
+  "title": "Irish Internship Program",
+  "provider": "Notre Dame Dublin",
+  "opportunity_type": "Internship",
+  "destination_country": null,
+  "funding_type": "Fully Funded",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
   "external_id": "AUTO-2C8EF573A574C03B",
   "title": "Undergraduate Scholarships",
   "provider": "United Arab Emirates University (UAEU)",
@@ -534,6 +546,18 @@
   "opportunity_type": "Scholarship",
   "destination_country": "New Zealand",
   "funding_type": "Funding Available",
+  "education_levels": [],
+  "fields_of_study": [],
+  "restricted": false,
+  "manual": false
+ },
+ {
+  "external_id": "AUTO-586FBA7F7492E093",
+  "title": "Florida State University’s NURTURe Postdoctoral Fellowship",
+  "provider": "Current Students",
+  "opportunity_type": "Fellowship",
+  "destination_country": null,
+  "funding_type": "See official page",
   "education_levels": [],
   "fields_of_study": [],
   "restricted": false,
